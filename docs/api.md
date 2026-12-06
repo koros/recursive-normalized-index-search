@@ -53,3 +53,11 @@ Previously some were accepted or raised incidental exceptions. Range bounds
 now consistently reject non-integers with `TypeError`; floats and booleans
 previously participated in comparisons. Valid integer queries and the baseline
 mapping are unchanged. No performance or novelty claims follow from these tests.
+
+## Opt-in ordered API
+
+`rnis.ordered.OrderedRNIS` and `OrderedAdaptiveRNIS` provide pruned `items`,
+strict/inclusive predecessor and successor, and range-visit diagnostics. They
+add metadata and construction cost while retaining the underlying tree and
+membership behavior. See [ordered operations](ordered-operations.md) for return
+values, validation, and costs. Updates remain a [design proposal](update-design.md).
