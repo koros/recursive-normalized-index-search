@@ -13,3 +13,27 @@ python benchmarks/run.py --n 10000 --distribution exponential
 Alternatively use `PYTHONPATH=src` with Python commands without installing dependencies.
 
 Read AGENTS.md for Codex handoff and docs/design.md for algorithm details. Benchmark output is JSON; the baseline measures membership, not count or range queries. It is a smoke benchmark, not publication-quality evidence.
+
+## Development checks
+
+After installing `.[dev]`, run:
+
+```sh
+ruff check .
+ruff format --check .
+python -m pytest
+pre-commit install
+pre-commit run --all-files
+```
+
+Pre-commit hooks use the repository's `.venv/bin/ruff`; create `.venv` as shown
+above. Pytest includes the original unittest suite and Hypothesis Counter-oracle
+tests, reports branch coverage, writes `coverage.xml`, and enforces 95% coverage.
+CI runs these checks and the demo on Python 3.10–3.14. The unittest command alone
+only runs the original smoke tests. See [API and invariants](docs/api.md), including
+explicit validation changes from the preserved baseline commit `2182789`.
+
+For the exact development dependency versions used during hardening, install
+`pip install -r requirements-dev.lock` before `pip install -e .`. The lock records
+the Python 3.13 development environment; CI installs the declared dependency
+ranges to check compatibility across supported Python versions.
