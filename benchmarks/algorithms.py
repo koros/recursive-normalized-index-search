@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from typing import Callable
 
 from rnis import RNIS
+from rnis.experimental import POLICIES, AdaptiveRNIS
 
 
 def binary_search(keys, key):
@@ -47,8 +48,30 @@ class Algorithm:
     lookup: Callable
 
 
-def algorithms(alpha=1.0, max_depth=32, max_buckets=65536):
-    return [
+def recursive_distribution_sort(values, max_depth=32, max_buckets=65536):
+    """Generic recursive bucket-sort reference, not an implementation of Flashsort."""
+
+    def sort(keys, depth):
+        if len(keys) < 2:
+            return list(keys)
+        lo, hi = min(keys), max(keys)
+        if lo == hi:
+            return list(keys)
+        if depth >= max_depth:
+            return sorted(keys)
+        buckets = max(2, min(max_buckets, len(keys)))
+        groups = [[] for _ in range(buckets)]
+        for key in keys:
+            groups[RNIS.index(key, lo, hi, buckets)].append(key)
+        return [key for group in groups for key in sort(group, depth + 1)]
+
+    return sort(values, 0)
+
+
+def algorithms(
+    alpha=1.0, max_depth=32, max_buckets=65536, *, experimental=False, segments=8
+):
+    result = [
         Algorithm(
             "rnis",
             "Python traversal; Counter preprocessing",
@@ -71,3 +94,32 @@ def algorithms(alpha=1.0, max_depth=32, max_buckets=65536):
             "set_native", "CPython hash set", set, lambda index, key: key in index
         ),
     ]
+
+    if experimental:
+        result.extend(
+            Algorithm(
+                f"rnis_{policy}",
+                f"Experimental Python {policy} mapping",
+                lambda values, policy=policy: AdaptiveRNIS(
+                    values,
+                    alpha,
+                    max_depth,
+                    max_buckets,
+                    policy=policy,
+                    segments=segments,
+                ),
+                lambda index, key: index.count(key) > 0,
+            )
+            for policy in POLICIES
+        )
+        result.append(
+            Algorithm(
+                "distribution_sort_python",
+                "Generic recursive distribution sort; Python binary search",
+                lambda values: recursive_distribution_sort(
+                    values, max_depth, max_buckets
+                ),
+                binary_search,
+            )
+        )
+    return result

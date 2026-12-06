@@ -19,6 +19,7 @@ jobs:
       - run: python -m pytest
       - run: python demo.py --alpha 2 --target 5
       - run: python -m benchmarks.run --n 30 --queries 10 --trials 2 --output benchmark-smoke.json
+      - run: python -m benchmarks.run --experimental --n 30 --queries 10 --trials 1 --output adaptive-smoke.json
       - uses: actions/upload-artifact@v4
         with:
           name: coverage-${{ matrix.python-version }}

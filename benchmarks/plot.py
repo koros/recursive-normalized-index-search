@@ -37,6 +37,8 @@ def collect(paths):
                 )
             },
         }
+        signature["config"]["experimental"] = data["config"].get("experimental", False)
+        signature["config"]["segments"] = data["config"].get("segments", 8)
         if reference is not None and signature != reference:
             raise ValueError(
                 "Cannot combine different benchmark configurations or environments"
@@ -47,6 +49,16 @@ def collect(paths):
         for row in data["trials"]:
             name = row["name"]
             groups[(distribution, "build_ms")][(name, n)].append(row["build_ns"] / 1e6)
+            if row["stats"] is not None:
+                for metric in [
+                    "depth",
+                    "occupied_slot_fraction",
+                    "max_bucket_distinct",
+                    "slots",
+                ]:
+                    value = row["stats"].get(metric)
+                    if value is not None:
+                        groups[(distribution, metric)][(name, n)].append(value)
             for kind, lookup in row["lookups"].items():
                 if "skipped" in lookup:
                     continue
@@ -56,6 +68,18 @@ def collect(paths):
                 for percentile, value in lookup["latency_ns"].items():
                     groups[(distribution, f"{kind}_{percentile}_ns")][(name, n)].append(
                         value
+                    )
+        for name, samples in data.get("mapping_diagnostics", {}).items():
+            for row in samples:
+                selection = row["stats"].get("model_selection_ns")
+                if selection is not None:
+                    groups[(distribution, "model_selection_ns")][(name, n)].append(
+                        selection
+                    )
+                latency = row.get("root_model_latency_ns")
+                if latency:
+                    groups[(distribution, "root_model_p50_ns")][(name, n)].append(
+                        latency["p50"]
                     )
         for name, samples in data["allocations"].items():
             for metric in ["retained_bytes", "peak_bytes"]:
@@ -69,6 +93,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results", nargs="+", type=Path)
     parser.add_argument("--output-dir", type=Path, default=Path("benchmarks/plots"))
+    parser.add_argument("--metrics", nargs="+", help="plot only these metric names")
     args = parser.parse_args()
     import matplotlib
 
@@ -77,7 +102,11 @@ def main():
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     groups = collect(args.results)
+    plotted = 0
     for (distribution, metric), observations in sorted(groups.items()):
+        if args.metrics and metric not in args.metrics:
+            continue
+        plotted += 1
         fig, ax = plt.subplots(figsize=(10, 5), layout="constrained")
         for name in sorted({key[0] for key in observations}):
             points = sorted(
@@ -97,7 +126,10 @@ def main():
             ylabel=metric.replace("_", " "),
             title=f"{distribution}: {metric.replace('_', ' ')}\nMedian and observed trial min–max",
             xscale="log",
-            yscale="log",
+            yscale="linear"
+            if metric
+            in ("depth", "slots", "occupied_slot_fraction", "max_bucket_distinct")
+            else "log",
         )
         ax.grid(True, alpha=0.25)
         ax.legend(fontsize="small", loc="upper left", bbox_to_anchor=(1.02, 1))
@@ -106,7 +138,7 @@ def main():
                 args.output_dir / f"{distribution}-{metric}.{extension}", dpi=150
             )
         plt.close(fig)
-    print(f"Wrote {len(groups)} plots as PNG and SVG to {args.output_dir}")
+    print(f"Wrote {plotted} plots as PNG and SVG to {args.output_dir}")
 
 
 if __name__ == "__main__":

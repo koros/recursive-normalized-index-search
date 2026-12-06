@@ -15,8 +15,12 @@ import tracemalloc
 from datetime import datetime, timezone
 from pathlib import Path
 
+from rnis import RNIS, Node
+from rnis.experimental import AdaptiveRNIS, ModelNode
+
 from .algorithms import algorithms
 from .datasets import DEFAULT_TIMESTAMPS, DISTRIBUTIONS, dataset, digest, workloads
+from .structure import occupancy_statistics
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -130,7 +134,9 @@ def measure_trial(algorithm, values, queries, rng):
                 latency_ns=percentiles(latencies),
                 latency_samples_ns=latencies,
             )
-        stats = index.stats() if algorithm.name == "rnis" else None
+        stats = index.stats() if isinstance(index, RNIS) else None
+        if stats is not None:
+            stats.update(occupancy_statistics(index))
         return dict(build_ns=build_ns, lookups=lookup_rows, stats=stats)
     finally:
         if gc_was_enabled:
@@ -144,7 +150,11 @@ def run(config):
     ):
         raise ValueError("sizes, trials, and warmup must be positive")
     implementations = algorithms(
-        config["alpha"], config["max_depth"], config["max_buckets"]
+        config["alpha"],
+        config["max_depth"],
+        config["max_buckets"],
+        experimental=config.get("experimental", False),
+        segments=config.get("segments", 8),
     )
     # Validate RNIS config even if dataset loading would otherwise fail first.
     implementations[0].build([])
@@ -196,6 +206,62 @@ def run(config):
         timing_overhead_ns=percentiles(overhead),
         trials=rows,
         allocations=memory,
+        mapping_diagnostics={
+            algorithm.name: [
+                mapping_diagnostic(algorithm, values, config)
+                for _ in range(config["trials"])
+            ]
+            for algorithm in implementations
+            if algorithm.name.startswith("rnis")
+        }
+        if config.get("experimental", False)
+        else {},
+    )
+
+
+def mapping_diagnostic(algorithm, values, config):
+    """Separate instrumented build and root-only model evaluation; not lookup timing."""
+    start = time.perf_counter_ns()
+    if algorithm.name == "rnis":
+        index = algorithm.build(values)
+    else:
+        index = AdaptiveRNIS(
+            values,
+            config["alpha"],
+            config["max_depth"],
+            config["max_buckets"],
+            policy=algorithm.name.removeprefix("rnis_"),
+            segments=config.get("segments", 8),
+            profile=True,
+        )
+    profiled_build_ns = time.perf_counter_ns() - start
+    root = index.root
+    if not isinstance(root, Node):
+        return dict(
+            profiled_build_ns=profiled_build_ns,
+            stats=index.stats(),
+            skipped="root has no partition model",
+        )
+    if isinstance(root, ModelNode):
+        evaluate = root.model.bucket
+    else:
+
+        def evaluate(key):
+            return RNIS.index(key, root.lo, root.hi, len(root.buckets))
+
+    samples = []
+    checksum = 0
+    for key in values:
+        start = time.perf_counter_ns()
+        slot = evaluate(key)
+        samples.append(time.perf_counter_ns() - start)
+        checksum += slot
+    return dict(
+        profiled_build_ns=profiled_build_ns,
+        stats=index.stats(),
+        root_model_latency_ns=percentiles(samples),
+        root_model_samples_ns=samples,
+        root_model_checksum=checksum,
     )
 
 
@@ -211,6 +277,14 @@ def main():
     parser.add_argument("--max-depth", type=int, default=32)
     parser.add_argument("--max-buckets", type=int, default=65536)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument(
+        "--experimental",
+        action="store_true",
+        help="include mapping variants and recursive distribution sort",
+    )
+    parser.add_argument(
+        "--segments", type=int, default=8, help="maximum piecewise segment count"
+    )
     parser.add_argument("--distribution", choices=DISTRIBUTIONS, default="uniform")
     parser.add_argument("--timestamps", default=str(DEFAULT_TIMESTAMPS))
     parser.add_argument("--output", type=Path)

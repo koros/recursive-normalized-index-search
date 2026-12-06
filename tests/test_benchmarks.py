@@ -153,3 +153,43 @@ def test_archived_timestamp_provenance():
     assert len(values) == manifest["records"] == metadata["available_n"]
     assert min(values) == manifest["minimum_epoch_ms"]
     assert max(values) == manifest["maximum_epoch_ms"]
+
+
+@given(st.lists(st.integers(), max_size=80))
+def test_recursive_distribution_sort(values):
+    from benchmarks.algorithms import recursive_distribution_sort
+
+    assert recursive_distribution_sort(values, max_depth=4, max_buckets=4) == sorted(
+        values
+    )
+    assert recursive_distribution_sort(values, max_depth=0) == sorted(values)
+
+
+def test_experimental_harness():
+    from benchmarks.harness import run
+
+    config = dict(
+        n=12,
+        queries=4,
+        trials=1,
+        warmup=1,
+        alpha=1,
+        max_depth=4,
+        max_buckets=8,
+        seed=42,
+        distribution="adversarial",
+        timestamps="unused",
+        experimental=True,
+        segments=4,
+    )
+    result = run(config)
+    assert len(result["trials"]) == 11
+    assert len(result["mapping_diagnostics"]) == 6
+    for name, samples in result["mapping_diagnostics"].items():
+        assert samples[0]["root_model_latency_ns"]["p50"] >= 0
+        assert len(samples[0]["root_model_samples_ns"]) == 12
+        if name != "rnis":
+            assert samples[0]["stats"]["model_selection_ns"] > 0
+    for row in result["trials"]:
+        if row["stats"]:
+            assert row["stats"]["bucket_occupancy_histogram"]

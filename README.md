@@ -46,3 +46,13 @@ and `python -m benchmarks.plot benchmarks/results/smoke/*.json --output-dir benc
 The harness includes Python binary and interpolation search plus native-backed
 `bisect` and `set` references. It separates build time, hit/miss lookup timing,
 and traced allocations. See the methodology before interpreting results.
+
+
+## Experimental mappings
+
+Milestone 3 adds opt-in `rnis.experimental.AdaptiveRNIS`: linear, fixed-point log,
+integer sqrt, quantile-piecewise, and per-node adaptive selection. The original
+`RNIS` is unchanged. See [mapping definitions and experiments](docs/adaptive-mapping.md)
+and [verified related-work comparisons](docs/related-work.md). Run
+`python -m benchmarks.adaptive` to reproduce the small mapping sweep. This is
+not a claim of novelty or a native head-to-head benchmark against learned indexes.
