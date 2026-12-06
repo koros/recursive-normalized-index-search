@@ -87,6 +87,9 @@ def allocation_measurement(algorithm, values):
     try:
         baseline, _ = tracemalloc.get_traced_memory()
         index = algorithm.build(values)
+        # Retain the index, but remove build garbage and clear freed-object caches.
+        # Peak includes this cleanup; tracing never overlaps timed measurements.
+        gc.collect()
         retained, peak = tracemalloc.get_traced_memory()
         del index
         return dict(retained_bytes=retained - baseline, peak_bytes=peak - baseline)

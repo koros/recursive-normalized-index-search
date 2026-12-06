@@ -193,3 +193,20 @@ def test_experimental_harness():
     for row in result["trials"]:
         if row["stats"]:
             assert row["stats"]["bucket_occupancy_histogram"]
+
+
+def test_retained_allocations_exclude_transient_cycles():
+    from benchmarks.algorithms import Algorithm
+    from benchmarks.harness import allocation_measurement
+
+    def build(values):
+        scratch = [bytearray(1_000_000)]
+        scratch.append(scratch)
+        return list(values)
+
+    algorithm = Algorithm(
+        "transient", "test allocation protocol", build, lambda a, k: k in a
+    )
+    memory = allocation_measurement(algorithm, [0])
+    assert memory["peak_bytes"] >= 1_000_000
+    assert memory["retained_bytes"] < 10_000

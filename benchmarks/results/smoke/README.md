@@ -22,3 +22,10 @@ python -m benchmarks.plot benchmarks/results/smoke/*.json --output-dir benchmark
 Plots are generated artifacts excluded from Git. Error bars represent observed
 trial minima/maxima. Memory is additional traced Python allocations, not RSS.
 See `docs/benchmarks.md` for the full protocol and limitations.
+
+
+Historical protocol note: this archive predates post-build garbage collection
+in the allocation measurement. Its retained-byte values can include transient
+freelist/cache allocations. New adaptive experiments collect build garbage while
+retaining the index; their peak includes construction and cleanup. Do not compare these
+retained values directly across source/protocol versions.

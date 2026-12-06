@@ -80,7 +80,12 @@ refreshes the archive; catalog revisions can change its contents and checksum.
 - Memory uses separate repeated builds under `tracemalloc`, with GC enabled in
   the normal CLI. Retained and peak **additional traced Python allocation bytes**
   exclude the already-allocated input and shared key integers. They are not total
-  object footprint, process RSS, or cache usage. Tracing never overlaps timings.
+  object footprint, process RSS, or cache usage. Retained allocations are measured
+  after a post-build GC while the index stays alive, excluding temporary cycles
+  and cleared freelist caches. Peak covers both construction and that cleanup.
+  Tracing never overlaps timings. The original milestone-2 smoke archive predates
+  this post-build cleanup and is preserved with its earlier source revision;
+  its retained values may include temporary cached allocations.
 - JSON includes every trial, algorithm/workload execution order, latency sample,
   allocation sample, RNIS stats, seed/config, dataset/query checksums, hardware,
   Python version, clock details, Git commit, dirty state, and source checksum.
