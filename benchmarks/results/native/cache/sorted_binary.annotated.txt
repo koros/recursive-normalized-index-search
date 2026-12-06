@@ -1,0 +1,33 @@
+--------------------------------------------------------------------------------
+Profile data file '/work/benchmarks/results/native/cache/sorted_binary.callgrind' (creator: callgrind-3.19.0)
+--------------------------------------------------------------------------------
+I1 cache: 32768 B, 64 B, 8-way associative
+D1 cache: 32768 B, 64 B, 8-way associative
+LL cache: 8388608 B, 64 B, 16-way associative
+Timerange: Basic block 0 - 244569
+Trigger: Program termination
+Profiled target:  native/build/profile-linux sorted_binary 1.0 32 65536 1 (PID 1, part 1)
+Events recorded:  Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Events shown:     Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Event sort order: Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Thresholds:       99 0 0 0 0 0 0 0 0 0 0 0 0
+Include dirs:     
+User annotated:   
+Auto-annotation:  off
+
+--------------------------------------------------------------------------------
+Ir               Dr               Dw             I1mr       D1mr           D1mw       ILmr       DLmr       DLmw       Bc               Bcm             Bi             Bim        
+--------------------------------------------------------------------------------
+981,906 (100.0%) 109,581 (100.0%) 6,001 (100.0%) 2 (100.0%) 7,426 (100.0%) 0          2 (100.0%) 0          0          179,080 (100.0%) 33,493 (100.0%) 6,000 (100.0%) 1 (100.0%)  PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+Ir                 Dr               Dw             I1mr       D1mr            D1mw       ILmr       DLmr       DLmw       Bc               Bcm              Bi             Bim         file:function
+--------------------------------------------------------------------------------
+2,528,400 (257.5%) 238,280 (217.4%)     0          0          20,618 (277.6%) 0          0          0          0          476,560 (266.1%) 100,041 (298.7%)     .          .           /usr/include/c++/12/bits/stl_algobase.h:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long)'2 [/work/native/build/profile-linux]
+  981,846 (99.99%) 109,461 (99.89%) 6,001 (100.0%) 2 (100.0%)  7,406 (99.73%) 0          2 (100.0%) 0          0          179,080 (100.0%)  33,493 (100.0%) 6,000 (100.0%) 1 (100.0%)  native/bench.cpp:void measure<main::{lambda()#5}, bool (*)(std::vector<long, std::allocator<long> > const&, long)>(Input const&, main::{lambda()#5}, bool (*)(std::vector<long, std::allocator<long> > const&, long), unsigned int) [/work/native/build/profile-linux]
+  927,440 (94.45%)  97,460 (88.94%)     0          0           6,786 (91.38%) 0          0          0          0          172,920 (96.56%)  33,408 (99.75%)     .          .           /usr/include/c++/12/bits/stl_iterator.h:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long) [/work/native/build/profile-linux]
+  671,840 (68.42%)  63,500 (57.95%)     0          0           6,726 (90.57%) 0          0          0          0          127,000 (70.92%)  28,242 (84.32%)     .          .           /usr/include/c++/12/bits/stl_algobase.h:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long) [/work/native/build/profile-linux]
+   67,480 ( 6.87%)       .              .          .               .          .          .          .          .                .                .              .          .           /usr/include/c++/12/bits/stl_iterator.h:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long)'2
+   30,000 ( 3.06%)   5,000 ( 4.56%)     0          0               0          0          0          0          0            5,000 ( 2.79%)      40 ( 0.12%)     .          .           /usr/include/c++/12/bits/stl_algo.h:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long)'2
+    5,000 ( 0.51%)       .              .          .               .          .          .          .          .                .                .              .          .           native/include/rnis.hpp:rnis::binary_contains(std::vector<long, std::allocator<long> > const&, long)'2
+

@@ -1,0 +1,33 @@
+--------------------------------------------------------------------------------
+Profile data file '/work/benchmarks/results/native/cache/hash_set.callgrind' (creator: callgrind-3.19.0)
+--------------------------------------------------------------------------------
+I1 cache: 32768 B, 64 B, 8-way associative
+D1 cache: 32768 B, 64 B, 8-way associative
+LL cache: 8388608 B, 64 B, 16-way associative
+Timerange: Basic block 0 - 40919
+Trigger: Program termination
+Profiled target:  native/build/profile-linux hash_set 1.0 32 65536 1 (PID 1, part 1)
+Events recorded:  Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Events shown:     Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Event sort order: Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+Thresholds:       99 0 0 0 0 0 0 0 0 0 0 0 0
+Include dirs:     
+User annotated:   
+Auto-annotation:  off
+
+--------------------------------------------------------------------------------
+Ir               Dr              Dw             I1mr       D1mr            D1mw       ILmr       DLmr       DLmw       Bc              Bcm            Bi Bim 
+--------------------------------------------------------------------------------
+144,670 (100.0%) 37,005 (100.0%) 6,001 (100.0%) 5 (100.0%) 14,801 (100.0%) 0          5 (100.0%) 0          0          32,681 (100.0%) 4,476 (100.0%) .          .           PROGRAM TOTALS
+
+--------------------------------------------------------------------------------
+Ir                   Dr                   Dw                  I1mr         D1mr                D1mw            ILmr         DLmr       DLmw       Bc                  Bcm                 Bi Bim  file:function
+--------------------------------------------------------------------------------
+433,903,960 (299926.7%) 110,799,120 (299416.6%) 18,039,000 (300599.9%) 301 (6020.0%) 44,296,591 (299281.1%) 12,000 ( 0.00%) 301 (6020.0%) 0          0          98,094,720 (300158.3%) 13,250,713 (296039.2%) .          .           /work/native/bench.cpp:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+284,522,381 (196669.9%) 72,646,817 (196316.2%) 11,826,000 (197067.2%) 200 (4000.0%) 29,071,531 (196416.0%)  8,000 ( 0.00%) 200 (4000.0%) 0          0          64,319,177 (196809.1%) 8,679,112 (193903.3%) .          .           /usr/include/c++/12/bits/hashtable_policy.h:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+149,334,892 (103224.5%) 38,135,926 (103056.1%) 6,206,994 (103432.7%) 99 (1980.0%) 15,220,821 (102836.4%)  3,998 ( 0.00%) 99 (1980.0%) 0          0          33,769,404 (103330.4%) 4,571,508 (102133.8%) .          .           /usr/include/c++/12/bits/hashtable.h:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+    144,653 (99.99%)      36,998 (99.98%)      6,006 (100.1%)   3 (60.00%)     14,799 (99.99%)      2 ( 0.00%)   3 (60.00%) 0          0              32,676 (99.98%)      4,475 (99.98%) .          .           /usr/include/c++/12/bits/hashtable.h:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]
+     42,356 (29.28%)      11,999 (32.43%)      6,000 (99.98%)   2 (40.00%)        719 ( 4.86%)      0            2 (40.00%) 0          0               6,139 (18.78%)         93 ( 2.08%) .          .           native/bench.cpp:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2 [/work/native/build/profile-linux]
+      4,259 ( 2.94%)       4,259 (11.51%)          0            0               3,519 (23.78%)      .            .          .          .                   .                   .          .          .           /usr/include/c++/12/bits/stl_function.h:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+         59 ( 0.04%)         118 ( 0.32%)          .            .                   .               .            .          .          .                   .                   .          .          .           /usr/include/c++/12/bits/stl_iterator.h:void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+

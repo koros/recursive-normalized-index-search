@@ -1,0 +1,120 @@
+# callgrind format
+version: 1
+creator: callgrind-3.19.0
+pid: 1
+cmd:  native/build/profile-linux hash_set 1.0 32 65536 1
+part: 1
+
+
+desc: I1 cache: 32768 B, 64 B, 8-way associative
+desc: D1 cache: 32768 B, 64 B, 8-way associative
+desc: LL cache: 8388608 B, 64 B, 16-way associative
+
+desc: Timerange: Basic block 0 - 40919
+desc: Trigger: Program termination
+
+positions: line
+events: Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+summary: 0
+
+
+ob=(1) /work/native/build/profile-linux
+fl=(1) /work/native/bench.cpp
+fn=(0) void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]
+101 3 1 1 1 0 0 1
++1 2 0 0 0 0 0 0 0 0 1
+fi=(3) /usr/include/c++/12/bits/hashtable.h
+649 1
+1930 2
+649 2 4
+fe=(1)
+97 1
+fi=(2) /usr/include/c++/12/bits/stl_iterator.h
+1073 1 2
+fe=(1)
+104 3 1 0 0 1 0 0 0 0 1
+fi=(3)
+1668 1 0 0 0 0 0 0 0 0 1 1
+fi=(4) /usr/include/c++/12/bits/hashtable_policy.h
+488 2 0 0 1 0 0 1
+fi=(3)
+1930 1 1 0 0 1
++1 1 0 0 0 0 0 0 0 0 1
++3 1 1 0 0 1
+fi=(5) /usr/include/c++/12/bits/stl_function.h
+378 1 1 0 0 1
+fi=(4)
+1707 2 0 0 0 0 0 0 0 0 1
+fi=(3)
+1940 4 2 0 1 0 0 1 0 0 2
+fi=(4)
+1270 2 2 0 0 1
+488 6
+fi=(3)
+1940 6 0 0 0 0 0 0 0 0 2
+fi=(4)
+1707 4 0 0 0 0 0 0 0 0 2 1
+369 3 1
+fi=(3)
+818 1
+cfi=(1)
+cfn=(1) void measure<main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}>(Input const&, main::{lambda()#3}, main::{lambda(auto:1 const&, long)#4}, unsigned int) [clone .constprop.0]'2
+calls=1 105 
+* 144633 36990 6006 2 14797 2 2 0 0 32670 4474
+fe=(1)
+
+fn=(1)
+97 19
+fi=(2)
+1073 19 38
+fe=(1)
+104 38 0 0 0 0 0 0 0 0 19
+fi=(2)
+1073 40 80
+fe=(1)
+104 6079 5999 0 0 719 0 0 0 0 40
+fi=(3)
+1668 5999 0 0 0 0 0 0 0 0 5999 32
+fe=(1)
+105 6000 6000 0 1 0 0 1
+-1 6000
++1 12000 0 6000
+-1 12000 0 0 0 0 0 0 0 0 6000 86
+-1 180 0 0 0 0 0 0 0 0 60 4
+-1 40 0 0 1 0 0 1 0 0 20 3
+fi=(4)
+488 11998
+fi=(3)
+1930 5999 5999 0 0 3839
++1 5999 0 0 0 0 0 0 0 0 5999 1824
++3 4259 4259 0 0 3659
+fi=(5)
+378 4259 4259 0 0 3519
+fi=(4)
+1707 8518 0 0 0 0 0 0 0 0 4259 923
+fi=(3)
+1940 8356 4178 0 0 0 0 0 0 0 4178
+fi=(4)
+1270 4178 4178 0 0 3060
+488 12534
+fi=(3)
+1940 10274 0 0 0 0 0 0 0 0 4178 1302
+fi=(4)
+1707 3836 0 0 0 0 0 0 0 0 1918 300
+369 5997 1999
+fi=(3)
+818 1999
+cfi=(1)
+cfn=(1)
+calls=1999 105 
+* 149288007 38121490 6206994 99 15213323 3998 99 0 0 33749050 4568350
+* 4000
+fi=(4)
+353 4000
+cfi=(1)
+cfn=(1)
+calls=4000 105 
+* 284471320 72640640 11826000 200 29068471 8000 200 0 0 64313000 8677889
+fe=(1)
+
+totals: 144670 37005 6001 5 14801 0 5 0 0 32681 4476

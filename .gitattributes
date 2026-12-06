@@ -1,0 +1,5 @@
+# Preserve verbatim generated inputs and profiler exports.
+benchmarks/results/native/**/*.input -whitespace
+benchmarks/results/native/**/*.callgrind -whitespace
+benchmarks/results/native/**/*.annotated.txt -whitespace
+benchmarks/results/native/**/*.stderr.txt -whitespace

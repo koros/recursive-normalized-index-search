@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "recorded_at_utc": "2026-12-06T16:55:54.041896+00:00",
+    "commit": "a0f84747fc4f8a38549272dba7c5a1175f1c2a1d",
+    "dirty": true,
+    "source_sha256": "e657f6f38c41ad78dd91a307ba8f84020d590bcbb268ee2aeb98866aaa207d22",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "native_source_sha256": "0392b69d44b1ce31b1aa2a3ee81170001071c9ecb1624ec15472a5dab0b2172b",
+  "profile_binary_sha256": "8f48141640bb6eae4908a435f594330d44967fbd5ff03d607e75efce0032b366",
+  "docker_image_id": "sha256:c889c15e659eaa7bf963dc3887c987558b51c2c083b54e28b6d353434fedb2c6",
+  "container_versions": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nvalgrind-3.19.0\nLinux c651531765e5 5.10.104-linuxkit #1 SMP PREEMPT Thu Mar 17 17:05:54 UTC 2022 aarch64 GNU/Linux\nclang-format:arm64\t1:14.0-55.7~deb12u1\ng++\t4:12.2.0-3\nlibc6:arm64\t2.36-9+deb12u14\nlibstdc++6:arm64\t12.2.0-14+deb12u1\nvalgrind\t1:3.19.0-1\n",
+  "compile_flags": [
+    "-std=c++17",
+    "-O3",
+    "-g",
+    "-DNDEBUG",
+    "-fno-tree-vectorize",
+    "-DRNIS_CALLGRIND",
+    "-I",
+    "native/include",
+    "native/bench.cpp",
+    "-o",
+    "native/build/profile-linux"
+  ],
+  "cache_model": [
+    "--I1=32768,8,64",
+    "--D1=32768,8,64",
+    "--LL=8388608,16,64"
+  ],
+  "input_file": "benchmarks/results/native/small-fallback/sequential-32.input",
+  "input_sha256": "411ab23ea26afb815ddb2210d6e5eefc94e8354fd8650a07613cd1b983e93708",
+  "config": {
+    "alpha": 1.0,
+    "max_depth": 1,
+    "max_buckets": 2
+  },
+  "scope": "20 lookup repetitions after one simulated warmup; build, parsing and timers excluded",
+  "interpretation": "Simulated cache/branch events, not physical hardware counters or native timings",
+  "profiles": [
+    {
+      "name": "rnis_binary",
+      "events": {
+        "Ir": 341457,
+        "Dr": 51566,
+        "Dw": 4104,
+        "I1mr": 9,
+        "D1mr": 0,
+        "D1mw": 0,
+        "ILmr": 9,
+        "DLmr": 0,
+        "DLmw": 0,
+        "Bc": 63581,
+        "Bcm": 3979,
+        "Bi": 2000,
+        "Bim": 0
+      },
+      "profile": "benchmarks/results/native/cache-small/rnis_binary.callgrind",
+      "command": [
+        "valgrind",
+        "--tool=callgrind",
+        "--cache-sim=yes",
+        "--branch-sim=yes",
+        "--instr-atstart=no",
+        "--collect-atstart=no",
+        "--I1=32768,8,64",
+        "--D1=32768,8,64",
+        "--LL=8388608,16,64",
+        "--callgrind-out-file=/work/benchmarks/results/native/cache-small/rnis_binary.callgrind",
+        "native/build/profile-linux",
+        "rnis_binary",
+        "1.0",
+        "1",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "rnis_scalar_small",
+      "events": {
+        "Ir": 339117,
+        "Dr": 63206,
+        "Dw": 4104,
+        "I1mr": 21,
+        "D1mr": 0,
+        "D1mw": 0,
+        "ILmr": 21,
+        "DLmr": 0,
+        "DLmw": 0,
+        "Bc": 78861,
+        "Bcm": 2295,
+        "Bi": 2000,
+        "Bim": 0
+      },
+      "profile": "benchmarks/results/native/cache-small/rnis_scalar_small.callgrind",
+      "command": [
+        "valgrind",
+        "--tool=callgrind",
+        "--cache-sim=yes",
+        "--branch-sim=yes",
+        "--instr-atstart=no",
+        "--collect-atstart=no",
+        "--I1=32768,8,64",
+        "--D1=32768,8,64",
+        "--LL=8388608,16,64",
+        "--callgrind-out-file=/work/benchmarks/results/native/cache-small/rnis_scalar_small.callgrind",
+        "native/build/profile-linux",
+        "rnis_scalar_small",
+        "1.0",
+        "1",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "rnis_simd_small",
+      "events": {
+        "Ir": 334817,
+        "Dr": 56666,
+        "Dw": 4104,
+        "I1mr": 20,
+        "D1mr": 0,
+        "D1mw": 0,
+        "ILmr": 20,
+        "DLmr": 0,
+        "DLmw": 0,
+        "Bc": 72321,
+        "Bcm": 2150,
+        "Bi": 2000,
+        "Bim": 0
+      },
+      "profile": "benchmarks/results/native/cache-small/rnis_simd_small.callgrind",
+      "command": [
+        "valgrind",
+        "--tool=callgrind",
+        "--cache-sim=yes",
+        "--branch-sim=yes",
+        "--instr-atstart=no",
+        "--collect-atstart=no",
+        "--I1=32768,8,64",
+        "--D1=32768,8,64",
+        "--LL=8388608,16,64",
+        "--callgrind-out-file=/work/benchmarks/results/native/cache-small/rnis_simd_small.callgrind",
+        "native/build/profile-linux",
+        "rnis_simd_small",
+        "1.0",
+        "1",
+        "2",
+        "1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+# callgrind format
+version: 1
+creator: callgrind-3.19.0
+pid: 1
+cmd:  native/build/profile-linux rnis_binary 1.0 32 65536 1
+part: 1
+
+
+desc: I1 cache: 32768 B, 64 B, 8-way associative
+desc: D1 cache: 32768 B, 64 B, 8-way associative
+desc: LL cache: 8388608 B, 64 B, 16-way associative
+
+desc: Timerange: Basic block 0 - 120524
+desc: Trigger: Program termination
+
+positions: line
+events: Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+summary: 0
+
+
+ob=(5) /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+fl=(5) ???
+fn=(8) __udivti3
+0 206720 0 0 0 0 0 0 0 0 30400
+
+ob=(1) /work/native/build/profile-linux
+fl=(1) /work/native/bench.cpp
+fn=(0) void measure<main::{lambda()#1}, main::{lambda(rnis::Index const&, long)#2}>(Input const&, main::{lambda()#1}, main::{lambda(rnis::Index const&, long)#2}, unsigned int)
+fi=(3) /work/native/include/rnis.hpp
+cfn=(1) void measure<main::{lambda()#1}, main::{lambda(rnis::Index const&, long)#2}>(Input const&, main::{lambda()#1}, main::{lambda(rnis::Index const&, long)#2}, unsigned int)'2
+calls=0 99 
+199 534251 69267 6110 7 11490 2 7 0 1 94541 4694 6080
+fe=(1)
+
+fn=(1)
+fi=(3)
+cfn=(1)
+calls=1 105 
+199 534143 69246 6105 2 11485 2 2 0 1 94524 4691 6079
+cfn=(1)
+calls=0 99 
+199 52890849 6857433 604890 693 1137510 198 693 0 99 9359559 464706 601920
+cob=(5)
+cfi=(5)
+cfn=(8)
+calls=304 0 
+199 34 0 0 0 0 0 0 0 0 5
+fi=(3)
+199 74 21 5 5 5 0 5 0 0 12 3 1
+fi=(6) /usr/include/c++/12/bits/stl_iterator.h
+1072 40 40
++1 40 80 0 0 20
+fe=(1)
+104 4080 4000 0 0 320 0 0 0 0 40
+fi=(3)
+206 8000 0 0 0 0 0 0 0 0 4000
+-2 4000
+fi=(2) /usr/include/c++/12/bits/stl_vector.h
+1143 8000
+fi=(3)
+208 12000 4000 0 0 0 0 0 0 0 4000
++1 21000 7000 0 0 0 0 0 0 0 7000 63
++2 2000 2000
+75 2000
+199 12000
+cfi=(1)
+cfn=(1)
+calls=1999 -94 
+* 546475957 70944254 6309895 1999 11717378 3998 1999 0 1999 96780976 4788261 6206421
+cob=(5)
+cfi=(5)
+cfn=(8)
+calls=6079 0 
+* 206686 0 0 0 0 0 0 0 0 30395
+* 228057 48046 2065 1 11145 2 1 0 1 45049 4574 6079
++7 2000
+fe=(1)
+105 2000 2000
+-1 2000
++1 4000 0 2000
+-1 4000 0 0 0 0 0 0 0 0 2000 26
++1 2000 2000
+-1 2000
++1 4000 0 2000
+-1 4000 0 0 1 0 0 1 0 0 2000 24
+-1 240 80 40 0 0 0 0 0 0 40 4
+
+totals: 534251 69267 6110 7 11490 2 7 0 1 94541 4694 6080

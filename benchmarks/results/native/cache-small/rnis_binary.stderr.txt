@@ -1,0 +1,29 @@
+==1== Callgrind, a call-graph generating cache profiler
+==1== Copyright (C) 2002-2017, and GNU GPL'd, by Josef Weidendorfer et al.
+==1== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==1== Command: native/build/profile-linux rnis_binary 1.0 1 2 1
+==1== 
+==1== For interactive control, run 'callgrind_control -h'.
+==1== 
+==1== Events    : Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw Bc Bcm Bi Bim
+==1== Collected : 341457 51566 4104 9 0 0 9 0 0 63581 3979 2000
+==1== 
+==1== I   refs:      341,457
+==1== I1  misses:          9
+==1== LLi misses:          9
+==1== I1  miss rate:    0.00%
+==1== LLi miss rate:    0.00%
+==1== 
+==1== D   refs:       55,670  (51,566 rd + 4,104 wr)
+==1== D1  misses:          0  (     0 rd +     0 wr)
+==1== LLd misses:          0  (     0 rd +     0 wr)
+==1== D1  miss rate:     0.0% (   0.0%   +   0.0%  )
+==1== LLd miss rate:     0.0% (   0.0%   +   0.0%  )
+==1== 
+==1== LL refs:             9  (     9 rd +     0 wr)
+==1== LL misses:           9  (     9 rd +     0 wr)
+==1== LL miss rate:      0.0% (   0.0%   +   0.0%  )
+==1== 
+==1== Branches:       65,581  (63,581 cond + 2,000 ind)
+==1== Mispredicts:     3,979  ( 3,979 cond +     0 ind)
+==1== Mispred rate:      6.1% (   6.3%     +   0.0%   )
