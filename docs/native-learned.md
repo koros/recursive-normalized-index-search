@@ -2,7 +2,7 @@
 
 This optional cohort runs actual upstream PGM and ALEX code through explicit
 adapters, alongside native RNIS, sorted counts, and hash counts. It does not
-change RNIS's static mapping. It extends the historical v1 research report;
+change RNIS's static mapping. See the [initial measured results](learned-results.md). It extends the historical v1 research report;
 its measurements must not be pooled with the earlier native cohort.
 
 ## Reproduce

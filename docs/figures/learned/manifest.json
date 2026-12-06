@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source_commit": "7d3a22066e79e982eab3591987586dca78572cd6",
+  "sources": [
+    {
+      "path": "benchmarks/results/learned/clustered-1000.json",
+      "sha256": "669f1d94f8b361bec65e9418b7b728b3eb80381132ba92d84b54ff042c283ba6"
+    },
+    {
+      "path": "benchmarks/results/learned/clustered-1000.input",
+      "sha256": "a4d83ffff0f3aa5dcf296e01fae871551080ab6c38cfd1c1d17bb5c5426810db"
+    },
+    {
+      "path": "benchmarks/results/learned/clustered-10000.json",
+      "sha256": "3e0992a7fda7699691dfedf351191303ac8d7edf6c434588a72e94920ff8a305"
+    },
+    {
+      "path": "benchmarks/results/learned/clustered-10000.input",
+      "sha256": "86b6ca422c721fd1f4581cdcb64bc2e9726cc760f9808523d353a83308291a18"
+    },
+    {
+      "path": "benchmarks/results/learned/duplicates-1000.json",
+      "sha256": "18dc8d21b70b9fea3e537e2fe2c1b97d214fd862fcc95d3248541abe9feb2a62"
+    },
+    {
+      "path": "benchmarks/results/learned/duplicates-1000.input",
+      "sha256": "36446475389480b7716901d466bea1e2217aec12a67d03b2ce5790e0f2d70ff1"
+    },
+    {
+      "path": "benchmarks/results/learned/duplicates-10000.json",
+      "sha256": "e3a08563c6ae89a62058d35ef75fc89af15b9791ffc1298715ab361bb238a7d7"
+    },
+    {
+      "path": "benchmarks/results/learned/duplicates-10000.input",
+      "sha256": "e978f20dbdb02da9dc24fb28109451910b5e2fd8de3da7c04159e58c6eb751ac"
+    },
+    {
+      "path": "benchmarks/results/learned/outlier52-1000.json",
+      "sha256": "e5d46ff6193f62277c39026f203b3d5eb1a1207c5fd7aa68f6f13837969a6632"
+    },
+    {
+      "path": "benchmarks/results/learned/outlier52-1000.input",
+      "sha256": "670e36e5a194de4e10d62bb9c765a17a8e209c18692bdfc6e51ed5a744f47294"
+    },
+    {
+      "path": "benchmarks/results/learned/outlier52-10000.json",
+      "sha256": "a691334d30216969177758524923b1d0441d0f27e3153ce3a825961c1f683ce6"
+    },
+    {
+      "path": "benchmarks/results/learned/outlier52-10000.input",
+      "sha256": "0ac967e4db55178452402e7a210cc7268f8b1430c8190a28cc1bdff60f3b9d47"
+    },
+    {
+      "path": "benchmarks/results/learned/timestamps-300.json",
+      "sha256": "922476c88c8a63482651c1d7ab7973815cf20d279a9531dc88e4e3312834ddbe"
+    },
+    {
+      "path": "benchmarks/results/learned/timestamps-300.input",
+      "sha256": "a25efc31075e5d2f67c4f64d07fe87ef42fbccfea4973306aa0430f0db11c42e"
+    },
+    {
+      "path": "benchmarks/results/learned/timestamps-471.json",
+      "sha256": "779675a54d3c9e51da473a5ac5bb614eb8b5afca6d0d88a1e92b6e24d0063fcb"
+    },
+    {
+      "path": "benchmarks/results/learned/timestamps-471.input",
+      "sha256": "e6fc55c7c149acb60715e6994dcde25865c3a204dbcc578346888c7d6e5219d4"
+    },
+    {
+      "path": "benchmarks/results/learned/uniform-1000.json",
+      "sha256": "3eea4c01671fa623ac4694aa680d27dc8b1609a6272f1fdd72fd1cff28d41c80"
+    },
+    {
+      "path": "benchmarks/results/learned/uniform-1000.input",
+      "sha256": "23caf16269c4e5ea2fd19836f721d2afc08d749f44acc07bf8aff6c2b0041fae"
+    },
+    {
+      "path": "benchmarks/results/learned/uniform-10000.json",
+      "sha256": "7da45960d55d82efbc22f30aaec5c3268c1fcae3db9f14adcfa367a092cacddd"
+    },
+    {
+      "path": "benchmarks/results/learned/uniform-10000.input",
+      "sha256": "0eab005b4d65ecb0bb2a71e34218278235b78da50d21cbdd20d46b01ae86ccb3"
+    }
+  ],
+  "generator": "benchmarks/plot.py",
+  "generator_sha256": "7c343cf7ec03a7824415cde923db0e1f04afa3e1ff30628cabceb8bcd0254f59",
+  "command": "python -m benchmarks.plot benchmarks/results/learned/uniform-1000.json benchmarks/results/learned/uniform-10000.json --output-dir docs/figures/learned --metrics build_ms hits_batch_ns retained_bytes",
+  "figures": [
+    {
+      "path": "docs/figures/learned/uniform-build_ms.png",
+      "sha256": "ebe54857d244b0a77310155398dfb6f3fa774bdda479f7ab51e89f8aa6a25c3b"
+    },
+    {
+      "path": "docs/figures/learned/uniform-build_ms.svg",
+      "sha256": "2e736d8ad53821902e1a5addc1f69dfc039ace97e96e6bbfdbd36011a0f1246e"
+    },
+    {
+      "path": "docs/figures/learned/uniform-hits_batch_ns.png",
+      "sha256": "2e0845d3bc72e60f137d5d7f84f4c130b0d0ef3d693053744219338a0773a247"
+    },
+    {
+      "path": "docs/figures/learned/uniform-hits_batch_ns.svg",
+      "sha256": "10f7f8a66f3abc57435c5ac5027b80d67f33ead98efd15619677bcaef1414351"
+    },
+    {
+      "path": "docs/figures/learned/uniform-retained_bytes.png",
+      "sha256": "41ad7b0a22a9842e11e435ceb1b16fbf0568aab4ffbdd3db2d2b665bb09e7bf2"
+    },
+    {
+      "path": "docs/figures/learned/uniform-retained_bytes.svg",
+      "sha256": "ea7e4fee381fe1d8fce6a121fb98738e27bbc8da9ed692f66f764bcefe8b7312"
+    }
+  ]
+}

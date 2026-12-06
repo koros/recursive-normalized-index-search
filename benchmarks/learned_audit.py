@@ -9,6 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .datasets import DEFAULT_TIMESTAMPS
 from .learned import (
     ALGORITHMS,
     SETTINGS,
@@ -60,8 +61,19 @@ def verify(record, input_path):
     verify_workloads(record, input_path)
     verify_measurements(record)
     config = record["config"]
+    timestamps = config["timestamps"]
+    if config["distribution"] == "timestamps":
+        if (
+            sha256(DEFAULT_TIMESTAMPS.read_bytes())
+            == record["dataset"]["source_sha256"]
+        ):
+            timestamps = DEFAULT_TIMESTAMPS
+        elif not Path(timestamps).exists():
+            raise ValueError("Custom timestamp snapshot is unavailable")
+        if sha256(Path(timestamps).read_bytes()) != record["dataset"]["source_sha256"]:
+            raise ValueError("Changed timestamp snapshot")
     values, _ = fixed_width_dataset(
-        config["n"], config["distribution"], config["seed"], config["timestamps"]
+        config["n"], config["distribution"], config["seed"], timestamps
     )
     queries = fixed_width_workloads(values, config["queries"], config["seed"] + 1)
     if encode_input(values, queries).encode() != input_path.read_bytes():

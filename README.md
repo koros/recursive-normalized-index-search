@@ -11,7 +11,7 @@ is claimed.
 
 The optional [pinned PGM/ALEX comparison](docs/native-learned.md) adds actual
 native learned-index implementations with documented portability repairs and a
-separate common multiset protocol.
+separate common multiset protocol. See the [initial results and plots](docs/learned-results.md).
 
 ## Run locally
 ```sh

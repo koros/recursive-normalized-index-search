@@ -6,6 +6,7 @@ benchmarks/results/native/**/*.stderr.txt -whitespace
 
 # Keep generated Matplotlib vector exports byte-for-byte.
 docs/figures/research/*.svg -text -whitespace
+docs/figures/learned/*.svg -text -whitespace
 
 # Unified patches retain upstream blank context lines verbatim.
 native/patches/*.patch -whitespace
