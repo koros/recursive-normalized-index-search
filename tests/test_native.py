@@ -133,3 +133,19 @@ def test_callgrind_reset_summary_and_trailing_zeros(tmp_path):
     path = tmp_path / "profile"
     path.write_text("events: Ir Dr Bim\nsummary: 0\ntotals: 100 50\n")
     assert parse_profile(path) == {"Ir": 100, "Dr": 50, "Bim": 0}
+
+
+def test_native_geometric_chain(native):
+    values = [3**i for i in range(40)]
+    assert values[-1] <= MAX_KEY
+    payload = "40 40 1 32 2\n" + " ".join(map(str, values + values)) + "\n"
+    output = subprocess.check_output(
+        [native["binaries"]["probe"]["path"]], input=payload, text=True
+    )
+    reference = RNIS(values, max_depth=32, max_buckets=2)
+    assert reference.stats()["depth"] == 32
+    assert reference.stats()["fallbacks"] == 1
+    for key, row in zip(values, output.splitlines()):
+        count, steps, scalar, simd = map(int, row.split())
+        assert (count, steps) == reference.search(key)
+        assert scalar == simd == count == 1
