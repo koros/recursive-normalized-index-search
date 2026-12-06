@@ -78,7 +78,7 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     groups = collect(args.results)
     for (distribution, metric), observations in sorted(groups.items()):
-        fig, ax = plt.subplots(figsize=(8, 5), layout="constrained")
+        fig, ax = plt.subplots(figsize=(10, 5), layout="constrained")
         for name in sorted({key[0] for key in observations}):
             points = sorted(
                 (n, samples)
@@ -100,7 +100,7 @@ def main():
             yscale="log",
         )
         ax.grid(True, alpha=0.25)
-        ax.legend(fontsize="small")
+        ax.legend(fontsize="small", loc="upper left", bbox_to_anchor=(1.02, 1))
         for extension in ("png", "svg"):
             fig.savefig(
                 args.output_dir / f"{distribution}-{metric}.{extension}", dpi=150

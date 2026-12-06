@@ -17,7 +17,9 @@ python -m benchmarks.run --distribution uniform --n 10000 --queries 1000 --trial
 python -m benchmarks.plot benchmarks/results/uniform-*.json --output-dir benchmarks/plots
 ```
 
-`python benchmarks/run.py` remains supported. `requirements-benchmark.lock`
+`python benchmarks/run.py` remains supported. JSON schema version 1 replaces the
+old smoke runner's `config/results` structure with raw `trials` and `allocations`.
+`--queries` now means the count **per workload**, rather than total queries. `requirements-benchmark.lock`
 records exact dependencies for the Python 3.13 development environment. Install
 that file followed by `pip install -e .` to reproduce those versions. Other
 Python versions may need the declared dependency ranges instead.
