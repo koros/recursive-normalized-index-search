@@ -102,6 +102,15 @@ def main():
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     groups = collect(args.results)
+    names = sorted(
+        {name for observations in groups.values() for name, _ in observations}
+    )
+    palette = plt.get_cmap("tab20")
+    markers = ["o", "s", "^", "D", "v", "P", "X", "<", ">", "h", "*"]
+    styles = {
+        name: dict(color=palette(i), marker=markers[i % len(markers)])
+        for i, name in enumerate(names)
+    }
     plotted = 0
     for (distribution, metric), observations in sorted(groups.items()):
         if args.metrics and metric not in args.metrics:
@@ -120,7 +129,7 @@ def main():
                 [median(samples) - min(samples) for _, samples in points],
                 [max(samples) - median(samples) for _, samples in points],
             ]
-            ax.errorbar(xs, ys, yerr=errors, marker="o", capsize=3, label=name)
+            ax.errorbar(xs, ys, yerr=errors, capsize=3, label=name, **styles[name])
         ax.set(
             xlabel="Input records (including duplicates)",
             ylabel=metric.replace("_", " "),
