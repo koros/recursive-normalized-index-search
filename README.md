@@ -1,6 +1,14 @@
 # RNIS — recursive normalized index search
 Experimental static integer index. No novelty or performance superiority is claimed.
 
+## Research report
+
+The [research report](docs/research-report.md) contains proof arguments,
+audited results, figures, related work, and open questions. Run
+`python -m benchmarks.report --check` to verify its evidence and generated tables;
+this requires the recorded Git history. No novelty or broad performance advantage
+is claimed.
+
 ## Run locally
 ```sh
 python3 -m venv .venv

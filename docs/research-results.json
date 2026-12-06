@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "configurations": 26,
+  "algorithm_trials": 660,
+  "profiles": 8,
+  "sources": [
+    {
+      "path": "benchmarks/data/usgs-2024-01-01.geojson",
+      "sha256": "c6d2d6525d5c7af01ba5c405fe23cecf3043266823a530b0662c266fdb367b0d"
+    },
+    {
+      "path": "benchmarks/data/usgs-2024-01-01.provenance.json",
+      "sha256": "9f95d6b9b8c32e426cd9d05c10f3143d11e2b382d4eddaf403aab1a72738b888"
+    },
+    {
+      "path": "benchmarks/results/adaptive/adversarial-100.json",
+      "sha256": "d4f936025eea070ddf4bafcb8b753b82e3a42a23d0b931459f7bd4f7ebf22be0"
+    },
+    {
+      "path": "benchmarks/results/adaptive/adversarial-300.json",
+      "sha256": "fc07e97ec8379121add82a1eb73194e1aa5b52a6a70c83beff1e604f67342567"
+    },
+    {
+      "path": "benchmarks/results/adaptive/clustered-100.json",
+      "sha256": "fa42686bc30213c353e7e4961ea19fd005626020ba9665d555f84c8a5d554263"
+    },
+    {
+      "path": "benchmarks/results/adaptive/clustered-300.json",
+      "sha256": "d81598ff7d29ad3006c050f1e19db341d36da0a445dca371ef2e1ac8c4871c30"
+    },
+    {
+      "path": "benchmarks/results/adaptive/exponential-100.json",
+      "sha256": "d9115dd786af85c15f2bb489115965d87ba1b98745a2cd61947129360f34854d"
+    },
+    {
+      "path": "benchmarks/results/adaptive/exponential-300.json",
+      "sha256": "11a1134b7329a04c92d276f5be11dcc6ce709c92faa992f19134890cad20d333"
+    },
+    {
+      "path": "benchmarks/results/adaptive/timestamps-100.json",
+      "sha256": "65f08b4bca6f8587d06b0483dc0851b9c6a403652048929bac3d54916bc3501d"
+    },
+    {
+      "path": "benchmarks/results/adaptive/timestamps-300.json",
+      "sha256": "d76a67ee8bd63a7c6d5534ece700999a2c84a6a2077eb1c341ef0e13bac2d41e"
+    },
+    {
+      "path": "benchmarks/results/adaptive/uniform-100.json",
+      "sha256": "82d22d97251e1c3d3992e8b1dc5dae87ade6002b4ecc4704ca49dffc74f8e3d5"
+    },
+    {
+      "path": "benchmarks/results/adaptive/uniform-300.json",
+      "sha256": "5a384111214060ecfdefcd661a343921cdd90fc0e468414a4a0dfeb098f3ab8d"
+    },
+    {
+      "path": "benchmarks/results/native/cache-small/manifest.json",
+      "sha256": "176bbe4f47efff1317f49b9480aaeafb3c22faf86566f4dbdc706d25b30ed3d0"
+    },
+    {
+      "path": "benchmarks/results/native/cache-small/rnis_binary.callgrind",
+      "sha256": "646cba563b875dddfbcb71b4a9e8df632c5b397b9b3a240555ffd8ab0fb19a33"
+    },
+    {
+      "path": "benchmarks/results/native/cache-small/rnis_scalar_small.callgrind",
+      "sha256": "d1a661a393ccc3ff334b2a29a34ce99dbf56b038381737a51dc7939d6455096a"
+    },
+    {
+      "path": "benchmarks/results/native/cache-small/rnis_simd_small.callgrind",
+      "sha256": "565acb37a253b6c93452e03240c25eece13acacf801ecdb361ef5eae71aa660b"
+    },
+    {
+      "path": "benchmarks/results/native/cache/hash_set.callgrind",
+      "sha256": "6ca440569dfb96cdae1265b5e07f06e606bd2d2dbb45a1a7a6f06101fe90636c"
+    },
+    {
+      "path": "benchmarks/results/native/cache/manifest.json",
+      "sha256": "fb6e52daf509622e2588fa5bbb01346e2d353ff7b6c34aea5ef2ce39e6d22079"
+    },
+    {
+      "path": "benchmarks/results/native/cache/rnis_binary.callgrind",
+      "sha256": "873f6b80cd7e3ead2b0eeb11e484c196f1b7ef438001a47ce26c399a4c0cd397"
+    },
+    {
+      "path": "benchmarks/results/native/cache/rnis_simd_small.callgrind",
+      "sha256": "58a1006f550f7345c63c1565004dd3e8b0fd5a8511dc94f7edac06708e3b26b2"
+    },
+    {
+      "path": "benchmarks/results/native/cache/sorted_binary.callgrind",
+      "sha256": "b79f68f292d065cc201373295b6d03597418ec043f485dfbbf7bbf65107f3635"
+    },
+    {
+      "path": "benchmarks/results/native/cache/sorted_simd_scan.callgrind",
+      "sha256": "408398991f91f903ee2e98e87e04fb288ca2a7d4f3132dcb0c9eba8ee4bf7654"
+    },
+    {
+      "path": "benchmarks/results/native/default/adversarial64-1000.input",
+      "sha256": "fd27a9c236413ae01e1db6931e90859cf0e5af4f5d6f58467f35a6741929da54"
+    },
+    {
+      "path": "benchmarks/results/native/default/adversarial64-1000.json",
+      "sha256": "777cfb6ac32d6a3f2493356a3da2a5128707f7a2669a2ada0956ade94dba3b90"
+    },
+    {
+      "path": "benchmarks/results/native/default/adversarial64-10000.input",
+      "sha256": "d637e9b5ac804612e3f81df8f010aec64ad0d84124a5ea983bbe62a93bb431d2"
+    },
+    {
+      "path": "benchmarks/results/native/default/adversarial64-10000.json",
+      "sha256": "d3d685dd17c0fcfdd4f3c6748edfe320bf37e614aff0d2460f2c3aa3c1657f51"
+    },
+    {
+      "path": "benchmarks/results/native/default/duplicates-1000.input",
+      "sha256": "36446475389480b7716901d466bea1e2217aec12a67d03b2ce5790e0f2d70ff1"
+    },
+    {
+      "path": "benchmarks/results/native/default/duplicates-1000.json",
+      "sha256": "7b11701aac4ae875152c101a55a9253cd440c8287ca939a08efd11da48acaad4"
+    },
+    {
+      "path": "benchmarks/results/native/default/duplicates-10000.input",
+      "sha256": "e978f20dbdb02da9dc24fb28109451910b5e2fd8de3da7c04159e58c6eb751ac"
+    },
+    {
+      "path": "benchmarks/results/native/default/duplicates-10000.json",
+      "sha256": "cc851d88768030198d077a803dbd80fd2a42710392113fcf94d44458d462f065"
+    },
+    {
+      "path": "benchmarks/results/native/default/timestamps-300.input",
+      "sha256": "a25efc31075e5d2f67c4f64d07fe87ef42fbccfea4973306aa0430f0db11c42e"
+    },
+    {
+      "path": "benchmarks/results/native/default/timestamps-300.json",
+      "sha256": "070c451d2bedb1c8fd091e1257f76a5f5019639233568428394e3a73dab0283f"
+    },
+    {
+      "path": "benchmarks/results/native/default/timestamps-471.input",
+      "sha256": "e6fc55c7c149acb60715e6994dcde25865c3a204dbcc578346888c7d6e5219d4"
+    },
+    {
+      "path": "benchmarks/results/native/default/timestamps-471.json",
+      "sha256": "d63117acfea9370f4c71c37deb166dcae67f3211862c64a1058c122cdea38484"
+    },
+    {
+      "path": "benchmarks/results/native/default/uniform-1000.input",
+      "sha256": "23caf16269c4e5ea2fd19836f721d2afc08d749f44acc07bf8aff6c2b0041fae"
+    },
+    {
+      "path": "benchmarks/results/native/default/uniform-1000.json",
+      "sha256": "e7b192d9644c5999f2528b4ea7fb7c878974b7c45c3c2db974111c109ee90c79"
+    },
+    {
+      "path": "benchmarks/results/native/default/uniform-10000.input",
+      "sha256": "0eab005b4d65ecb0bb2a71e34218278235b78da50d21cbdd20d46b01ae86ccb3"
+    },
+    {
+      "path": "benchmarks/results/native/default/uniform-10000.json",
+      "sha256": "20bb02bb7ea44dd496c875ff41e4d2fb538e81fbde63499689e13a136b0974f3"
+    },
+    {
+      "path": "benchmarks/results/native/small-fallback/sequential-16.input",
+      "sha256": "35ff0e1b69c640a46b923dc1238d16ca1702d6072510bd0239f8ac6ce71eb505"
+    },
+    {
+      "path": "benchmarks/results/native/small-fallback/sequential-16.json",
+      "sha256": "7f7d03e4e46059e3898c5fc072389d25c13a2eeff4492bbb321233d32385386c"
+    },
+    {
+      "path": "benchmarks/results/native/small-fallback/sequential-32.input",
+      "sha256": "411ab23ea26afb815ddb2210d6e5eefc94e8354fd8650a07613cd1b983e93708"
+    },
+    {
+      "path": "benchmarks/results/native/small-fallback/sequential-32.json",
+      "sha256": "1b0a0307215cfdd32dbbd54440e541eebd6054e1065ef55a3195aa31c55de90c"
+    },
+    {
+      "path": "benchmarks/results/smoke/adversarial-100.json",
+      "sha256": "c0e713d933dafb4cd460f043c45f60b7793dc7cce39f29fb46cc251799f49021"
+    },
+    {
+      "path": "benchmarks/results/smoke/adversarial-300.json",
+      "sha256": "456827ea52509bb83e65080e182561118f08b9f891224e69a21e37d7fcaa1c0b"
+    },
+    {
+      "path": "benchmarks/results/smoke/timestamps-100.json",
+      "sha256": "b69585c2982c7097b9784ca87ae2a69bf72e38d773d250031e44a337fe161de1"
+    },
+    {
+      "path": "benchmarks/results/smoke/timestamps-300.json",
+      "sha256": "e22793feff4cdc51713205b1be8d017a05aecc61395deb3424a5df949451448f"
+    },
+    {
+      "path": "benchmarks/results/smoke/uniform-100.json",
+      "sha256": "514ae3bfcf67460b2fc61d3b08684fc64150d8cd6acf1e30b77c1d35306653ee"
+    },
+    {
+      "path": "benchmarks/results/smoke/uniform-300.json",
+      "sha256": "d266ce99d61c5582955c38a7ce6630d14a310568d1d7b479f2c0d7cdb1505f20"
+    }
+  ],
+  "measurement_revisions": [
+    "a0f84747fc4f8a38549272dba7c5a1175f1c2a1d",
+    "d39a3acd58ce9e8877d5a772e087cdeb527aabb5",
+    "fe9b14ddabf7976fb0577a4700334d19f6f5ecd3"
+  ],
+  "native_uniform": [
+    {
+      "name": "rnis_binary",
+      "build_us": {
+        "median": 1359.959,
+        "minimum": 1359.958,
+        "maximum": 1585.833
+      },
+      "hit_ns": {
+        "median": 27.08,
+        "minimum": 25.83,
+        "maximum": 27.09
+      },
+      "retained_bytes": {
+        "median": 862456,
+        "minimum": 862456,
+        "maximum": 862456
+      },
+      "depth": 3
+    },
+    {
+      "name": "sorted_binary",
+      "build_us": {
+        "median": 167.0,
+        "minimum": 163.167,
+        "maximum": 213.75
+      },
+      "hit_ns": {
+        "median": 32.5,
+        "minimum": 32.5,
+        "maximum": 32.92
+      },
+      "retained_bytes": {
+        "median": 80000,
+        "minimum": 80000,
+        "maximum": 80000
+      },
+      "depth": null
+    },
+    {
+      "name": "hash_set",
+      "build_us": {
+        "median": 350.708,
+        "minimum": 345.375,
+        "maximum": 357.75
+      },
+      "hit_ns": {
+        "median": 10.83,
+        "minimum": 10.42,
+        "maximum": 11.25
+      },
+      "retained_bytes": {
+        "median": 330896,
+        "minimum": 330896,
+        "maximum": 330896
+      },
+      "depth": null
+    }
+  ],
+  "small_fallback": [
+    {
+      "name": "rnis_binary",
+      "build_us": {
+        "median": 6.583,
+        "minimum": 4.583,
+        "maximum": 6.875
+      },
+      "hit_ns": {
+        "median": 19.59,
+        "minimum": 18.33,
+        "maximum": 20.42
+      },
+      "retained_bytes": {
+        "median": 712,
+        "minimum": 712,
+        "maximum": 712
+      },
+      "depth": 1
+    },
+    {
+      "name": "rnis_scalar_small",
+      "build_us": {
+        "median": 6.75,
+        "minimum": 6.584,
+        "maximum": 6.833
+      },
+      "hit_ns": {
+        "median": 27.92,
+        "minimum": 27.91,
+        "maximum": 28.34
+      },
+      "retained_bytes": {
+        "median": 712,
+        "minimum": 712,
+        "maximum": 712
+      },
+      "depth": 1
+    },
+    {
+      "name": "rnis_simd_small",
+      "build_us": {
+        "median": 6.709,
+        "minimum": 6.667,
+        "maximum": 6.792
+      },
+      "hit_ns": {
+        "median": 29.17,
+        "minimum": 27.91,
+        "maximum": 32.5
+      },
+      "retained_bytes": {
+        "median": 712,
+        "minimum": 712,
+        "maximum": 712
+      },
+      "depth": 1
+    }
+  ],
+  "adaptive": [
+    {
+      "distribution": "uniform",
+      "name": "rnis",
+      "build_us": {
+        "median": 370.125,
+        "minimum": 345.959,
+        "maximum": 382.958
+      },
+      "hit_ns": {
+        "median": 465.0,
+        "minimum": 460.0,
+        "maximum": 472.08
+      },
+      "retained_bytes": {
+        "median": 41728,
+        "minimum": 41720,
+        "maximum": 41736
+      },
+      "depth": 3
+    },
+    {
+      "distribution": "uniform",
+      "name": "rnis_adaptive",
+      "build_us": {
+        "median": 1390.167,
+        "minimum": 1377.75,
+        "maximum": 1438.666
+      },
+      "hit_ns": {
+        "median": 467.92,
+        "minimum": 459.17,
+        "maximum": 481.25
+      },
+      "retained_bytes": {
+        "median": 51908,
+        "minimum": 51908,
+        "maximum": 51908
+      },
+      "depth": 2
+    },
+    {
+      "distribution": "exponential",
+      "name": "rnis",
+      "build_us": {
+        "median": 360.667,
+        "minimum": 354.459,
+        "maximum": 373.875
+      },
+      "hit_ns": {
+        "median": 500.83,
+        "minimum": 500.83,
+        "maximum": 502.08
+      },
+      "retained_bytes": {
+        "median": 36632,
+        "minimum": 36632,
+        "maximum": 36632
+      },
+      "depth": 3
+    },
+    {
+      "distribution": "exponential",
+      "name": "rnis_adaptive",
+      "build_us": {
+        "median": 1181.416,
+        "minimum": 1153.75,
+        "maximum": 1288.416
+      },
+      "hit_ns": {
+        "median": 720.0,
+        "minimum": 717.08,
+        "maximum": 765.83
+      },
+      "retained_bytes": {
+        "median": 41588,
+        "minimum": 41588,
+        "maximum": 41588
+      },
+      "depth": 2
+    },
+    {
+      "distribution": "clustered",
+      "name": "rnis",
+      "build_us": {
+        "median": 266.167,
+        "minimum": 265.708,
+        "maximum": 294.625
+      },
+      "hit_ns": {
+        "median": 557.92,
+        "minimum": 538.75,
+        "maximum": 579.58
+      },
+      "retained_bytes": {
+        "median": 21600,
+        "minimum": 21600,
+        "maximum": 21600
+      },
+      "depth": 3
+    },
+    {
+      "distribution": "clustered",
+      "name": "rnis_adaptive",
+      "build_us": {
+        "median": 709.666,
+        "minimum": 588.958,
+        "maximum": 728.625
+      },
+      "hit_ns": {
+        "median": 749.59,
+        "minimum": 691.66,
+        "maximum": 770.0
+      },
+      "retained_bytes": {
+        "median": 22920,
+        "minimum": 22920,
+        "maximum": 22920
+      },
+      "depth": 2
+    },
+    {
+      "distribution": "adversarial",
+      "name": "rnis",
+      "build_us": {
+        "median": 298.625,
+        "minimum": 294.084,
+        "maximum": 351.166
+      },
+      "hit_ns": {
+        "median": 482.91,
+        "minimum": 482.08,
+        "maximum": 487.5
+      },
+      "retained_bytes": {
+        "median": 31568,
+        "minimum": 31568,
+        "maximum": 31568
+      },
+      "depth": 2
+    },
+    {
+      "distribution": "adversarial",
+      "name": "rnis_adaptive",
+      "build_us": {
+        "median": 649.041,
+        "minimum": 645.666,
+        "maximum": 679.834
+      },
+      "hit_ns": {
+        "median": 670.0,
+        "minimum": 654.17,
+        "maximum": 674.17
+      },
+      "retained_bytes": {
+        "median": 30152,
+        "minimum": 30152,
+        "maximum": 30152
+      },
+      "depth": 2
+    },
+    {
+      "distribution": "timestamps",
+      "name": "rnis",
+      "build_us": {
+        "median": 411.292,
+        "minimum": 401.959,
+        "maximum": 415.5
+      },
+      "hit_ns": {
+        "median": 500.83,
+        "minimum": 492.92,
+        "maximum": 503.75
+      },
+      "retained_bytes": {
+        "median": 44992,
+        "minimum": 44992,
+        "maximum": 44992
+      },
+      "depth": 4
+    },
+    {
+      "distribution": "timestamps",
+      "name": "rnis_adaptive",
+      "build_us": {
+        "median": 1544.708,
+        "minimum": 1516.75,
+        "maximum": 1548.458
+      },
+      "hit_ns": {
+        "median": 499.17,
+        "minimum": 486.67,
+        "maximum": 540.0
+      },
+      "retained_bytes": {
+        "median": 54944,
+        "minimum": 54944,
+        "maximum": 54944
+      },
+      "depth": 2
+    }
+  ],
+  "cache": [
+    {
+      "name": "rnis_binary",
+      "instructions": 534251,
+      "data_misses": 11492,
+      "branch_misses": 4694
+    },
+    {
+      "name": "rnis_simd_small",
+      "instructions": 534251,
+      "data_misses": 11492,
+      "branch_misses": 4694
+    },
+    {
+      "name": "sorted_binary",
+      "instructions": 981906,
+      "data_misses": 7426,
+      "branch_misses": 33494
+    },
+    {
+      "name": "sorted_simd_scan",
+      "instructions": 273377988,
+      "data_misses": 5919721,
+      "branch_misses": 6114
+    },
+    {
+      "name": "hash_set",
+      "instructions": 144670,
+      "data_misses": 14801,
+      "branch_misses": 4476
+    }
+  ],
+  "hardware": "Apple M1",
+  "native_compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "timestamp_records": 471
+}

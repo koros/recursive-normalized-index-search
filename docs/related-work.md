@@ -69,6 +69,7 @@ adversaries require a separately labeled fixed-width dataset for native code.
 
 The literature already contains recursive model routing, distribution-sensitive
 search, and numeric bucketing. The current evidence supports investigation of
-tradeoffs, not a claim that this combination is new. Broader coverage of learned
-indexes and distribution sorting, plus a systematic novelty review, remains part
-of the final research report.
+tradeoffs, not a claim that this combination is new. The [research report](research-report.md) adds original interpolation-search and
+learned-index benchmarking sources and synthesizes the current evidence. An
+exhaustive priority review remains open; the scoped review does not establish
+novelty.

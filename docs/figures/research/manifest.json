@@ -1,0 +1,11 @@
+{
+  "data_sha256": "88f71719020b12415753e4e2578a6b88ac43fbca5cfef896155cbc7a7c0fe539",
+  "generator_sha256": "3af453905db4aa59408148a8cd58cc273a062991946d86b2f20f9f41a47d9572",
+  "matplotlib_version": "3.11.2",
+  "files": {
+    "native-tradeoffs.png": "9a99c2e81719d3ae6d8d0ad9874ed4e0a6676a42af63bd47348b64b5598d289f",
+    "native-tradeoffs.svg": "84f25e094152d6f9ae03db8cc1daa987e908aee160ccf0efeda77d175cbb1d09",
+    "adaptive-tradeoffs.png": "f4d50ac6286e3fba9596f1928b4e9bbb5b540b9b403330e9ad6ce6891a6ef780",
+    "adaptive-tradeoffs.svg": "ac86e967c01d20b0b369ec24daaf3e714dbabc8ede208b28d9c48a675672612a"
+  }
+}

@@ -3,3 +3,6 @@ benchmarks/results/native/**/*.input -whitespace
 benchmarks/results/native/**/*.callgrind -whitespace
 benchmarks/results/native/**/*.annotated.txt -whitespace
 benchmarks/results/native/**/*.stderr.txt -whitespace
+
+# Keep generated Matplotlib vector exports byte-for-byte.
+docs/figures/research/*.svg -text -whitespace
