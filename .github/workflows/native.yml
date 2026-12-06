@@ -22,3 +22,29 @@ jobs:
               ASAN_OPTIONS=detect_leaks=1 native/build/memory-sanitized "$algorithm" 1 32 65536 1 < native/check.input
             done
           '
+
+  learned:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -e '.[dev]'
+      - name: Fetch and verify pinned comparators
+        run: python -m benchmarks.learned_build --fetch --test
+      - name: Count oracles and benchmark protocol
+        run: RNIS_REQUIRE_LEARNED=1 python -m pytest --no-cov tests/test_learned.py
+      - run: docker build -t rnis-research:local -f native/Dockerfile native
+      - name: Learned formatting, address and undefined sanitizers
+        run: |
+          docker run --rm -v "$PWD:/work" rnis-research:local sh -ec '
+            clang-format --dry-run --Werror native/learned.hpp native/learned_bench.cpp native/learned_probe.cpp native/learned_tests.cpp native/compat/x86intrin.h
+            flags="-std=c++17 -O1 -g -Wall -Wextra -Werror -DRNIS_ALEX_PORTABLE_BITMAP -I native/compat -I native/include -isystem native/build/pgm-portable/include -isystem native/build/alex-portable/src/core -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer"
+            g++ $flags native/learned_tests.cpp -o native/build/learned-tests-linux
+            ASAN_OPTIONS=detect_leaks=1 native/build/learned-tests-linux
+            g++ $flags -DRNIS_TRACK_ALLOCATIONS native/learned_bench.cpp -o native/build/learned-memory-linux
+            for algorithm in rnis_counts pgm16_adapted pgm64_adapted alex_portable sorted_counts hash_counts; do
+              ASAN_OPTIONS=detect_leaks=1 native/build/learned-memory-linux "$algorithm" 1 32 65536 1 012 < native/learned.check.input
+            done
+          '

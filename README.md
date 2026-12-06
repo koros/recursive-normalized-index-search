@@ -9,6 +9,10 @@ audited results, figures, related work, and open questions. Run
 this requires the recorded Git history. No novelty or broad performance advantage
 is claimed.
 
+The optional [pinned PGM/ALEX comparison](docs/native-learned.md) adds actual
+native learned-index implementations with documented portability repairs and a
+separate common multiset protocol.
+
 ## Run locally
 ```sh
 python3 -m venv .venv

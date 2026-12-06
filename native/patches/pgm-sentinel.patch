@@ -1,0 +1,15 @@
+--- a/include/pgm/pgm_index.hpp
++++ b/include/pgm/pgm_index.hpp
+@@ -104,7 +104,11 @@
+             if (segments.back() == sentinel)
+                 --n_segments;
+             else {
+-                if (segments.back()(sentinel - 1) < last_n)
++                if (static_cast<long double>(segments.back().slope) *
++                        (static_cast<long double>(sentinel - 1) -
++                         static_cast<long double>(segments.back().key)) +
++                        static_cast<long double>(segments.back().intercept) <
++                    static_cast<long double>(last_n))
+                     segments.emplace_back(*std::prev(last) + 1, 0, last_n); // Ensure keys > last are mapped to last_n
+                 segments.emplace_back(sentinel, 0, last_n);
+             }

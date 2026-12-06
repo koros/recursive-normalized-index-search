@@ -166,6 +166,7 @@ void measure(const Input &input, Build build, Lookup lookup, unsigned warmup) {
 #endif
 }
 
+#ifndef RNIS_BENCH_NO_MAIN
 int main(int argc, char **argv) {
     try {
         if (argc != 6 && argc != 7)
@@ -241,3 +242,5 @@ int main(int argc, char **argv) {
         return 1;
     }
 }
+
+#endif

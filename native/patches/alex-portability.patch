@@ -1,0 +1,44 @@
+--- a/src/core/alex_base.h
++++ b/src/core/alex_base.h
+@@ -167,7 +167,7 @@
+ // Extract the rightmost 1 in the binary representation.
+ // e.g. extract_rightmost_one(010100100) = 000000100
+ inline uint64_t extract_rightmost_one(uint64_t value) {
+-  return value & -static_cast<int64_t>(value);
++  return value & (uint64_t{0} - value);
+ }
+ 
+ // Remove the rightmost 1 in the binary representation.
+@@ -375,7 +375,11 @@
+ 
+  public:
+   explicit CPUID(unsigned i, unsigned j) {
+-#ifdef _WIN32
++#ifdef RNIS_ALEX_PORTABLE_BITMAP
++    (void)i;
++    (void)j;
++    regs[0] = regs[1] = regs[2] = regs[3] = 0;
++#elif defined(_WIN32)
+     __cpuidex((int*)regs, (int)i, (int)j);
+ #else
+     asm volatile("cpuid"
+--- a/src/core/alex.h
++++ b/src/core/alex.h
+@@ -623,11 +623,13 @@
+     if (node == nullptr) {
+       return;
+     } else if (node->is_leaf_) {
+-      data_node_allocator().destroy(static_cast<data_node_type*>(node));
+-      data_node_allocator().deallocate(static_cast<data_node_type*>(node), 1);
++      auto* typed_node = static_cast<data_node_type*>(node);
++      data_node_allocator().destroy(typed_node);
++      data_node_allocator().deallocate(typed_node, 1);
+     } else {
+-      model_node_allocator().destroy(static_cast<model_node_type*>(node));
+-      model_node_allocator().deallocate(static_cast<model_node_type*>(node), 1);
++      auto* typed_node = static_cast<model_node_type*>(node);
++      model_node_allocator().destroy(typed_node);
++      model_node_allocator().deallocate(typed_node, 1);
+     }
+   }
+ 

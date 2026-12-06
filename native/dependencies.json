@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "dependencies": [
+    {
+      "name": "pgm",
+      "url": "https://github.com/gvinciguerra/PGM-index.git",
+      "commit": "c6fcf3d34e55eb0061b01e2f49dfcbdb711f1407",
+      "tree": "b7e6003821e06ec7901617ccdf8d31c1cff1fe46",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "alex",
+      "url": "https://github.com/microsoft/ALEX.git",
+      "commit": "4370da6aa8b509fdc9b0d2c49faa0624b0078589",
+      "tree": "641e871fab47d466ba9505de1244fa9c71f63f99",
+      "license_sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b"
+    }
+  ]
+}
