@@ -64,3 +64,12 @@ and successor queries over baseline construction. `OrderedAdaptiveRNIS` applies
 the same ordered routing to experimental mappings. Both are static snapshots.
 Run `python examples/ordered_queries.py`; see [ordered API and costs](docs/ordered-operations.md)
 and the separate [insertion/deletion and rebuild design](docs/update-design.md).
+
+## Native performance work
+
+The separate C++17 implementation uses contiguous node/child/fallback arrays,
+exact int64 routing, and opt-in SIMD fallback scans. Run
+`python -m benchmarks.native_build --test` and `python -m benchmarks.native_sweep`.
+See [native methodology](docs/native-performance.md) for same-language baselines,
+allocation accounting, cache/branch simulation, plotting, and limitations.
+Python implementations remain unchanged.

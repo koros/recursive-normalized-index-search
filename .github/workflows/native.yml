@@ -1,0 +1,24 @@
+name: Native checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  sanitizers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t rnis-research:local -f native/Dockerfile native
+      - name: Format, address/undefined sanitizers, SIMD and scalar oracles
+        run: |
+          mkdir -p native/build
+          docker run --rm -v "$PWD:/work" rnis-research:local sh -ec '
+            clang-format --dry-run --Werror native/include/rnis.hpp native/alloc.hpp native/tests.cpp native/bench.cpp native/probe.cpp
+            g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -fsanitize=address,undefined -fno-omit-frame-pointer -I native/include native/tests.cpp -o native/build/tests-sanitized
+            ASAN_OPTIONS=detect_leaks=1 native/build/tests-sanitized
+            g++ -std=c++17 -O2 -DRNIS_DISABLE_SIMD -Wall -Wextra -Werror -I native/include native/tests.cpp -o native/build/tests-scalar-linux
+            native/build/tests-scalar-linux
+            g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -fsanitize=address,undefined -fno-omit-frame-pointer -DRNIS_TRACK_ALLOCATIONS -I native/include native/bench.cpp -o native/build/memory-sanitized
+            for algorithm in rnis_binary rnis_scalar_small rnis_simd_small sorted_binary sorted_interpolation sorted_scalar_scan sorted_simd_scan hash_set; do
+              ASAN_OPTIONS=detect_leaks=1 native/build/memory-sanitized "$algorithm" 1 32 65536 1 < native/check.input
+            done
+          '
