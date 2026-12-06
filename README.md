@@ -12,7 +12,7 @@ python benchmarks/run.py --n 10000 --distribution exponential
 ```
 Alternatively use `PYTHONPATH=src` with Python commands without installing dependencies.
 
-Read AGENTS.md for Codex handoff and docs/design.md for algorithm details. Benchmark output is JSON; the baseline measures membership, not count or range queries. It is a smoke benchmark, not publication-quality evidence.
+Read AGENTS.md for Codex handoff and docs/design.md for algorithm details. Benchmark output is JSON; the baseline measures membership, not count or range queries. See [benchmark methodology](docs/benchmarks.md) for repeated trials, workload definitions, allocation measurements, raw JSON, and plotting. Small smoke runs are not publication-quality evidence.
 
 ## Development checks
 
@@ -37,3 +37,12 @@ For the exact development dependency versions used during hardening, install
 `pip install -r requirements-dev.lock` before `pip install -e .`. The lock records
 the Python 3.13 development environment; CI installs the declared dependency
 ranges to check compatibility across supported Python versions.
+
+
+## Comparison plots
+
+Install `pip install -e '.[dev,benchmark]'`, then run `python -m benchmarks.smoke`
+and `python -m benchmarks.plot benchmarks/results/smoke/*.json --output-dir benchmarks/plots/smoke`.
+The harness includes Python binary and interpolation search plus native-backed
+`bisect` and `set` references. It separates build time, hit/miss lookup timing,
+and traced allocations. See the methodology before interpreting results.

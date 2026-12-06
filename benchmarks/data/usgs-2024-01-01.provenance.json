@@ -1,0 +1,11 @@
+{
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2024-01-02&orderby=time-asc",
+  "documentation": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+  "retrieved_at_utc": "2026-12-06T13:53:21.003970+00:00",
+  "sha256": "c6d2d6525d5c7af01ba5c405fe23cecf3043266823a530b0662c266fdb367b0d",
+  "records": 471,
+  "minimum_epoch_ms": 1704067220753,
+  "maximum_epoch_ms": 1704153354690,
+  "field": "features[].properties.time",
+  "unit": "milliseconds since Unix epoch"
+}
