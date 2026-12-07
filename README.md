@@ -115,3 +115,8 @@ explicit stable fallback. Flat/native/parallel/GPU sorting remain future work.
 The [expanded sorting comparison](docs/sorting-comparison.md) compares both RNIS
 variants with quick, merge, heap, insertion, counting, radix, recursive bucket
 and production built-in sorting at larger sizes and across input orders.
+
+The [Inflection Sort comparison](docs/inflection-comparison.md) adds a labeled
+Python V5 port to the same-runtime sorting analysis and a separate trace-free
+Node track for the five supplied Inflection versions. See the
+[source/adaptation method](docs/inflection-method.md).

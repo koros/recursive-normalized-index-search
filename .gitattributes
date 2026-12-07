@@ -22,3 +22,6 @@ docs/sorting-results.csv -text -whitespace
 
 # Preserve exported expanded-comparison vectors.
 docs/figures/sorting-comparison/*.svg -text -whitespace
+
+# Preserve Inflection comparison vector exports.
+docs/figures/inflection-comparison/*.svg -text -whitespace
