@@ -65,3 +65,14 @@ verified Flashsort/Proxmap/learned sorting, statistical dataset families beyond
 the existing generators, independent-seed sorting studies, formal expected
 bounds, Rust/C++ sorting, parallel/GPU processing and the full dashboard remain
 open. The initial generated HTML is a local static report, not a deployed site.
+
+
+## Initial sorting increment completed locally
+
+281 tests pass with 99.67% branch coverage across the package; the new sorting
+API and CLI pass mypy. The first six-distribution suite records 12 configurations
+and 252 validated sorting trials, with separate memory/diagnostic passes.
+Generated [results](sorting-results.md) preserve the unfavorable production
+comparison, raw JSON and all exports. Existing search evidence audits still pass.
+GitHub issue comments record local progress; code/report publication and remote
+review have not occurred, so milestones and issues remain open.

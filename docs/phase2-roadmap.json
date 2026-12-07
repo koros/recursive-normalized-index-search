@@ -24,7 +24,11 @@
           ],
           "depends_on": [],
           "number": 1,
-          "url": "https://github.com/koros/recursive-normalized-index-search/issues/1"
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/1",
+          "local_progress": {
+            "status": "implemented locally; remote review pending",
+            "comment_url": "https://github.com/koros/recursive-normalized-index-search/issues/1#issuecomment-7484423545"
+          }
         },
         {
           "key": "7.2",
@@ -43,7 +47,11 @@
             "7.1"
           ],
           "number": 2,
-          "url": "https://github.com/koros/recursive-normalized-index-search/issues/2"
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/2",
+          "local_progress": {
+            "status": "implemented locally; remote review pending",
+            "comment_url": "https://github.com/koros/recursive-normalized-index-search/issues/2#issuecomment-7484423965"
+          }
         }
       ],
       "github_number": 1,
@@ -113,7 +121,11 @@
             "7.1"
           ],
           "number": 5,
-          "url": "https://github.com/koros/recursive-normalized-index-search/issues/5"
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/5",
+          "local_progress": {
+            "status": "implemented locally; remote review pending",
+            "comment_url": "https://github.com/koros/recursive-normalized-index-search/issues/5#issuecomment-7484424433"
+          }
         },
         {
           "key": "9.2",
@@ -201,7 +213,11 @@
             "9.1"
           ],
           "number": 9,
-          "url": "https://github.com/koros/recursive-normalized-index-search/issues/9"
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/9",
+          "local_progress": {
+            "status": "implemented locally; remote review pending",
+            "comment_url": "https://github.com/koros/recursive-normalized-index-search/issues/9#issuecomment-7484424934"
+          }
         },
         {
           "key": "11.2",
