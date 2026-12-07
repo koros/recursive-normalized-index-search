@@ -129,3 +129,27 @@ quick, merge and bounded signed-offset radix references are Track A; built-in
 `sorted()` is labeled production Track B. No pure-Python/native comparison
 isolates algorithmic efficiency. [Generated results](sorting-results.md) include
 raw JSON, trial variability, CSV, static HTML and PNG/SVG/PDF figures.
+
+
+## Expanded sorting comparison
+
+The separate [ten-entry comparison](sorting-comparison.md) adds educational heap,
+dense counting and insertion sorts without changing the original seven-entry
+cohort. It compares 1,000/10,000-record inputs in four orders across uniform,
+duplicate-heavy and huge-outlier datasets. All interfaces return fresh lists;
+heap/insertion operate on an internal copy. Dense counting uses an offset array
+and rejects spans beyond `min(1000000, max(256, 32*n))`; insertion rejects n > 2000.
+These are declared experimental limits, not universal algorithm restrictions.
+
+```sh
+python -m benchmarks.sorting_comparison --run --directory /tmp/rnis-comparison
+python -m benchmarks.sorting_comparison --run --resume --directory /tmp/rnis-comparison
+python -m benchmarks.sorting_comparison --write
+python -m benchmarks.sorting_comparison --check
+```
+
+The suite takes multiple minutes on some machines because memory and warmup
+passes are separate. It preserves raw timings/skips and generates CSV plus
+PNG/SVG/PDF comparisons; no physical-memory or cache measurements are implied.
+For individual runs, `benchmarks.sorting_bench --algorithms` explicitly selects
+supported algorithms; omitting it retains the original seven-algorithm default.

@@ -111,3 +111,7 @@ See the [stable sorting API, guards and bounds](docs/sorting.md) and
 [sorting measurements and figures](docs/sorting-results.md). The baseline
 partitions mathematically and raises at resource guards; the hybrid uses an
 explicit stable fallback. Flat/native/parallel/GPU sorting remain future work.
+
+The [expanded sorting comparison](docs/sorting-comparison.md) compares both RNIS
+variants with quick, merge, heap, insertion, counting, radix, recursive bucket
+and production built-in sorting at larger sizes and across input orders.

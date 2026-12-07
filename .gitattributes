@@ -19,3 +19,6 @@ docs/figures/learned-seeds/*.svg -text -whitespace
 # Preserve generated sorting figure vectors and CSV newlines.
 docs/figures/sorting/*.svg -text -whitespace
 docs/sorting-results.csv -text -whitespace
+
+# Preserve exported expanded-comparison vectors.
+docs/figures/sorting-comparison/*.svg -text -whitespace
