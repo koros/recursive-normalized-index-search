@@ -78,4 +78,3 @@ Local reproducible reports first; external publication requires approval.
 
 - [17.1: Local generated search/sort research report](https://github.com/koros/recursive-normalized-index-search/issues/21) — dependencies: 11.1.
 - [17.2: Consolidate research findings and publication review](https://github.com/koros/recursive-normalized-index-search/issues/22) — dependencies: 17.1, 15.2.
-
