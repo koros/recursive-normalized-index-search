@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "repository": "koros/recursive-normalized-index-search",
+  "baseline_commit": "65864eb4d2c6c2821adb2a59b0310c1a151056e4",
+  "milestones": [
+    {
+      "logical_number": 7,
+      "title": "7 \u2014 RNIS sorting implementation",
+      "description": "Baseline and bounded hybrid sorting with exact integer routing, stable record semantics, diagnostics and resource guards.",
+      "issues": [
+        {
+          "key": "7.1",
+          "title": "Standalone RNIS-Sort baseline and hybrid",
+          "acceptance": [
+            "Matches sorted() and preserves identities/multiplicities on property tests.",
+            "Negative and huge integers, empty and identical partitions pass.",
+            "Baseline never silently uses comparison fallback; hybrid terminates within configured depth.",
+            "Static search modules and historical evidence stay unchanged."
+          ],
+          "labels": [
+            "algorithm",
+            "sorting",
+            "testing"
+          ],
+          "depends_on": [],
+          "number": 1,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/1"
+        },
+        {
+          "key": "7.2",
+          "title": "Sorting resource, stability and instrumentation contracts",
+          "acceptance": [
+            "Document bucket/item budgets separately from physical byte limits.",
+            "Test key extraction once, stable equal-key records, rejected configurations and limit failures.",
+            "Report depth, bucket occupancy, index calculations and fallback reasons."
+          ],
+          "labels": [
+            "sorting",
+            "memory",
+            "documentation"
+          ],
+          "depends_on": [
+            "7.1"
+          ],
+          "number": 2,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/2"
+        }
+      ],
+      "github_number": 1,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/1"
+    },
+    {
+      "logical_number": 8,
+      "title": "8 \u2014 Comparative search benchmarking",
+      "description": "Extend existing validated search cohorts without duplicating their completed coverage.",
+      "issues": [
+        {
+          "key": "8.1",
+          "title": "Expand search workload matrix and unsupported-operation schema",
+          "acceptance": [
+            "Add hot, sequential, boundary, range and nearest workloads with identical semantics.",
+            "Keep membership, count and matching-record operations distinct; unsupported metrics are null."
+          ],
+          "labels": [
+            "searching",
+            "benchmarking"
+          ],
+          "depends_on": [],
+          "number": 3,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/3"
+        },
+        {
+          "key": "8.2",
+          "title": "Integrate remaining established native index comparators",
+          "acceptance": [
+            "Pin authentic RMI/IST/ART implementations and dependencies; no surrogate labels.",
+            "Validate duplicates, misses and total training/build costs against native RNIS.",
+            "Keep existing PGM/ALEX adapted cohorts reproducible."
+          ],
+          "labels": [
+            "searching",
+            "research",
+            "performance"
+          ],
+          "depends_on": [
+            "8.1"
+          ],
+          "number": 4,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/4"
+        }
+      ],
+      "github_number": 2,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/2"
+    },
+    {
+      "logical_number": 9,
+      "title": "9 \u2014 Comparative sorting benchmarking",
+      "description": "Separate educational same-language references from production implementations.",
+      "issues": [
+        {
+          "key": "9.1",
+          "title": "Sorting runner and first same-input comparison suite",
+          "acceptance": [
+            "Validate each sort against sorted() outside timed regions.",
+            "Record copying, timing, warmup, randomized order, separate traced memory and correctness.",
+            "Include quick, merge, radix, recursive bucket references and labeled built-in sorted()."
+          ],
+          "labels": [
+            "sorting",
+            "benchmarking"
+          ],
+          "depends_on": [
+            "7.1"
+          ],
+          "number": 5,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/5"
+        },
+        {
+          "key": "9.2",
+          "title": "Verified Flashsort, Proxmap and learned-sort comparisons",
+          "acceptance": [
+            "Verify primary citations and authentic implementations before naming comparators.",
+            "Use bounded workloads and record timeout/unsupported skips.",
+            "Separate native production comparisons from Python references."
+          ],
+          "labels": [
+            "sorting",
+            "research"
+          ],
+          "depends_on": [
+            "9.1"
+          ],
+          "number": 6,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/6"
+        }
+      ],
+      "github_number": 3,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/3"
+    },
+    {
+      "logical_number": 10,
+      "title": "10 \u2014 Dataset generation and experimental design",
+      "description": "Reuse deterministic generators; extend distribution, ordering and resource dimensions.",
+      "issues": [
+        {
+          "key": "10.1",
+          "title": "Separate value distributions from input ordering",
+          "acceptance": [
+            "Add deterministic ascending, descending, nearly sorted, blocks and alternating orders.",
+            "Record parameters, range, duplicate ratio, key type and checksum.",
+            "Test at least six distributions and resource-size rejection."
+          ],
+          "labels": [
+            "benchmarking",
+            "testing"
+          ],
+          "depends_on": [],
+          "number": 7,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/7"
+        },
+        {
+          "key": "10.2",
+          "title": "Extend adversarial and real-data provenance coverage",
+          "acceptance": [
+            "Add geometric and unbalanced inputs plus new licensed real snapshots.",
+            "Record provenance, licensing and preprocessing; avoid routine billion-item generation.",
+            "Check deterministic regeneration and expected statistical properties."
+          ],
+          "labels": [
+            "research",
+            "benchmarking"
+          ],
+          "depends_on": [
+            "10.1"
+          ],
+          "number": 8,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/8"
+        }
+      ],
+      "github_number": 4,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/4"
+    },
+    {
+      "logical_number": 11,
+      "title": "11 \u2014 Performance curves and visualization",
+      "description": "Automatic, auditable figures with explicit theoretical/empirical distinctions.",
+      "issues": [
+        {
+          "key": "11.1",
+          "title": "Sorting time, throughput and memory curves",
+          "acceptance": [
+            "Generate PNG/SVG/PDF and underlying CSV directly from raw records.",
+            "Label implementation tracks, hardware, units and trial min-max.",
+            "Keep skips absent and unfavorable results visible."
+          ],
+          "labels": [
+            "visualization",
+            "sorting"
+          ],
+          "depends_on": [
+            "9.1"
+          ],
+          "number": 9,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/9"
+        },
+        {
+          "key": "11.2",
+          "title": "Complexity, allocation and break-even analysis",
+          "acceptance": [
+            "Plot theoretical functions separately from time data.",
+            "Compute total build-plus-query cost and report never-break-even cases.",
+            "Add alpha/occupancy/depth plots with resource guards and stated assumptions."
+          ],
+          "labels": [
+            "visualization",
+            "mathematics"
+          ],
+          "depends_on": [
+            "11.1",
+            "8.1"
+          ],
+          "number": 10,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/10"
+        }
+      ],
+      "github_number": 5,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/5"
+    },
+    {
+      "logical_number": 12,
+      "title": "12 \u2014 Adaptive normalization",
+      "description": "Extend existing experimental mappings without altering the linear baseline.",
+      "issues": [
+        {
+          "key": "12.1",
+          "title": "Compare global/local selectors and bucket-allocation policies",
+          "acceptance": [
+            "Reuse tested linear/log/sqrt/piecewise models.",
+            "Measure selection/evaluation costs, monotonicity and termination.",
+            "Include negative results across distributions."
+          ],
+          "labels": [
+            "algorithm",
+            "mathematics",
+            "optimization"
+          ],
+          "depends_on": [
+            "9.1"
+          ],
+          "number": 11,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/11"
+        },
+        {
+          "key": "12.2",
+          "title": "Investigate CDF, power and lightweight learned models",
+          "acceptance": [
+            "Validate numerical domains, overflow and absent-key correction.",
+            "Store and reuse exactly the selected construction model for queries.",
+            "Compare total time and memory against fixed mappings."
+          ],
+          "labels": [
+            "research",
+            "algorithm"
+          ],
+          "depends_on": [
+            "12.1"
+          ],
+          "number": 12,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/12"
+        }
+      ],
+      "github_number": 6,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/6"
+    },
+    {
+      "logical_number": 13,
+      "title": "13 \u2014 Contiguous memory and cache optimization",
+      "description": "Flat sorting remains distinct from the existing native contiguous search index.",
+      "issues": [
+        {
+          "key": "13.1",
+          "title": "RNIS-Sort-Flat histogram prefix-sum scatter",
+          "acceptance": [
+            "Match baseline output and stable record semantics.",
+            "Record allocations and temporary/retained memory against recursive buckets.",
+            "Support explicit buffer budgets and prove the claimed auxiliary bound."
+          ],
+          "labels": [
+            "sorting",
+            "memory",
+            "optimization"
+          ],
+          "depends_on": [
+            "7.1",
+            "9.1"
+          ],
+          "number": 13,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/13"
+        },
+        {
+          "key": "13.2",
+          "title": "Profile sparse layout, buffer reuse and SIMD candidates",
+          "acceptance": [
+            "Measure physical counters where supported; label simulation separately.",
+            "Keep equivalent key widths, compiler flags and semantics.",
+            "Preserve scalar correctness and document unsupported hardware."
+          ],
+          "labels": [
+            "performance",
+            "optimization"
+          ],
+          "depends_on": [
+            "13.1"
+          ],
+          "number": 14,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/14"
+        }
+      ],
+      "github_number": 7,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/7"
+    },
+    {
+      "logical_number": 14,
+      "title": "14 \u2014 Unified sorting and searching",
+      "description": "Define precise sorted-array and retained-routing operations before optimizing.",
+      "issues": [
+        {
+          "key": "14.1",
+          "title": "Specify and test unified operation semantics",
+          "acceptance": [
+            "Define find/lower_bound/upper_bound/rank/select/nearest and duplicates.",
+            "Build sorted output with retained metadata and test consistency.",
+            "Keep static search and buffered updates compatible and separate."
+          ],
+          "labels": [
+            "sorting",
+            "searching",
+            "algorithm"
+          ],
+          "depends_on": [
+            "7.1"
+          ],
+          "number": 15,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/15"
+        },
+        {
+          "key": "14.2",
+          "title": "Measure mixed construction-plus-query workloads",
+          "acceptance": [
+            "Include sorting/preprocessing in total workload costs.",
+            "Compare sorted+binary/interpolation, hash and learned-index baselines.",
+            "Report memory and amortization without hiding never-break-even cases."
+          ],
+          "labels": [
+            "benchmarking",
+            "searching"
+          ],
+          "depends_on": [
+            "14.1",
+            "8.1"
+          ],
+          "number": 16,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/16"
+        }
+      ],
+      "github_number": 8,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/8"
+    },
+    {
+      "logical_number": 15,
+      "title": "15 \u2014 Formal mathematical analysis",
+      "description": "Prove applicable bounds and review precedents without novelty assumptions.",
+      "issues": [
+        {
+          "key": "15.1",
+          "title": "Sorting correctness, termination and conditional bounds",
+          "acceptance": [
+            "Prove monotone bucket ordering and multiset/stability preservation.",
+            "Analyze T(m)=O(m+B)+sum T(mi), balanced and unbalanced cases.",
+            "State arbitrary-integer bit costs, depth/budget failures and hybrid fallback assumptions."
+          ],
+          "labels": [
+            "mathematics",
+            "research"
+          ],
+          "depends_on": [
+            "7.1"
+          ],
+          "number": 17,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/17"
+        },
+        {
+          "key": "15.2",
+          "title": "Extend verified sorting literature review",
+          "acceptance": [
+            "Verify recursive distribution, Flashsort, Proxmap, interpolation, radix and learned-sort primary sources.",
+            "Document similarities/differences and negative results.",
+            "Do not transfer expected bounds without their assumptions."
+          ],
+          "labels": [
+            "research",
+            "documentation"
+          ],
+          "depends_on": [
+            "15.1"
+          ],
+          "number": 18,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/18"
+        }
+      ],
+      "github_number": 9,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/9"
+    },
+    {
+      "logical_number": 16,
+      "title": "16 \u2014 Native and parallel implementations",
+      "description": "Correct equivalent native sorting first; parallel/GPU only after measured baselines.",
+      "issues": [
+        {
+          "key": "16.1",
+          "title": "Native sorting parity and standard-library comparison",
+          "acceptance": [
+            "Implement fixed-width scalar sorting with checked/widened routing.",
+            "Run equivalent property/oracle tests, sanitizers and std::sort/stable_sort baselines.",
+            "Record compiler, hardware, flags and memory."
+          ],
+          "labels": [
+            "sorting",
+            "performance"
+          ],
+          "depends_on": [
+            "13.1",
+            "9.1"
+          ],
+          "number": 19,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/19"
+        },
+        {
+          "key": "16.2",
+          "title": "Parallel CPU and optional GPU construction/sorting study",
+          "acceptance": [
+            "Validate histogram/prefix/scatter and load balancing.",
+            "Measure scaling and allocation costs; report GPU transfer and end-to-end time.",
+            "Compare GPU primitives to authentic CUB where available and state unavailable hardware."
+          ],
+          "labels": [
+            "parallel-computing",
+            "gpu",
+            "performance"
+          ],
+          "depends_on": [
+            "16.1"
+          ],
+          "number": 20,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/20"
+        }
+      ],
+      "github_number": 10,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/10"
+    },
+    {
+      "logical_number": 17,
+      "title": "17 \u2014 Research dashboard and publication",
+      "description": "Local reproducible reports first; external publication requires approval.",
+      "issues": [
+        {
+          "key": "17.1",
+          "title": "Local generated search/sort research report",
+          "acceptance": [
+            "Filter operation, algorithm, dataset, size, hardware and metric.",
+            "Expose raw records, missing metrics, uncertainty and negative findings.",
+            "Generate lightweight local HTML without hosted deployment."
+          ],
+          "labels": [
+            "visualization",
+            "documentation"
+          ],
+          "depends_on": [
+            "11.1"
+          ],
+          "number": 21,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/21"
+        },
+        {
+          "key": "17.2",
+          "title": "Consolidate research findings and publication review",
+          "acceptance": [
+            "Integrate assumptions, citations, reproducibility, tradeoffs and threats to validity.",
+            "Assess acceptance criteria without marking partial milestones complete.",
+            "Obtain explicit approval before licensing or publishing."
+          ],
+          "labels": [
+            "research",
+            "documentation"
+          ],
+          "depends_on": [
+            "17.1",
+            "15.2"
+          ],
+          "number": 22,
+          "url": "https://github.com/koros/recursive-normalized-index-search/issues/22"
+        }
+      ],
+      "github_number": 11,
+      "url": "https://github.com/koros/recursive-normalized-index-search/milestone/11"
+    }
+  ],
+  "project_board_review": {
+    "status": "unavailable",
+    "reason": "Authenticated GitHub GraphQL credential lacks read:project permission; no board was created or modified."
+  }
+}

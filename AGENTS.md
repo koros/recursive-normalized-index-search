@@ -10,3 +10,26 @@ Preserve the baseline and create a reproducible research project. First inspect 
 6. Research report: formal bounds, assumptions, negative results, reproducibility and literature review.
 
 Use small reviewable commits, tests before optimization, explicit API changes, no fabricated results. Ask before selecting a license or publishing. Do not silently change baseline mapping.
+
+
+## Phase II — sorting and expanded research
+
+Use the same repository. Keep the original six milestones and historical
+archives intact. The expanded logical milestones 7–17, acceptance criteria,
+issue dependencies and actual GitHub URLs are in `docs/phase2-roadmap.json`.
+The user-approved Phase II brief explicitly authorized creating those remote
+milestones/issues; repository identity was confirmed. Do not duplicate them.
+Project-board inspection needs `read:project` permission and remains unavailable.
+
+Start with stable integer-key RNIS-Sort baseline and bounded hybrid variants,
+then validated same-input sorting references and generated plots. Sorting bucket
+counts use partition record count, unlike the search index's distinct-key count.
+The pure baseline raises on guards; only the hybrid may use conventional fallback.
+Do not silently convert a failed baseline into a hybrid result. Logical input and
+bucket-slot budgets are not hard byte/RSS limits. Keep timing, traced-memory and
+instrumentation passes separate; label Python reference and production tracks.
+Use tiny bounded CI suites, record skips/timeouts, and preserve raw measurements.
+Do not create empty modules for future flat/adaptive/native/GPU phases. Add
+actual implementations incrementally after oracle tests and verified citations.
+Ask before selecting a project license or publishing code/reports; creating the
+requested planning issues is not authorization to deploy or publish findings.

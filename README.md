@@ -92,3 +92,22 @@ exact int64 routing, and opt-in SIMD fallback scans. Run
 See [native methodology](docs/native-performance.md) for same-language baselines,
 allocation accounting, cache/branch simulation, plotting, and limitations.
 Python implementations remain unchanged.
+
+
+## Phase II: standalone sorting
+
+The [Phase II assessment](docs/phase2-assessment.md) preserves the existing
+search baseline and maps completed/overlapping work. The expanded
+[GitHub roadmap](docs/phase2-roadmap.md) tracks logical milestones 7–17.
+
+```sh
+pip install -e '.[dev,benchmark]'
+rnis sort --values "8,1,5,3,10" --variant baseline
+rnis benchmark sorting --profile quick --output-dir /tmp/rnis-sorting
+python -m benchmarks.sorting_report --check
+```
+
+See the [stable sorting API, guards and bounds](docs/sorting.md) and
+[sorting measurements and figures](docs/sorting-results.md). The baseline
+partitions mathematically and raises at resource guards; the hybrid uses an
+explicit stable fallback. Flat/native/parallel/GPU sorting remain future work.

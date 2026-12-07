@@ -15,3 +15,7 @@ benchmarks/results/learned/*.input -whitespace
 # Preserve the separate seed-level study inputs and exported vectors.
 benchmarks/results/learned-seeds/*.input -whitespace
 docs/figures/learned-seeds/*.svg -text -whitespace
+
+# Preserve generated sorting figure vectors and CSV newlines.
+docs/figures/sorting/*.svg -text -whitespace
+docs/sorting-results.csv -text
