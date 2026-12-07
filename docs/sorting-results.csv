@@ -1,0 +1,85 @@
+distribution,n,algorithm,track,valid_trials,unavailable_trials,median_ns,minimum_ns,maximum_ns,peak_traced_bytes
+adversarial,100,rnis_baseline,educational Python,3,0,127750,122667,128209,23384
+adversarial,100,rnis_hybrid,educational Python,3,0,180833,119083,405458,23384
+adversarial,100,quick_python,educational Python,3,0,70291,57333,243792,2640
+adversarial,100,merge_python,educational Python,3,0,83250,77083,102167,2920
+adversarial,100,radix_python,educational Python,3,0,841042,762917,2254375,37312
+adversarial,100,bucket_python,educational Python,3,0,64625,55583,70625,23064
+adversarial,100,sorted_builtin,production,3,0,10333,7583,13583,928
+adversarial,1000,rnis_baseline,educational Python,3,0,1156333,1142000,1171208,227316
+adversarial,1000,rnis_hybrid,educational Python,3,0,1163000,1151500,1198167,227316
+adversarial,1000,quick_python,educational Python,3,0,651959,648000,679208,16864
+adversarial,1000,merge_python,educational Python,3,0,1119833,1030500,1912709,26104
+adversarial,1000,radix_python,educational Python,3,0,2310084,2309042,2343208,95220
+adversarial,1000,bucket_python,educational Python,3,0,566209,562208,610292,184464
+adversarial,1000,sorted_builtin,production,3,0,94709,87042,108458,12072
+clustered,100,rnis_baseline,educational Python,3,0,181166,163417,253875,15352
+clustered,100,rnis_hybrid,educational Python,3,0,114875,113167,133875,15352
+clustered,100,quick_python,educational Python,3,0,66375,59708,66667,2712
+clustered,100,merge_python,educational Python,3,0,94292,85333,105542,2976
+clustered,100,radix_python,educational Python,3,0,74250,51084,195708,37816
+clustered,100,bucket_python,educational Python,3,0,83458,79125,84750,17896
+clustered,100,sorted_builtin,production,3,0,10542,4167,11333,928
+clustered,1000,rnis_baseline,educational Python,3,0,835625,738708,1042958,138948
+clustered,1000,rnis_hybrid,educational Python,3,0,739541,719083,780917,138948
+clustered,1000,quick_python,educational Python,3,0,451791,450625,523958,16704
+clustered,1000,merge_python,educational Python,3,0,1068333,1047708,1356583,26104
+clustered,1000,radix_python,educational Python,3,0,256167,256084,262208,80000
+clustered,1000,bucket_python,educational Python,3,0,603792,580625,647000,125616
+clustered,1000,sorted_builtin,production,3,0,56666,56333,59208,12088
+duplicates,100,rnis_baseline,educational Python,3,0,49958,48250,58333,15400
+duplicates,100,rnis_hybrid,educational Python,3,0,46750,46584,52791,15400
+duplicates,100,quick_python,educational Python,3,0,23417,22000,34666,2144
+duplicates,100,merge_python,educational Python,3,0,108334,95375,199583,2984
+duplicates,100,radix_python,educational Python,3,0,27834,27291,28041,19536
+duplicates,100,bucket_python,educational Python,3,0,33709,31375,52750,13504
+duplicates,100,sorted_builtin,production,3,0,4833,4000,5209,928
+duplicates,1000,rnis_baseline,educational Python,3,0,413750,354917,637958,139716
+duplicates,1000,rnis_hybrid,educational Python,3,0,806459,379417,808042,139716
+duplicates,1000,quick_python,educational Python,3,0,184208,183000,225334,16832
+duplicates,1000,merge_python,educational Python,3,0,1222875,1022125,2908583,26608
+duplicates,1000,radix_python,educational Python,3,0,131666,127125,138958,42960
+duplicates,1000,bucket_python,educational Python,3,0,301125,278959,412916,88060
+duplicates,1000,sorted_builtin,production,3,0,61459,61416,65000,11736
+exponential,100,rnis_baseline,educational Python,3,0,124291,122291,132584,17960
+exponential,100,rnis_hybrid,educational Python,3,0,77875,77041,303541,17960
+exponential,100,quick_python,educational Python,3,0,56208,55625,57583,3064
+exponential,100,merge_python,educational Python,3,0,78750,77000,79458,2912
+exponential,100,radix_python,educational Python,3,0,57167,47500,60209,36696
+exponential,100,bucket_python,educational Python,3,0,64041,61000,69333,14128
+exponential,100,sorted_builtin,production,3,0,5750,3958,10917,928
+exponential,1000,rnis_baseline,educational Python,3,0,1285625,1267208,1347958,164804
+exponential,1000,rnis_hybrid,educational Python,3,0,664375,633750,750667,164804
+exponential,1000,quick_python,educational Python,3,0,634667,625583,744500,16736
+exponential,1000,merge_python,educational Python,3,0,1145958,1070500,1349709,26104
+exponential,1000,radix_python,educational Python,3,0,212208,193333,239083,98304
+exponential,1000,bucket_python,educational Python,3,0,673833,663000,677417,92460
+exponential,1000,sorted_builtin,production,3,0,69792,64958,82834,12072
+gaussian,100,rnis_baseline,educational Python,3,0,82250,70500,122458,17168
+gaussian,100,rnis_hybrid,educational Python,3,0,76791,75042,80041,17168
+gaussian,100,quick_python,educational Python,3,0,47959,45250,181417,2384
+gaussian,100,merge_python,educational Python,3,0,93708,84833,97000,2984
+gaussian,100,radix_python,educational Python,3,0,39792,38917,47334,20472
+gaussian,100,bucket_python,educational Python,3,0,35333,34792,40292,13744
+gaussian,100,sorted_builtin,production,3,0,8833,5833,12667,928
+gaussian,1000,rnis_baseline,educational Python,3,0,657625,641167,675625,169004
+gaussian,1000,rnis_hybrid,educational Python,3,0,715083,683083,739292,169004
+gaussian,1000,quick_python,educational Python,3,0,572417,521958,641208,16976
+gaussian,1000,merge_python,educational Python,3,0,1144500,1139000,1243541,26120
+gaussian,1000,radix_python,educational Python,3,0,231042,223500,252750,85920
+gaussian,1000,bucket_python,educational Python,3,0,354750,352625,714708,92732
+gaussian,1000,sorted_builtin,production,3,0,66333,65834,82833,12096
+uniform,100,rnis_baseline,educational Python,3,0,138417,136417,143542,20104
+uniform,100,rnis_hybrid,educational Python,3,0,100583,94417,123083,20104
+uniform,100,quick_python,educational Python,3,0,72583,58959,107292,2720
+uniform,100,merge_python,educational Python,3,0,86458,83083,111292,2912
+uniform,100,radix_python,educational Python,3,0,53834,53167,65333,38712
+uniform,100,bucket_python,educational Python,3,0,58667,58333,70209,14648
+uniform,100,sorted_builtin,production,3,0,5958,5750,9542,928
+uniform,1000,rnis_baseline,educational Python,3,0,1513541,1404458,2352958,192900
+uniform,1000,rnis_hybrid,educational Python,3,0,919875,912416,976791,192900
+uniform,1000,quick_python,educational Python,3,0,711291,668000,868667,16768
+uniform,1000,merge_python,educational Python,3,0,1121083,1005458,1776292,26104
+uniform,1000,radix_python,educational Python,3,0,207167,193958,212667,110304
+uniform,1000,bucket_python,educational Python,3,0,580000,563250,614583,100228
+uniform,1000,sorted_builtin,production,3,0,70917,66166,156500,12096

@@ -119,6 +119,21 @@ def collect(paths):
                     if data
                     else None
                 )
+            baseline = {
+                r["trial"]: r
+                for r in trials
+                if r["name"] == "sorted_builtin" and r["status"] == "ok"
+            }
+            ratios = [
+                baseline[r["trial"]]["execution_ns"] / r["execution_ns"]
+                for r in valid
+                if r["trial"] in baseline
+            ]
+            row["speedup_vs_sorted_builtin"] = (
+                dict(median=median(ratios), minimum=min(ratios), maximum=max(ratios))
+                if ratios
+                else None
+            )
             rows.append(row)
         sources.append(
             dict(
@@ -157,6 +172,14 @@ def markdown(data):
         "",
         "![Sorting execution time](figures/sorting/time.png)",
         "",
+        "![Linear sorting time](figures/sorting/time-linear.png)",
+        "",
+        "![Sorting throughput](figures/sorting/throughput.png)",
+        "",
+        "![Speedup relative to built-in sorted](figures/sorting/speedup.png)",
+        "",
+        "Speedup is built-in sorted time divided by algorithm time, paired within each trial; values above one favor the algorithm. The production/native implementation difference remains a confound, not an isolated algorithm comparison.",
+        "",
         "![Traced peak memory](figures/sorting/memory.png)",
         "",
         "Figures show trial medians with observed min–max, not confidence intervals. Every output matched `sorted()` outside timing and input mutation was checked. All implementations return a new list; RNIS stable record semantics are tested separately. The integer-only reference APIs do not establish record stability.",
@@ -180,6 +203,27 @@ def markdown(data):
         lines.append(
             f"| {row['distribution']} | {row['name']} | {row['track']} | {row['n']} | {timing} | {memory} | {row['valid_trials']} / {row['unavailable_trials']} |"
         )
+    lookup = {(r["distribution"], r["n"], r["name"]): r for r in data["rows"]}
+    comparisons = [
+        (r, lookup[(r["distribution"], r["n"], "sorted_builtin")])
+        for r in data["rows"]
+        if r["name"] == "rnis_hybrid" and r["execution_ns"]
+    ]
+    slower = sum(
+        r["execution_ns"]["median"] > b["execution_ns"]["median"]
+        for r, b in comparisons
+        if b["execution_ns"]
+    )
+    lines += [
+        "",
+        "## Observations",
+        "",
+        f"The RNIS hybrid had a slower median than production built-in sorted in {slower} of {len(comparisons)} configurations. This negative result includes interpreter and API-contract costs. The allocating generic bucket comparator is also retained because the algorithms overlap; the RNIS name does not imply an advantage over that reference. Timing variation is visible in the raw trials and error bars; one seed and three repetitions do not establish statistical significance.",
+        "",
+        "![Theoretical reference functions](figures/sorting/theory.png)",
+        "",
+        "Theoretical curves are dimensionless growth functions normalized at n=4, not milliseconds, measured operation counts or claims about RNIS complexity. Finite timing curves do not prove asymptotic bounds.",
+    ]
     lines += [
         "",
         "## Limits and reproduction",
@@ -243,6 +287,13 @@ def figures(data):
     for metric, filename, label in [
         ("execution_ns", "time", "Sorting time (ns)"),
         ("peak_bytes", "memory", "Peak traced allocations (bytes)"),
+        ("execution_ns", "time-linear", "Sorting time (ns; linear axes)"),
+        ("throughput_elements_per_second", "throughput", "Throughput (elements/s)"),
+        (
+            "speedup_vs_sorted_builtin",
+            "speedup",
+            "Speedup: sorted time / algorithm time",
+        ),
     ]:
         fig, axes = plt.subplots(2, 3, figsize=(15, 9), layout="constrained")
         for ax, distribution in zip(
@@ -276,8 +327,8 @@ def figures(data):
                 title=distribution,
                 xlabel="Input records",
                 ylabel=label,
-                xscale="log",
-                yscale="log",
+                xscale="linear" if filename == "time-linear" else "log",
+                yscale="linear" if filename in ("time-linear", "speedup") else "log",
             )
             ax.grid(alpha=0.2)
         axes[0, 0].legend(fontsize="small")
@@ -287,6 +338,30 @@ def figures(data):
         for extension in ("png", "svg", "pdf"):
             fig.savefig(FIGURES / f"{filename}.{extension}", dpi=150)
         plt.close(fig)
+    xs = [4 * 2 ** (i / 4) for i in range(81)]
+    functions = [
+        ("O(1)", lambda n: 1),
+        ("O(log log n)", lambda n: math.log2(math.log2(n))),
+        ("O(log n)", math.log2),
+        ("O(n)", lambda n: n),
+        ("O(n log n)", lambda n: n * math.log2(n)),
+        ("O(n²)", lambda n: n * n),
+    ]
+    fig, ax = plt.subplots(figsize=(9, 5), layout="constrained")
+    for label, function in functions:
+        ax.plot(xs, [function(n) / function(4) for n in xs], label=label)
+    ax.set(
+        xscale="log",
+        yscale="log",
+        xlabel="n (dimensionless)",
+        ylabel="g(n) / g(4) (dimensionless)",
+        title="Theoretical reference functions — no measured timings",
+    )
+    ax.grid(alpha=0.2)
+    ax.legend()
+    for extension in ("png", "svg", "pdf"):
+        fig.savefig(FIGURES / f"theory.{extension}", dpi=150)
+    plt.close(fig)
     manifest = dict(
         generator_sha256=sha256(Path(__file__).read_bytes()),
         data_sha256=sha256(OUTPUT.with_suffix(".json").read_bytes()),
@@ -334,7 +409,7 @@ def main(argv=None):
             manifest["generator_sha256"] != sha256(Path(__file__).read_bytes())
             or manifest["data_sha256"]
             != sha256(OUTPUT.with_suffix(".json").read_bytes())
-            or len(manifest["figures"]) != 6
+            or len(manifest["figures"]) != 18
             or any(
                 sha256((FIGURES / name).read_bytes()) != digest
                 for name, digest in manifest["figures"].items()

@@ -1,0 +1,2934 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "path": "benchmarks/results/sorting/adversarial-100.json",
+      "sha256": "c645cbe2a0ade6ccc19511b09ee87fcd67fa62a0b9fdd523e0deb5b18c7b89ae"
+    },
+    {
+      "path": "benchmarks/results/sorting/adversarial-1000.json",
+      "sha256": "24faf702a6102aeb489138f84abc118e55f9d308bb288bbf79f312c8fbe4a924"
+    },
+    {
+      "path": "benchmarks/results/sorting/clustered-100.json",
+      "sha256": "95e962eff5e3e037b4758972c525b846e6f0becce439b8f5e206cc7558eb2151"
+    },
+    {
+      "path": "benchmarks/results/sorting/clustered-1000.json",
+      "sha256": "67c08282c75e945c9a4af28b2d42aa320e74ad04d7b5e2e0c02b84b3be6793e3"
+    },
+    {
+      "path": "benchmarks/results/sorting/duplicates-100.json",
+      "sha256": "d90abc3e480b6ee57a1cecc60bfb1d03089775fd6fa2a9244e4ceaf98629de27"
+    },
+    {
+      "path": "benchmarks/results/sorting/duplicates-1000.json",
+      "sha256": "1833a480a577092a76acab2e63972bdbf9e7163a7a8fb76633d631e891a57a1f"
+    },
+    {
+      "path": "benchmarks/results/sorting/exponential-100.json",
+      "sha256": "9bfca5bc99295cc8b8fee7ba08735942f2a287db023239e9559eb760a0abf8af"
+    },
+    {
+      "path": "benchmarks/results/sorting/exponential-1000.json",
+      "sha256": "bfa73eda9f8b1a60b88a72b9bf50d21f72833da6241b1074b58fb71b408f5429"
+    },
+    {
+      "path": "benchmarks/results/sorting/gaussian-100.json",
+      "sha256": "c4919e9e956a9d8c73004df712cb40890d1bd4d85bfe1ae0c5b46b8a0ca4aa5a"
+    },
+    {
+      "path": "benchmarks/results/sorting/gaussian-1000.json",
+      "sha256": "930d3d928955d57e656c01f16bda8cae6ed6c41e1cf1b0344caebb75846d8585"
+    },
+    {
+      "path": "benchmarks/results/sorting/uniform-100.json",
+      "sha256": "b7c1590dc31aadbe6ec965cd27f2f4fd94dd628c44514441f38a1b9d635b9627"
+    },
+    {
+      "path": "benchmarks/results/sorting/uniform-1000.json",
+      "sha256": "0cef321e4831a841896ea8b840645c09680bffb32d0dfe18dfe7b358dd194260"
+    }
+  ],
+  "environment": {
+    "recorded_at_utc": "2026-12-07T13:58:56.275077+00:00",
+    "commit": "fbdc7eb6e55026ff1c910d0783dc5f22995dcef4",
+    "dirty": true,
+    "source_sha256": "8be7f6eb8fe93c9b89d77a80f67ce6b5f61a3c53637e7971bcc558e904c71680",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "protocol": "isolated-sorting-v1; copy time separate; validation untimed; separate tracemalloc pass; diagnostics separately timed",
+  "rows": [
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 127750,
+        "minimum": 122667,
+        "maximum": 128209
+      },
+      "peak_bytes": {
+        "median": 23384,
+        "minimum": 23384,
+        "maximum": 23384
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 782778.8649706458,
+        "minimum": 779976.4447113697,
+        "maximum": 815215.1760457173
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08088454011741683,
+        "minimum": 0.06181776679954674,
+        "maximum": 0.10594420048514534
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 180833,
+        "minimum": 119083,
+        "maximum": 405458
+      },
+      "peak_bytes": {
+        "median": 23384,
+        "minimum": 23384,
+        "maximum": 23384
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 552996.4110532922,
+        "minimum": 246634.66992882124,
+        "maximum": 839750.4261733412
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.06367827481672447,
+        "minimum": 0.0254847604437451,
+        "maximum": 0.0751135025133687
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 70291,
+        "minimum": 57333,
+        "maximum": 243792
+      },
+      "peak_bytes": {
+        "median": 2640,
+        "minimum": 2640,
+        "maximum": 2640
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1422657.2391913617,
+        "minimum": 410185.73209949466,
+        "maximum": 1744196.1871871348
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.13226239687440045,
+        "minimum": 0.055715527991074355,
+        "maximum": 0.1470031725256434
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 83250,
+        "minimum": 77083,
+        "maximum": 102167
+      },
+      "peak_bytes": {
+        "median": 2920,
+        "minimum": 2920,
+        "maximum": 2920
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1201201.2012012012,
+        "minimum": 978789.6287450938,
+        "maximum": 1297302.907255815
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.12412012012012012,
+        "minimum": 0.09837447945720847,
+        "maximum": 0.13294899527244608
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 841042,
+        "minimum": 762917,
+        "maximum": 2254375
+      },
+      "peak_bytes": {
+        "median": 37312,
+        "minimum": 37312,
+        "maximum": 37312
+      },
+      "retained_bytes": {
+        "median": 996,
+        "minimum": 996,
+        "maximum": 996
+      },
+      "throughput_elements_per_second": {
+        "median": 118900.1262719341,
+        "minimum": 44358.19240365955,
+        "maximum": 131075.85753102895
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.009016196575200763,
+        "minimum": 0.006025173274189077,
+        "maximum": 0.01354406835868122
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 64625,
+        "minimum": 55583,
+        "maximum": 70625
+      },
+      "peak_bytes": {
+        "median": 23064,
+        "minimum": 23064,
+        "maximum": 23064
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1547388.7814313346,
+        "minimum": 1415929.203539823,
+        "maximum": 1799111.2390479103
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.14630796460176992,
+        "minimum": 0.13642660525700304,
+        "maximum": 0.2101818181818182
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 10333,
+        "minimum": 7583,
+        "maximum": 13583
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 9677731.539727088,
+        "minimum": 7362143.856290952,
+        "maximum": 13187392.852433074
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1156333,
+        "minimum": 1142000,
+        "maximum": 1171208
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 864802.7860486555,
+        "minimum": 853819.3045129473,
+        "maximum": 875656.7425569177
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08086437251111672,
+        "minimum": 0.07621891418563922,
+        "maximum": 0.09379478056926509
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1163000,
+        "minimum": 1151500,
+        "maximum": 1198167
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 859845.2278589854,
+        "minimum": 834608.1973547927,
+        "maximum": 868432.4793747286
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08224837168910117,
+        "minimum": 0.0748426483233018,
+        "maximum": 0.09051993586870612
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 651959,
+        "minimum": 648000,
+        "maximum": 679208
+      },
+      "peak_bytes": {
+        "median": 16864,
+        "minimum": 16864,
+        "maximum": 16864
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1533838.7843407332,
+        "minimum": 1472303.0352999375,
+        "maximum": 1543209.87654321
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1452683374261265,
+        "minimum": 0.12815220079857717,
+        "maximum": 0.16737345679012347
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1119833,
+        "minimum": 1030500,
+        "maximum": 1912709
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 892990.2940884936,
+        "minimum": 522818.6828210669,
+        "maximum": 970402.7171276079
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08446579330422126,
+        "minimum": 0.049515634631300424,
+        "maximum": 0.09685194131624983
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2310084,
+        "minimum": 2309042,
+        "maximum": 2343208
+      },
+      "peak_bytes": {
+        "median": 95220,
+        "minimum": 95220,
+        "maximum": 95220
+      },
+      "retained_bytes": {
+        "median": 32676,
+        "minimum": 32676,
+        "maximum": 32676
+      },
+      "throughput_elements_per_second": {
+        "median": 432884.69163891877,
+        "minimum": 426765.3575781578,
+        "maximum": 433080.03925437474
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.04101657743774258,
+        "minimum": 0.03714651025431801,
+        "maximum": 0.04694980788577385
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 566209,
+        "minimum": 562208,
+        "maximum": 610292
+      },
+      "peak_bytes": {
+        "median": 184464,
+        "minimum": 184464,
+        "maximum": 184464
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1766132.2939056072,
+        "minimum": 1638559.9024729147,
+        "maximum": 1778701.121293187
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.15518636980330727,
+        "minimum": 0.15372768712613186,
+        "maximum": 0.19291436621321645
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 94709,
+        "minimum": 87042,
+        "maximum": 108458
+      },
+      "peak_bytes": {
+        "median": 12072,
+        "minimum": 12072,
+        "maximum": 12072
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 10558658.628007898,
+        "minimum": 9220158.955540394,
+        "maximum": 11488706.601410814
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 181166,
+        "minimum": 163417,
+        "maximum": 253875
+      },
+      "peak_bytes": {
+        "median": 15352,
+        "minimum": 15352,
+        "maximum": 15352
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 551979.9520881402,
+        "minimum": 393894.63318562286,
+        "maximum": 611931.4392015518
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.04464007877892664,
+        "minimum": 0.0230010046035128,
+        "maximum": 0.0645098123206276
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 114875,
+        "minimum": 113167,
+        "maximum": 133875
+      },
+      "peak_bytes": {
+        "median": 15352,
+        "minimum": 15352,
+        "maximum": 15352
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 870511.4254624592,
+        "minimum": 746965.4528478058,
+        "maximum": 883649.8272464587
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08465359477124183,
+        "minimum": 0.036274211099020674,
+        "maximum": 0.09315436478832169
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 66375,
+        "minimum": 59708,
+        "maximum": 66667
+      },
+      "peak_bytes": {
+        "median": 2712,
+        "minimum": 2712,
+        "maximum": 2712
+      },
+      "retained_bytes": {
+        "median": 952,
+        "minimum": 952,
+        "maximum": 952
+      },
+      "throughput_elements_per_second": {
+        "median": 1506591.3370998118,
+        "minimum": 1499992.5000374997,
+        "maximum": 1674817.4448985062
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.17074199623352165,
+        "minimum": 0.06250468747656261,
+        "maximum": 0.1765592550412005
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 94292,
+        "minimum": 85333,
+        "maximum": 105542
+      },
+      "peak_bytes": {
+        "median": 2976,
+        "minimum": 2976,
+        "maximum": 2976
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1060535.358248844,
+        "minimum": 947490.0987284683,
+        "maximum": 1171879.5776546001
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.11180163746659313,
+        "minimum": 0.039481912414015274,
+        "maximum": 0.13280911253559585
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 74250,
+        "minimum": 51084,
+        "maximum": 195708
+      },
+      "peak_bytes": {
+        "median": 37816,
+        "minimum": 37816,
+        "maximum": 37816
+      },
+      "retained_bytes": {
+        "median": 2488,
+        "minimum": 2488,
+        "maximum": 2488
+      },
+      "throughput_elements_per_second": {
+        "median": 1346801.3468013469,
+        "minimum": 510965.315674372,
+        "maximum": 1957560.0970949808
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08157152924594785,
+        "minimum": 0.05790769922537658,
+        "maximum": 0.14197979797979798
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 83458,
+        "minimum": 79125,
+        "maximum": 84750
+      },
+      "peak_bytes": {
+        "median": 17896,
+        "minimum": 17896,
+        "maximum": 17896
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1198207.4816075151,
+        "minimum": 1179941.0029498525,
+        "maximum": 1263823.064770932
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.13323222748815167,
+        "minimum": 0.04992930575858515,
+        "maximum": 0.13372271386430679
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 10542,
+        "minimum": 4167,
+        "maximum": 11333
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 9485866.059571238,
+        "minimum": 8823788.934968676,
+        "maximum": 23998080.153587714
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 835625,
+        "minimum": 738708,
+        "maximum": 1042958
+      },
+      "peak_bytes": {
+        "median": 138948,
+        "minimum": 138948,
+        "maximum": 138948
+      },
+      "retained_bytes": {
+        "median": 8952,
+        "minimum": 8952,
+        "maximum": 8952
+      },
+      "throughput_elements_per_second": {
+        "median": 1196709.0501121916,
+        "minimum": 958811.3807075644,
+        "maximum": 1353714.8643306964
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.06781271503365745,
+        "minimum": 0.056769304228933476,
+        "maximum": 0.07625881945234111
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 739541,
+        "minimum": 719083,
+        "maximum": 780917
+      },
+      "peak_bytes": {
+        "median": 138948,
+        "minimum": 138948,
+        "maximum": 138948
+      },
+      "retained_bytes": {
+        "median": 8952,
+        "minimum": 8952,
+        "maximum": 8952
+      },
+      "throughput_elements_per_second": {
+        "median": 1352190.074654414,
+        "minimum": 1280545.819850253,
+        "maximum": 1390660.048979047
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.07834005253913665,
+        "minimum": 0.07256340942763444,
+        "maximum": 0.08006046994013855
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 451791,
+        "minimum": 450625,
+        "maximum": 523958
+      },
+      "peak_bytes": {
+        "median": 16704,
+        "minimum": 16704,
+        "maximum": 16704
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 2213412.8391225147,
+        "minimum": 1908549.9219403083,
+        "maximum": 2219140.083217753
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.12468818546628861,
+        "minimum": 0.11300142377824177,
+        "maximum": 0.1257497919556172
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1068333,
+        "minimum": 1047708,
+        "maximum": 1356583
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 936037.733553115,
+        "minimum": 737146.1974681977,
+        "maximum": 954464.4118399401
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.053041514209520815,
+        "minimum": 0.04364495205969705,
+        "maximum": 0.053767843712179346
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 256167,
+        "minimum": 256084,
+        "maximum": 262208
+      },
+      "peak_bytes": {
+        "median": 80000,
+        "minimum": 80000,
+        "maximum": 80000
+      },
+      "retained_bytes": {
+        "median": 25336,
+        "minimum": 25336,
+        "maximum": 25336
+      },
+      "throughput_elements_per_second": {
+        "median": 3903703.4434568076,
+        "minimum": 3813766.1703685625,
+        "maximum": 3904968.682151169
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.22120725932692345,
+        "minimum": 0.2148408896753722,
+        "maximum": 0.2312053857328064
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 603792,
+        "minimum": 580625,
+        "maximum": 647000
+      },
+      "peak_bytes": {
+        "median": 125616,
+        "minimum": 125616,
+        "maximum": 125616
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1656199.4859156795,
+        "minimum": 1545595.0540958268,
+        "maximum": 1722282.0236813778
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.09702131324004305,
+        "minimum": 0.08758268933539412,
+        "maximum": 0.09806025916209556
+      }
+    },
+    {
+      "distribution": "clustered",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 56666,
+        "minimum": 56333,
+        "maximum": 59208
+      },
+      "peak_bytes": {
+        "median": 12088,
+        "minimum": 12088,
+        "maximum": 12088
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 17647266.43842869,
+        "minimum": 16889609.51222808,
+        "maximum": 17751584.328901354
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 49958,
+        "minimum": 48250,
+        "maximum": 58333
+      },
+      "peak_bytes": {
+        "median": 15400,
+        "minimum": 15400,
+        "maximum": 15400
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 2001681.4123864046,
+        "minimum": 1714295.5102600586,
+        "maximum": 2072538.860103627
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08290155440414508,
+        "minimum": 0.08285190201086863,
+        "maximum": 0.10426758477120782
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 46750,
+        "minimum": 46584,
+        "maximum": 52791
+      },
+      "peak_bytes": {
+        "median": 15400,
+        "minimum": 15400,
+        "maximum": 15400
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 2139037.4331550803,
+        "minimum": 1894262.2795552271,
+        "maximum": 2146659.797355315
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.09867212214203179,
+        "minimum": 0.08586639189421261,
+        "maximum": 0.10337967914438502
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 23417,
+        "minimum": 22000,
+        "maximum": 34666
+      },
+      "peak_bytes": {
+        "median": 2144,
+        "minimum": 2144,
+        "maximum": 2144
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 4270401.844813597,
+        "minimum": 2884670.8590549817,
+        "maximum": 4545454.545454546
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.21968181818181817,
+        "minimum": 0.11538683436219928,
+        "maximum": 0.22244523209634026
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 108334,
+        "minimum": 95375,
+        "maximum": 199583
+      },
+      "peak_bytes": {
+        "median": 2984,
+        "minimum": 2984,
+        "maximum": 2984
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 923071.2426385068,
+        "minimum": 501044.678153951,
+        "maximum": 1048492.7916120577
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.04193971166448231,
+        "minimum": 0.026099417285039308,
+        "maximum": 0.044612033156719036
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 27834,
+        "minimum": 27291,
+        "maximum": 28041
+      },
+      "peak_bytes": {
+        "median": 19536,
+        "minimum": 19536,
+        "maximum": 19536
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 3592728.3178846017,
+        "minimum": 3566206.6260119113,
+        "maximum": 3664211.6448646076
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.17709134879630647,
+        "minimum": 0.14370913271538407,
+        "maximum": 0.18576370314896046
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 33709,
+        "minimum": 31375,
+        "maximum": 52750
+      },
+      "peak_bytes": {
+        "median": 13504,
+        "minimum": 13504,
+        "maximum": 13504
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 2966566.7922513275,
+        "minimum": 1895734.597156398,
+        "maximum": 3187250.996015936
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.14337417306950667,
+        "minimum": 0.07582938388625593,
+        "maximum": 0.1660239043824701
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 4833,
+        "minimum": 4000,
+        "maximum": 5209
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 20691082.14359611,
+        "minimum": 19197542.71453254,
+        "maximum": 25000000.0
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 413750,
+        "minimum": 354917,
+        "maximum": 637958
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 2416918.429003021,
+        "minimum": 1567501.3088635928,
+        "maximum": 2817560.161953358
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1485413897280967,
+        "minimum": 0.10188758507613353,
+        "maximum": 0.17304327490652743
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 806459,
+        "minimum": 379417,
+        "maximum": 808042
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 1239988.641704042,
+        "minimum": 1237559.4337918079,
+        "maximum": 2635622.547223767
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.08044136319646751,
+        "minimum": 0.07620846193048872,
+        "maximum": 0.16186939436029488
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 184208,
+        "minimum": 183000,
+        "maximum": 225334
+      },
+      "peak_bytes": {
+        "median": 16832,
+        "minimum": 16832,
+        "maximum": 16832
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "throughput_elements_per_second": {
+        "median": 5428645.878572049,
+        "minimum": 4437856.6927316785,
+        "maximum": 5464480.87431694
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.33363914705115955,
+        "minimum": 0.27255540664080874,
+        "maximum": 0.3551912568306011
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1222875,
+        "minimum": 1022125,
+        "maximum": 2908583
+      },
+      "peak_bytes": {
+        "median": 26608,
+        "minimum": 26608,
+        "maximum": 26608
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "throughput_elements_per_second": {
+        "median": 817745.0679750588,
+        "minimum": 343810.0270819158,
+        "maximum": 978353.9195303901
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.05022263109475621,
+        "minimum": 0.021130220454427466,
+        "maximum": 0.06359300476947535
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 131666,
+        "minimum": 127125,
+        "maximum": 138958
+      },
+      "peak_bytes": {
+        "median": 42960,
+        "minimum": 42960,
+        "maximum": 42960
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 7594975.1644312125,
+        "minimum": 7196419.061874812,
+        "maximum": 7866273.352999017
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.4664529946987073,
+        "minimum": 0.442284719123764,
+        "maximum": 0.511307767944936
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 301125,
+        "minimum": 278959,
+        "maximum": 412916
+      },
+      "peak_bytes": {
+        "median": 88060,
+        "minimum": 88060,
+        "maximum": 88060
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 3320880.0332088005,
+        "minimum": 2421800.0755601623,
+        "maximum": 3584756.1828082264
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.21585720215857201,
+        "minimum": 0.14884141084385202,
+        "maximum": 0.22016138572335003
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 61459,
+        "minimum": 61416,
+        "maximum": 65000
+      },
+      "peak_bytes": {
+        "median": 11736,
+        "minimum": 11736,
+        "maximum": 11736
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 16271009.941587074,
+        "minimum": 15384615.384615384,
+        "maximum": 16282401.979940081
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 124291,
+        "minimum": 122291,
+        "maximum": 132584
+      },
+      "peak_bytes": {
+        "median": 17960,
+        "minimum": 17960,
+        "maximum": 17960
+      },
+      "retained_bytes": {
+        "median": 952,
+        "minimum": 952,
+        "maximum": 952
+      },
+      "throughput_elements_per_second": {
+        "median": 804563.4840817115,
+        "minimum": 754238.8221806553,
+        "maximum": 817721.6639000417
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.04336873227538768,
+        "minimum": 0.03184462269995414,
+        "maximum": 0.08927067404796755
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 77875,
+        "minimum": 77041,
+        "maximum": 303541
+      },
+      "peak_bytes": {
+        "median": 17960,
+        "minimum": 17960,
+        "maximum": 17960
+      },
+      "retained_bytes": {
+        "median": 952,
+        "minimum": 952,
+        "maximum": 952
+      },
+      "throughput_elements_per_second": {
+        "median": 1284109.1492776887,
+        "minimum": 329444.7867009728,
+        "maximum": 1298010.1504393765
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.07463558365026414,
+        "minimum": 0.013039424657624506,
+        "maximum": 0.14018619582664527
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 56208,
+        "minimum": 55625,
+        "maximum": 57583
+      },
+      "peak_bytes": {
+        "median": 3064,
+        "minimum": 3064,
+        "maximum": 3064
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1779106.1770566467,
+        "minimum": 1736623.656287446,
+        "maximum": 1797752.808988764
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.09985586023652815,
+        "minimum": 0.07041702248790208,
+        "maximum": 0.19626067415730336
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 78750,
+        "minimum": 77000,
+        "maximum": 79458
+      },
+      "peak_bytes": {
+        "median": 2912,
+        "minimum": 2912,
+        "maximum": 2912
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1269841.2698412698,
+        "minimum": 1258526.5171537164,
+        "maximum": 1298701.2987012987
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.07236527473633869,
+        "minimum": 0.0514025974025974,
+        "maximum": 0.13862857142857143
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 57167,
+        "minimum": 47500,
+        "maximum": 60209
+      },
+      "peak_bytes": {
+        "median": 36696,
+        "minimum": 36696,
+        "maximum": 36696
+      },
+      "retained_bytes": {
+        "median": 1176,
+        "minimum": 1176,
+        "maximum": 1176
+      },
+      "throughput_elements_per_second": {
+        "median": 1749260.9372540102,
+        "minimum": 1660881.2635984654,
+        "maximum": 2105263.1578947366
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.12105263157894737,
+        "minimum": 0.06573768041322726,
+        "maximum": 0.1909668165200203
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 64041,
+        "minimum": 61000,
+        "maximum": 69333
+      },
+      "peak_bytes": {
+        "median": 14128,
+        "minimum": 14128,
+        "maximum": 14128
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1561499.6642775722,
+        "minimum": 1442314.6265126274,
+        "maximum": 1639344.262295082
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.0942622950819672,
+        "minimum": 0.0618041567121063,
+        "maximum": 0.15745748777638355
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5750,
+        "minimum": 3958,
+        "maximum": 10917
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 17391304.347826086,
+        "minimum": 9160025.648071814,
+        "maximum": 25265285.497726124
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1285625,
+        "minimum": 1267208,
+        "maximum": 1347958
+      },
+      "peak_bytes": {
+        "median": 164804,
+        "minimum": 164804,
+        "maximum": 164804
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 777831.7938745746,
+        "minimum": 741862.8770332607,
+        "maximum": 789136.4322194936
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.05177609391390533,
+        "minimum": 0.050526397666504616,
+        "maximum": 0.06536732722646953
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 664375,
+        "minimum": 633750,
+        "maximum": 750667
+      },
+      "peak_bytes": {
+        "median": 164804,
+        "minimum": 164804,
+        "maximum": 164804
+      },
+      "retained_bytes": {
+        "median": 8472,
+        "minimum": 8472,
+        "maximum": 8472
+      },
+      "throughput_elements_per_second": {
+        "median": 1505174.0357478834,
+        "minimum": 1332148.6091702445,
+        "maximum": 1577909.2702169626
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.10504910630291628,
+        "minimum": 0.10249783037475345,
+        "maximum": 0.11034719789200804
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 634667,
+        "minimum": 625583,
+        "maximum": 744500
+      },
+      "peak_bytes": {
+        "median": 16736,
+        "minimum": 16736,
+        "maximum": 16736
+      },
+      "retained_bytes": {
+        "median": 8888,
+        "minimum": 8888,
+        "maximum": 8888
+      },
+      "throughput_elements_per_second": {
+        "median": 1575629.4245643779,
+        "minimum": 1343183.344526528,
+        "maximum": 1598508.9108879238
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1112612491605104,
+        "minimum": 0.10234973616085286,
+        "maximum": 0.11156313390868998
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1145958,
+        "minimum": 1070500,
+        "maximum": 1349709
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 872632.3303297329,
+        "minimum": 740900.4459479784,
+        "maximum": 934142.9238673517
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.060902755598372715,
+        "minimum": 0.06068005604857543,
+        "maximum": 0.061371747539654846
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 212208,
+        "minimum": 193333,
+        "maximum": 239083
+      },
+      "peak_bytes": {
+        "median": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "retained_bytes": {
+        "median": 34136,
+        "minimum": 34136,
+        "maximum": 34136
+      },
+      "throughput_elements_per_second": {
+        "median": 4712357.686797859,
+        "minimum": 4182647.86705872,
+        "maximum": 5172422.71107364
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.33599023446592147,
+        "minimum": 0.2919153599377622,
+        "maximum": 0.3903434366282138
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 673833,
+        "minimum": 663000,
+        "maximum": 677417
+      },
+      "peak_bytes": {
+        "median": 92460,
+        "minimum": 92460,
+        "maximum": 92460
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1484047.2342553718,
+        "minimum": 1476195.6077275889,
+        "maximum": 1508295.6259426847
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.10357462457315092,
+        "minimum": 0.09797586726998492,
+        "maximum": 0.12227918697050709
+      }
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 69792,
+        "minimum": 64958,
+        "maximum": 82834
+      },
+      "peak_bytes": {
+        "median": 12072,
+        "minimum": 12072,
+        "maximum": 12072
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 14328289.775332415,
+        "minimum": 12072337.44597629,
+        "maximum": 15394562.640475385
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 82250,
+        "minimum": 70500,
+        "maximum": 122458
+      },
+      "peak_bytes": {
+        "median": 17168,
+        "minimum": 17168,
+        "maximum": 17168
+      },
+      "retained_bytes": {
+        "median": 1048,
+        "minimum": 1048,
+        "maximum": 1048
+      },
+      "throughput_elements_per_second": {
+        "median": 1215805.4711246202,
+        "minimum": 816606.5099870976,
+        "maximum": 1418439.7163120566
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.10739209726443769,
+        "minimum": 0.047632657727547406,
+        "maximum": 0.17967375886524822
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 76791,
+        "minimum": 75042,
+        "maximum": 80041
+      },
+      "peak_bytes": {
+        "median": 17168,
+        "minimum": 17168,
+        "maximum": 17168
+      },
+      "retained_bytes": {
+        "median": 1048,
+        "minimum": 1048,
+        "maximum": 1048
+      },
+      "throughput_elements_per_second": {
+        "median": 1302235.9391074474,
+        "minimum": 1249359.7031521345,
+        "maximum": 1332587.0845659764
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1177074171797127,
+        "minimum": 0.07287515148486401,
+        "maximum": 0.16495422640674037
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 47959,
+        "minimum": 45250,
+        "maximum": 181417
+      },
+      "peak_bytes": {
+        "median": 2384,
+        "minimum": 2384,
+        "maximum": 2384
+      },
+      "retained_bytes": {
+        "median": 952,
+        "minimum": 952,
+        "maximum": 952
+      },
+      "throughput_elements_per_second": {
+        "median": 2085114.3685231134,
+        "minimum": 551216.2586747658,
+        "maximum": 2209944.7513812156
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1289060773480663,
+        "minimum": 0.06982256348633259,
+        "maximum": 0.18417815217164663
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 93708,
+        "minimum": 84833,
+        "maximum": 97000
+      },
+      "peak_bytes": {
+        "median": 2984,
+        "minimum": 2984,
+        "maximum": 2984
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1067144.7475135527,
+        "minimum": 1030927.8350515463,
+        "maximum": 1178786.5571181027
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.09426089554787212,
+        "minimum": 0.0601340206185567,
+        "maximum": 0.14931689319015007
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 39792,
+        "minimum": 38917,
+        "maximum": 47334
+      },
+      "peak_bytes": {
+        "median": 20472,
+        "minimum": 20472,
+        "maximum": 20472
+      },
+      "retained_bytes": {
+        "median": 1656,
+        "minimum": 1656,
+        "maximum": 1656
+      },
+      "throughput_elements_per_second": {
+        "median": 2513067.9533574586,
+        "minimum": 2112646.3007563273,
+        "maximum": 2569571.1385769714
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.22197929232006433,
+        "minimum": 0.12323065872311657,
+        "maximum": 0.32548757612354495
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 35333,
+        "minimum": 34792,
+        "maximum": 40292
+      },
+      "peak_bytes": {
+        "median": 13744,
+        "minimum": 13744,
+        "maximum": 13744
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 2830215.3793903715,
+        "minimum": 2481882.259505609,
+        "maximum": 2874223.959530927
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.24999292446155152,
+        "minimum": 0.1447681921969622,
+        "maximum": 0.3640779489537825
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8833,
+        "minimum": 5833,
+        "maximum": 12667
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 11321181.931393638,
+        "minimum": 7894529.091339702,
+        "maximum": 17143836.79067375
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 657625,
+        "minimum": 641167,
+        "maximum": 675625
+      },
+      "peak_bytes": {
+        "median": 169004,
+        "minimum": 169004,
+        "maximum": 169004
+      },
+      "retained_bytes": {
+        "median": 8504,
+        "minimum": 8504,
+        "maximum": 8504
+      },
+      "throughput_elements_per_second": {
+        "median": 1520623.455616803,
+        "minimum": 1480111.0083256245,
+        "maximum": 1559656.0646446245
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.10267839735981421,
+        "minimum": 0.10086751568142939,
+        "maximum": 0.12260203515263644
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 715083,
+        "minimum": 683083,
+        "maximum": 739292
+      },
+      "peak_bytes": {
+        "median": 169004,
+        "minimum": 169004,
+        "maximum": 169004
+      },
+      "retained_bytes": {
+        "median": 8504,
+        "minimum": 8504,
+        "maximum": 8504
+      },
+      "throughput_elements_per_second": {
+        "median": 1398439.0623186398,
+        "minimum": 1352645.5040768737,
+        "maximum": 1463950.9400760962
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.09637774618896972,
+        "minimum": 0.09276265832078234,
+        "maximum": 0.11204368503919966
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 572417,
+        "minimum": 521958,
+        "maximum": 641208
+      },
+      "peak_bytes": {
+        "median": 16976,
+        "minimum": 16976,
+        "maximum": 16976
+      },
+      "retained_bytes": {
+        "median": 8184,
+        "minimum": 8184,
+        "maximum": 8184
+      },
+      "throughput_elements_per_second": {
+        "median": 1746978.1645199216,
+        "minimum": 1559556.3374131327,
+        "maximum": 1915862.9621540431
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.11588230258709996,
+        "minimum": 0.10267183191725618,
+        "maximum": 0.15869667674410584
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1144500,
+        "minimum": 1139000,
+        "maximum": 1243541
+      },
+      "peak_bytes": {
+        "median": 26120,
+        "minimum": 26120,
+        "maximum": 26120
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 873743.993010048,
+        "minimum": 804155.2309091538,
+        "maximum": 877963.125548727
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.05779982440737489,
+        "minimum": 0.0533420289318969,
+        "maximum": 0.0723748361730013
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 231042,
+        "minimum": 223500,
+        "maximum": 252750
+      },
+      "peak_bytes": {
+        "median": 85920,
+        "minimum": 85920,
+        "maximum": 85920
+      },
+      "retained_bytes": {
+        "median": 24408,
+        "minimum": 24408,
+        "maximum": 24408
+      },
+      "throughput_elements_per_second": {
+        "median": 4328217.380389713,
+        "minimum": 3956478.733926805,
+        "maximum": 4474272.930648769
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.2945592841163311,
+        "minimum": 0.2871036434933908,
+        "maximum": 0.32772700296735907
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 354750,
+        "minimum": 352625,
+        "maximum": 714708
+      },
+      "peak_bytes": {
+        "median": 92732,
+        "minimum": 92732,
+        "maximum": 92732
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 2818886.5398167726,
+        "minimum": 1399172.8090352984,
+        "maximum": 2835873.803615739
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1855785764622974,
+        "minimum": 0.09281132994173845,
+        "maximum": 0.2349039347749025
+      }
+    },
+    {
+      "distribution": "gaussian",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 66333,
+        "minimum": 65834,
+        "maximum": 82833
+      },
+      "peak_bytes": {
+        "median": 12096,
+        "minimum": 12096,
+        "maximum": 12096
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 15075452.64046553,
+        "minimum": 12072483.189067159,
+        "maximum": 15189719.597776225
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 138417,
+        "minimum": 136417,
+        "maximum": 143542
+      },
+      "peak_bytes": {
+        "median": 20104,
+        "minimum": 20104,
+        "maximum": 20104
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 722454.6117890143,
+        "minimum": 696660.2109487118,
+        "maximum": 733046.4678155949
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.04367490855245314,
+        "minimum": 0.040057962129550935,
+        "maximum": 0.06893661905690775
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 100583,
+        "minimum": 94417,
+        "maximum": 123083
+      },
+      "peak_bytes": {
+        "median": 20104,
+        "minimum": 20104,
+        "maximum": 20104
+      },
+      "retained_bytes": {
+        "median": 1048,
+        "minimum": 1048,
+        "maximum": 1048
+      },
+      "throughput_elements_per_second": {
+        "median": 994203.7918932623,
+        "minimum": 812459.8847931883,
+        "maximum": 1059131.3005073238
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.06310304288422636,
+        "minimum": 0.04671644337560833,
+        "maximum": 0.09486692582245508
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 72583,
+        "minimum": 58959,
+        "maximum": 107292
+      },
+      "peak_bytes": {
+        "median": 2720,
+        "minimum": 2720,
+        "maximum": 2720
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1377733.0779934695,
+        "minimum": 932035.9393058197,
+        "maximum": 1696093.8957580691
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.10105327430926576,
+        "minimum": 0.05359206651008463,
+        "maximum": 0.13146329030213685
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 86458,
+        "minimum": 83083,
+        "maximum": 111292
+      },
+      "peak_bytes": {
+        "median": 2912,
+        "minimum": 2912,
+        "maximum": 2912
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1156630.9653242037,
+        "minimum": 898537.1814685692,
+        "maximum": 1203615.6614469867
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.06891207291401605,
+        "minimum": 0.051665887934442725,
+        "maximum": 0.11484900641527147
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 53834,
+        "minimum": 53167,
+        "maximum": 65333
+      },
+      "peak_bytes": {
+        "median": 38712,
+        "minimum": 38712,
+        "maximum": 38712
+      },
+      "retained_bytes": {
+        "median": 3064,
+        "minimum": 3064,
+        "maximum": 3064
+      },
+      "throughput_elements_per_second": {
+        "median": 1857562.135453431,
+        "minimum": 1530620.05418395,
+        "maximum": 1880865.9506836948
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.11206199334173453,
+        "minimum": 0.08801065311557713,
+        "maximum": 0.17724857896496637
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 58667,
+        "minimum": 58333,
+        "maximum": 70209
+      },
+      "peak_bytes": {
+        "median": 14648,
+        "minimum": 14648,
+        "maximum": 14648
+      },
+      "retained_bytes": {
+        "median": 920,
+        "minimum": 920,
+        "maximum": 920
+      },
+      "throughput_elements_per_second": {
+        "median": 1704535.7696831268,
+        "minimum": 1424318.8195245625,
+        "maximum": 1714295.5102600586
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1021377265012943,
+        "minimum": 0.0980108067567798,
+        "maximum": 0.13590850175903374
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5958,
+        "minimum": 5750,
+        "maximum": 9542
+      },
+      "peak_bytes": {
+        "median": 928,
+        "minimum": 928,
+        "maximum": 928
+      },
+      "retained_bytes": {
+        "median": 856,
+        "minimum": 856,
+        "maximum": 856
+      },
+      "throughput_elements_per_second": {
+        "median": 16784155.756965425,
+        "minimum": 10479983.232026828,
+        "maximum": 17391304.347826086
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1513541,
+        "minimum": 1404458,
+        "maximum": 2352958
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 8920,
+        "minimum": 8920,
+        "maximum": 8920
+      },
+      "throughput_elements_per_second": {
+        "median": 660702.2868888256,
+        "minimum": 424996.96127172693,
+        "maximum": 712018.4441257766
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.046855024079294844,
+        "minimum": 0.02812034893950508,
+        "maximum": 0.11143088650568404
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 919875,
+        "minimum": 912416,
+        "maximum": 976791
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 9048,
+        "minimum": 9048,
+        "maximum": 9048
+      },
+      "throughput_elements_per_second": {
+        "median": 1087104.226117679,
+        "minimum": 1023760.4564333619,
+        "maximum": 1095991.3022130257
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.07260202028888472,
+        "minimum": 0.07251736050222705,
+        "maximum": 0.17013181138741676
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "quick_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 711291,
+        "minimum": 668000,
+        "maximum": 868667
+      },
+      "peak_bytes": {
+        "median": 16768,
+        "minimum": 16768,
+        "maximum": 16768
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1405894.3526629747,
+        "minimum": 1151189.1208023329,
+        "maximum": 1497005.988023952
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.1061631736526946,
+        "minimum": 0.07616957936700715,
+        "maximum": 0.22002246619175556
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "merge_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1121083,
+        "minimum": 1005458,
+        "maximum": 1776292
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 891994.6159204983,
+        "minimum": 562970.5025975459,
+        "maximum": 994571.6280540809
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.06325758217723398,
+        "minimum": 0.03724950627486922,
+        "maximum": 0.15565045979046366
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "radix_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 207167,
+        "minimum": 193958,
+        "maximum": 212667
+      },
+      "peak_bytes": {
+        "median": 110304,
+        "minimum": 110304,
+        "maximum": 110304
+      },
+      "retained_bytes": {
+        "median": 40120,
+        "minimum": 40120,
+        "maximum": 40120
+      },
+      "throughput_elements_per_second": {
+        "median": 4827023.608972471,
+        "minimum": 4702186.987167732,
+        "maximum": 5155755.3697192175
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.34231803327750077,
+        "minimum": 0.31112490419294014,
+        "maximum": 0.8068757153610575
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "bucket_python",
+      "track": "educational Python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 580000,
+        "minimum": 563250,
+        "maximum": 614583
+      },
+      "peak_bytes": {
+        "median": 100228,
+        "minimum": 100228,
+        "maximum": 100228
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "throughput_elements_per_second": {
+        "median": 1724137.9310344828,
+        "minimum": 1627119.5265733025,
+        "maximum": 1775410.563692854
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 0.12227068965517242,
+        "minimum": 0.10765999059524914,
+        "maximum": 0.27785175321793165
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "track": "production",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 70917,
+        "minimum": 66166,
+        "maximum": 156500
+      },
+      "peak_bytes": {
+        "median": 12096,
+        "minimum": 12096,
+        "maximum": 12096
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "throughput_elements_per_second": {
+        "median": 14100991.299688367,
+        "minimum": 6389776.357827476,
+        "maximum": 15113502.403046882
+      },
+      "speedup_vs_sorted_builtin": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    }
+  ]
+}

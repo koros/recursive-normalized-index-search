@@ -18,4 +18,4 @@ docs/figures/learned-seeds/*.svg -text -whitespace
 
 # Preserve generated sorting figure vectors and CSV newlines.
 docs/figures/sorting/*.svg -text -whitespace
-docs/sorting-results.csv -text
+docs/sorting-results.csv -text -whitespace
