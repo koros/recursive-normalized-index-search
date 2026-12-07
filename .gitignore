@@ -9,3 +9,5 @@ coverage.xml
 htmlcov/
 benchmarks/plots/
 native/build/
+
+.mypy_cache/

@@ -5,8 +5,11 @@ build-backend = "setuptools.build_meta"
 name = "rnis-experiment"
 version = "0.1.0"
 requires-python = ">=3.10"
+[project.scripts]
+rnis = "rnis.cli:main"
+
 [project.optional-dependencies]
-dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "hypothesis>=6,<7", "ruff==0.17.6", "pre-commit>=4,<5"]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "hypothesis>=6,<7", "ruff==0.17.6", "pre-commit>=4,<5", "mypy>=1.15,<2"]
 benchmark = ["matplotlib>=3.9,<4"]
 [tool.setuptools.packages.find]
 where = ["src"]
