@@ -1,21 +1,21 @@
 # Insertion, deletion, and rebuild design
 
-This is a proposed next-layer design, not an implemented update API or a
-performance claim. Milestone 4 implements ordered queries and records this
-update plan. The original static `RNIS`, experimental mappings, and ordered
-snapshots remain unchanged. Any future mutable class must have a separate name
-and explicit multiset semantics.
+The separate [`BufferedRNIS` implementation](buffered-operations.md) now provides
+signed deltas, snapshot iterators and explicit synchronous rebuilds. The static
+`RNIS`, adaptive mappings and ordered snapshots remain unchanged. The sections
+below retain the broader policy design: automatic thresholds, background
+publication, persistence and dynamic performance evaluation are not implemented.
 
 ## Preserve immutable snapshots
 
-A future `BufferedRNIS` could own an immutable ordered base snapshot, a signed
+`BufferedRNIS` owns an immutable ordered base snapshot, a signed
 per-key delta map, and a generation number. The delta is defined relative to its
 base: `visible_count(k) = base.count(k) + delta.get(k, 0)`. Every published state
 must have nonnegative visible counts. Remove zero delta entries; retain negative
 entries only when the base contains sufficient copies. The base tree and its
 routing metadata never change in place.
 
-Proposed operations:
+Implemented operations:
 
 - `insert(key, count=1)` adds copies. Both parameters require exact integers,
   with positive `count`; booleans are rejected.
@@ -69,8 +69,8 @@ Rebuild into a fresh snapshot when one or more explicit budgets is exceeded:
 
 Ratios, floors, and budgets must be configurable and chosen from experiments;
 none is recommended as a validated default here. A synchronous explicit
-`rebuild()` should be the first implementation, before automatic or background
-rebuilding. A wall-clock age trigger requires an injected monotonic clock for
+`rebuild()` is implemented first; automatic and background rebuilding remain
+future work. A wall-clock age trigger requires an injected monotonic clock for
 reproducible tests and must not rebuild merely because a read occurred.
 
 ## Rebuilding and publication
@@ -81,11 +81,10 @@ the complete new state and clear the captured delta as one coordinated change.
 Build failures must retain the previous valid state. Peak memory includes old
 base, overlay, merge buffers, new tree, and new metadata simultaneously.
 
-The existing constructors consume individual values. A future internal builder
-from validated positive count pairs is therefore required to rebuild without
-expanding large multiplicities. Introduce it in the new implementation with
-parity tests; do not silently alter the original `RNIS` builder. Candidate pairs
-must be unique and sorted if the builder relies on those invariants.
+The existing constructors consume individual values. The new private builder
+accepts validated unique ascending positive count pairs and reuses baseline
+routing without expanding multiplicities. Parity tests cover its tree structure,
+counts and search paths. The original `RNIS` builder is unchanged.
 
 Start with a single writer protected by an explicit lock. Readers acquire a
 consistent snapshot according to a documented synchronization protocol. Do not

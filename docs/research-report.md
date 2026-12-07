@@ -4,6 +4,10 @@ Research note v1 — 6 December 2026. This is an exploratory repository report,
 with proof arguments and archived smoke experiments. It makes no claim of
 novelty, general performance superiority, or publication readiness.
 
+Later additions are documented separately: [pinned learned-index comparisons](native-learned.md),
+[seed-level measurements](learned-seeds.md), and [buffered updates](buffered-operations.md).
+The v1 implementation boundaries and evidence below remain historical.
+
 ## Abstract
 
 RNIS is a static integer multiset index that repeatedly maps a local numeric

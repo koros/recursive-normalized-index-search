@@ -71,13 +71,18 @@ and [verified related-work comparisons](docs/related-work.md). Run
 `python -m benchmarks.adaptive` to reproduce the small mapping sweep. This is
 not a claim of novelty or a native head-to-head benchmark against learned indexes.
 
-## Ordered queries and update design
+## Ordered queries and buffered updates
 
 `rnis.ordered.OrderedRNIS` adds range pruning and strict/inclusive predecessor
 and successor queries over baseline construction. `OrderedAdaptiveRNIS` applies
 the same ordered routing to experimental mappings. Both are static snapshots.
 Run `python examples/ordered_queries.py`; see [ordered API and costs](docs/ordered-operations.md)
 and the separate [insertion/deletion and rebuild design](docs/update-design.md).
+
+`rnis.buffered.BufferedRNIS` adds signed count deltas and explicit synchronous
+rebuilds over an immutable ordered base. Iterators capture their state at call
+time. Run `python examples/buffered_updates.py`; see the
+[buffered API, locking and costs](docs/buffered-operations.md).
 
 ## Native performance work
 

@@ -60,4 +60,7 @@ mapping are unchanged. No performance or novelty claims follow from these tests.
 strict/inclusive predecessor and successor, and range-visit diagnostics. They
 add metadata and construction cost while retaining the underlying tree and
 membership behavior. See [ordered operations](ordered-operations.md) for return
-values, validation, and costs. Updates remain a [design proposal](update-design.md).
+values, validation, and costs. The separate
+[`BufferedRNIS` API](buffered-operations.md) adds updates and explicit synchronous
+rebuilds while preserving the static classes. Automatic/background rebuild
+policies remain a [design proposal](update-design.md).
