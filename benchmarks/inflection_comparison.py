@@ -134,6 +134,7 @@ def audit(record):
                 row["node"] != build["node_version"]
                 or row["v8"] != build["v8_version"]
                 or row["memory_bytes"] is not None
+                or any(row.get(k) is not None for k in ("peak_bytes", "retained_bytes"))
             ):
                 raise ValueError(
                     "Native runtime metadata mismatch or invented memory result"
@@ -378,6 +379,14 @@ def markdown(data):
     lines += [
         f"| Node built-in numeric | {ms('uniform', 'random', 1000, 'node_builtin_numeric')} | {ms('duplicates', 'random', 1000, 'node_builtin_numeric')} |",
         "",
+        "## Observed runtime tradeoff",
+        "",
+        f"In this cohort's random uniform case, the Python V5 port took {ms('uniform', 'random', 10000, PORT)} ms versus {ms('uniform', 'random', 10000, 'rnis_hybrid')} ms for RNIS hybrid. For ascending uniform input, it took {ms('uniform', 'ascending', 10000, PORT)} ms versus {ms('uniform', 'ascending', 10000, 'rnis_hybrid')} ms. Inflection benefits from detecting an already ordered run; RNIS does not use that fast path.",
+        "",
+        "Descending input is not always one strict descending run: equal neighboring keys stop that run to preserve tie order. The sampled uniform and duplicate-heavy inputs contain repeated keys, so descending order can still require tournament merging. The unique-key descending outlier case takes the Python port's single-run reversal path. This distinction follows the supplied source, rather than silently changing its stability policy.",
+        "",
+        f"In the separate Node random-uniform case, trace-free V5 took {ms('uniform', 'random', 10000, 'inflection_v5_javascript')} ms versus {ms('uniform', 'random', 10000, 'node_builtin_numeric')} ms for Node's built-in numeric sort. These are Node-specific measurements, not speedups over Python RNIS.",
+        "",
         "## Scope, guards and reproducibility",
         "",
         "The huge 10**100 outlier is outside exact JS safe integers; all Node variants explicitly skip that unchanged dataset. Python V5 still sorts it exactly. Native V1 is capped at 2,000 items because its repeated prefix merge can be quadratic. Existing counting/insertion/radix/quick resource guards remain in place. Skips are absent from plots, not zero times. Record stability is not measured by the integer-only ports.",
@@ -445,7 +454,7 @@ def figures(data):
     orders = ("random", "ascending", "descending", "nearly_sorted")
 
     def draw(ax, d, n, names):
-        for name, label in names:
+        for color_index, (name, label) in enumerate(names):
             rows = [
                 next(
                     r
@@ -472,6 +481,7 @@ def figures(data):
                 marker="o",
                 capsize=3,
                 label=label,
+                color=f"C{color_index}",
             )
         ax.set(title=f"{d}, n={n:,}", ylabel="Sort time (ms)", yscale="log")
         ax.set_xticks(
@@ -509,7 +519,8 @@ def figures(data):
             [(f"inflection_v{i}_javascript", f"Inflection V{i}") for i in range(1, 6)]
             + [("node_builtin_numeric", "Node built-in numeric")],
         )
-    axes[0, 0].legend(fontsize=8)
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside lower center", ncol=3, fontsize=8)
     fig.suptitle(
         "Separate native Node track — no animation snapshots; V1 n>2,000 skipped"
     )

@@ -47,7 +47,7 @@ cluster plus `10**100`; random, ascending, descending and nearly sorted order.
 Python uses the unchanged exact integer datasets. JavaScript requires exact
 safe-integer keys; the huge-outlier dataset is explicitly skipped before any
 numeric coercion, including for Node's reference sort. There is no clipping,
-rescaling or replacement outlier. Both the Node bridge and core enforce that
+rescaling or replacement outlier. Both the Python bridge and Node timing entrypoint enforce that
 benchmark domain. The trace-free JavaScript sort itself retains the original
 finite-number API; only integer benchmark inputs are compared here.
 

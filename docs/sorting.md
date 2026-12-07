@@ -153,3 +153,15 @@ passes are separate. It preserves raw timings/skips and generates CSV plus
 PNG/SVG/PDF comparisons; no physical-memory or cache measurements are implied.
 For individual runs, `benchmarks.sorting_bench --algorithms` explicitly selects
 supported algorithms; omitting it retains the original seven-algorithm default.
+
+
+## Inflection Sort addition
+
+The [Inflection comparison](inflection-comparison.md) includes the supplied
+project through a labeled trace-free Python V5 port and a separate Node track
+for all five original variants. It reruns the Python references together rather
+than appending new times to the historical cohort. See the
+[source pin and adaptation method](inflection-method.md).
+For an individual Python run, select `--algorithms rnis_hybrid
+inflection_v5_python_port sorted_builtin` in `benchmarks.sorting_bench`.
+Native JavaScript timings are kept out of that Python ranking.
