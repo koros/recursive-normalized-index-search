@@ -15,7 +15,7 @@ from rnis.sorting import SortConfig, SortLimitError, SortMetrics, rnis_sort
 
 from .datasets import DEFAULT_TIMESTAMPS, DISTRIBUTIONS, dataset, digest
 from .harness import environment
-from .sorting_references import REFERENCES, ReferenceLimitError
+from .sorting_references import ALL_REFERENCES, REFERENCES, ReferenceLimitError
 
 PROTOCOL = "isolated-sorting-v1; copy time separate; validation untimed; separate tracemalloc pass; diagnostics separately timed"
 
@@ -92,7 +92,7 @@ def worker(request):
     sort = (
         (lambda xs: rnis_sort(xs, config=config))
         if name.startswith("rnis_")
-        else REFERENCES[name]
+        else ALL_REFERENCES[name]
     )
     expected = sorted(values)
     try:
@@ -160,6 +160,17 @@ def run(config):
         raise ValueError(
             "Positive repetitions/warmup and timeout <=300 seconds required"
         )
+    selected = config.get("algorithms", ALGORITHMS)
+    if (
+        not isinstance(selected, (list, tuple))
+        or not selected
+        or any(
+            type(name) is not str or name not in (*ALGORITHMS, *ALL_REFERENCES)
+            for name in selected
+        )
+        or len(set(selected)) != len(selected)
+    ):
+        raise ValueError("Select unique supported sorting algorithms")
     values, metadata = sorting_dataset(
         config["n"], config["distribution"], config["seed"], config["order"]
     )
@@ -175,7 +186,7 @@ def run(config):
     SortConfig(**sort_config)
     rows, rng = [], random.Random(config["seed"] + 11)
     for trial in range(config["trials"]):
-        order = list(ALGORITHMS)
+        order = list(selected)
         rng.shuffle(order)
         for position, name in enumerate(order):
             request = dict(
@@ -253,6 +264,11 @@ def main():
     parser.add_argument("--timeout", type=float, default=20)
     parser.add_argument("--alpha", type=float, default=1)
     parser.add_argument("--max-depth", type=int, default=32)
+    parser.add_argument(
+        "--algorithms",
+        nargs="+",
+        choices=tuple(dict.fromkeys((*ALGORITHMS, *ALL_REFERENCES))),
+    )
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.worker:
@@ -260,7 +276,11 @@ def main():
         return
     if args.output is None:
         parser.error("--output is required")
-    config = {k: v for k, v in vars(args).items() if k not in ("worker", "output")}
+    config = {
+        k: v
+        for k, v in vars(args).items()
+        if k not in ("worker", "output") and v is not None
+    }
     result = run(config)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + "\n")

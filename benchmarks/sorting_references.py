@@ -78,3 +78,67 @@ REFERENCES = dict(
     bucket_python=recursive_distribution_sort,
     sorted_builtin=sorted,
 )
+
+
+def heap_sort(values):
+    """Out-of-place wrapper around a comparison-based binary max-heap sort."""
+    source = list(values)
+    n = len(source)
+
+    def sift(root, stop):
+        while 2 * root + 1 < stop:
+            child = 2 * root + 1
+            if child + 1 < stop and source[child] < source[child + 1]:
+                child += 1
+            if source[root] >= source[child]:
+                break
+            source[root], source[child] = source[child], source[root]
+            root = child
+
+    for root in range(n // 2 - 1, -1, -1):
+        sift(root, n)
+    for stop in range(n - 1, 0, -1):
+        source[0], source[stop] = source[stop], source[0]
+        sift(0, stop)
+    return source
+
+
+def counting_sort(values):
+    """Dense offset count array, with explicit range/workspace guards."""
+    if not values:
+        return []
+    lo, hi = min(values), max(values)
+    width = hi - lo + 1
+    if width > min(1_000_000, max(256, 32 * len(values))):
+        raise ReferenceLimitError(
+            "Counting sort range exceeds min(1000000, max(256, 32*n))"
+        )
+    counts = [0] * width
+    for value in values:
+        counts[value - lo] += 1
+    output = []
+    for offset, count in enumerate(counts):
+        output.extend([lo + offset] * count)
+    return output
+
+
+def insertion_sort(values):
+    if len(values) > 2000:
+        raise ReferenceLimitError("Educational insertion guard: n > 2000")
+    source = list(values)
+    for i in range(1, len(source)):
+        value, j = source[i], i
+        while j and value < source[j - 1]:
+            source[j] = source[j - 1]
+            j -= 1
+        source[j] = value
+    return source
+
+
+# Preserve the original seven-algorithm cohort and its default registry.
+EXTRA_REFERENCES = dict(
+    heap_python=heap_sort,
+    counting_python=counting_sort,
+    insertion_python=insertion_sort,
+)
+ALL_REFERENCES = {**REFERENCES, **EXTRA_REFERENCES}
