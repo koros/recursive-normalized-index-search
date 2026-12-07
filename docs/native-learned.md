@@ -74,12 +74,15 @@ These narrow repairs are recorded in `native/patches`; they are not claims that
 all upstream APIs or numeric domains are repaired. Tests cover this bounded
 integer, static multiset protocol. The portability variant is not an untouched
 x86 ALEX build or a claim about best attainable ALEX performance. Hardware-counter
-profiling, independent seeds, larger data, broader tuning, RMI and interpolation
-search trees remain further work. Small smoke measurements establish integration
+profiling, broader tuning, RMI and interpolation search trees remain further
+work. The separate seed-level study below adds three seeds and one larger size. Small smoke measurements establish integration
 and reproducibility, not superiority or novelty.
 
 
 ## Seed-level scale study
+
+The [measured seed-level study](learned-seeds.md) records results and limitations.
+Install `pip install -e '.[dev,benchmark]'` to regenerate its figures.
 
 `python -m benchmarks.learned_study --run --directory /tmp/rnis-learned-seeds`
 runs a separate fixed study: seeds 7, 19 and 43; 10,000 and 100,000 records;

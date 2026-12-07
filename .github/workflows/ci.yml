@@ -19,6 +19,8 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: python -m benchmarks.report --check
+      - name: Audit seed-level learned-index evidence
+        run: python -m benchmarks.learned_study --check
       - run: python -m pytest
       - run: python demo.py --alpha 2 --target 5
       - run: python examples/ordered_queries.py

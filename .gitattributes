@@ -11,3 +11,7 @@ docs/figures/learned/*.svg -text -whitespace
 # Unified patches retain upstream blank context lines verbatim.
 native/patches/*.patch -whitespace
 benchmarks/results/learned/*.input -whitespace
+
+# Preserve the separate seed-level study inputs and exported vectors.
+benchmarks/results/learned-seeds/*.input -whitespace
+docs/figures/learned-seeds/*.svg -text -whitespace

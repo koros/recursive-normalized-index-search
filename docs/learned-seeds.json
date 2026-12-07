@@ -1,0 +1,3341 @@
+{
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "configurations": 18,
+  "hardware": "Apple M1",
+  "plan": {
+    "configuration_order_seed": 20261207,
+    "experiments": [
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "clustered",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 10000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "outlier52",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 43,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 7,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      },
+      {
+        "alpha": 1.0,
+        "distribution": "uniform",
+        "max_buckets": 65536,
+        "max_depth": 32,
+        "n": 100000,
+        "queries": 300,
+        "seed": 19,
+        "timestamps": "benchmarks/data/usgs-2024-01-01.geojson",
+        "trials": 3,
+        "warmup": 1
+      }
+    ],
+    "queries": 300,
+    "schema_version": 1,
+    "seeds": [
+      7,
+      19,
+      43
+    ],
+    "sizes": [
+      10000,
+      100000
+    ],
+    "source_commit": "9a12473b40c1578c79173e10c0956af7b4ef0ca5",
+    "trials": 3
+  },
+  "results": [
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 140.833,
+          "median": 136.792,
+          "minimum": 127.875
+        },
+        "hits_ns": {
+          "maximum": 8.333333333333334,
+          "median": 7.64,
+          "minimum": 7.36
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 16.11,
+          "median": 15.696666666666667,
+          "minimum": 13.61
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 5160,
+          "median": 5160,
+          "minimum": 5160
+        }
+      },
+      "n": 10000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 127.875,
+          "hits_ns": 7.36,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 13.61,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 7
+        },
+        {
+          "build_us": 136.792,
+          "hits_ns": 7.64,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.11,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 19
+        },
+        {
+          "build_us": 140.833,
+          "hits_ns": 8.333333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.696666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 144.959,
+          "median": 115.667,
+          "minimum": 108.542
+        },
+        "hits_ns": {
+          "maximum": 9.583333333333334,
+          "median": 8.47,
+          "minimum": 8.193333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 11.25,
+          "median": 10.833333333333334,
+          "minimum": 9.446666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.6966666666666667
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 9576,
+          "median": 9576,
+          "minimum": 9576
+        }
+      },
+      "n": 10000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 115.667,
+          "hits_ns": 8.193333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 10.833333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6966666666666667,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 7
+        },
+        {
+          "build_us": 144.959,
+          "hits_ns": 9.583333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 11.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 19
+        },
+        {
+          "build_us": 108.542,
+          "hits_ns": 8.47,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 9.446666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 157.708,
+          "median": 136.292,
+          "minimum": 126.833
+        },
+        "hits_ns": {
+          "maximum": 27.636666666666667,
+          "median": 27.636666666666667,
+          "minimum": 27.22
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 15.693333333333333,
+          "median": 15.556666666666667,
+          "minimum": 14.583333333333334
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 1.11,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3360,
+          "median": 3360,
+          "minimum": 3360
+        }
+      },
+      "n": 10000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 126.833,
+          "hits_ns": 27.636666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.583333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 7
+        },
+        {
+          "build_us": 157.708,
+          "hits_ns": 27.636666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.693333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 19
+        },
+        {
+          "build_us": 136.292,
+          "hits_ns": 27.22,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.556666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 180.542,
+          "median": 130.333,
+          "minimum": 124.833
+        },
+        "hits_ns": {
+          "maximum": 20.973333333333333,
+          "median": 20.136666666666667,
+          "minimum": 19.03
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 16.666666666666668,
+          "median": 16.25,
+          "minimum": 14.306666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3248,
+          "median": 3248,
+          "minimum": 3248
+        }
+      },
+      "n": 10000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 124.833,
+          "hits_ns": 19.03,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.306666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 7
+        },
+        {
+          "build_us": 180.542,
+          "hits_ns": 20.973333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.666666666666668,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 19
+        },
+        {
+          "build_us": 130.333,
+          "hits_ns": 20.136666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 141.166,
+          "median": 137.666,
+          "minimum": 136.083
+        },
+        "hits_ns": {
+          "maximum": 17.64,
+          "median": 17.64,
+          "minimum": 17.223333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 6.25,
+          "median": 6.25,
+          "minimum": 6.11
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 1.11,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 13888,
+          "median": 13888,
+          "minimum": 13888
+        }
+      },
+      "n": 10000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 136.083,
+          "hits_ns": 17.223333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.11,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 7
+        },
+        {
+          "build_us": 141.166,
+          "hits_ns": 17.64,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 19
+        },
+        {
+          "build_us": 137.666,
+          "hits_ns": 17.64,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 146.458,
+          "median": 124.5,
+          "minimum": 117.458
+        },
+        "hits_ns": {
+          "maximum": 15.416666666666666,
+          "median": 15.416666666666666,
+          "minimum": 14.166666666666666
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 8.333333333333334,
+          "median": 7.776666666666666,
+          "minimum": 7.776666666666666
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.6966666666666667
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3200,
+          "median": 3200,
+          "minimum": 3200
+        }
+      },
+      "n": 10000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 117.458,
+          "hits_ns": 14.166666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 7.776666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6966666666666667,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 7
+        },
+        {
+          "build_us": 146.458,
+          "hits_ns": 15.416666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 8.333333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 19
+        },
+        {
+          "build_us": 124.5,
+          "hits_ns": 15.416666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 7.776666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1362.167,
+          "median": 1125.292,
+          "minimum": 1073.208
+        },
+        "hits_ns": {
+          "maximum": 7.363333333333333,
+          "median": 7.36,
+          "minimum": 7.083333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 15.416666666666666,
+          "median": 14.86,
+          "minimum": 14.306666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.9733333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 5160,
+          "median": 5160,
+          "minimum": 5160
+        }
+      },
+      "n": 100000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 1362.167,
+          "hits_ns": 7.363333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.416666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 7
+        },
+        {
+          "build_us": 1125.292,
+          "hits_ns": 7.083333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.86,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 19
+        },
+        {
+          "build_us": 1073.208,
+          "hits_ns": 7.36,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.306666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 5160,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1193.25,
+          "median": 1119.542,
+          "minimum": 1060.417
+        },
+        "hits_ns": {
+          "maximum": 9.026666666666667,
+          "median": 8.89,
+          "minimum": 8.333333333333334
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 10.136666666666667,
+          "median": 8.89,
+          "minimum": 8.47
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 9576,
+          "median": 9576,
+          "minimum": 9576
+        }
+      },
+      "n": 100000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 1193.25,
+          "hits_ns": 8.89,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 8.89,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 7
+        },
+        {
+          "build_us": 1119.542,
+          "hits_ns": 9.026666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 10.136666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 19
+        },
+        {
+          "build_us": 1060.417,
+          "hits_ns": 8.333333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 8.47,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 9576,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1133.667,
+          "median": 1123.041,
+          "minimum": 1112.75
+        },
+        "hits_ns": {
+          "maximum": 27.083333333333332,
+          "median": 26.80666666666667,
+          "minimum": 26.80666666666667
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 15.973333333333333,
+          "median": 15.14,
+          "minimum": 15
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 1.11,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3360,
+          "median": 3360,
+          "minimum": 3360
+        }
+      },
+      "n": 100000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 1133.667,
+          "hits_ns": 26.80666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.973333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 7
+        },
+        {
+          "build_us": 1123.041,
+          "hits_ns": 26.80666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.14,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 19
+        },
+        {
+          "build_us": 1112.75,
+          "hits_ns": 27.083333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3360,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1430.416,
+          "median": 1106.292,
+          "minimum": 1080.0
+        },
+        "hits_ns": {
+          "maximum": 19.86,
+          "median": 19.723333333333333,
+          "minimum": 19.166666666666668
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 16.80666666666667,
+          "median": 14.863333333333333,
+          "minimum": 14.583333333333334
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3248,
+          "median": 3248,
+          "minimum": 3248
+        }
+      },
+      "n": 100000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 1430.416,
+          "hits_ns": 19.86,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.80666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 7
+        },
+        {
+          "build_us": 1080.0,
+          "hits_ns": 19.723333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.583333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 19
+        },
+        {
+          "build_us": 1106.292,
+          "hits_ns": 19.166666666666668,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.863333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3248,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1186.25,
+          "median": 1129.042,
+          "minimum": 1107.25
+        },
+        "hits_ns": {
+          "maximum": 17.776666666666667,
+          "median": 17.36,
+          "minimum": 16.666666666666668
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 6.666666666666667,
+          "median": 6.526666666666666,
+          "minimum": 6.25
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 13888,
+          "median": 13888,
+          "minimum": 13888
+        }
+      },
+      "n": 100000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 1129.042,
+          "hits_ns": 17.36,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.666666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 7
+        },
+        {
+          "build_us": 1107.25,
+          "hits_ns": 16.666666666666668,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 19
+        },
+        {
+          "build_us": 1186.25,
+          "hits_ns": 17.776666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.526666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13888,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "clustered",
+      "metrics": {
+        "build_us": {
+          "maximum": 1131.125,
+          "median": 1118.166,
+          "minimum": 1110.708
+        },
+        "hits_ns": {
+          "maximum": 15,
+          "median": 14.583333333333334,
+          "minimum": 14.446666666666667
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 7.916666666666667,
+          "median": 7.64,
+          "minimum": 7.5
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3200,
+          "median": 3200,
+          "minimum": 3200
+        }
+      },
+      "n": 100000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 1118.166,
+          "hits_ns": 14.583333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 7.916666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 7
+        },
+        {
+          "build_us": 1131.125,
+          "hits_ns": 15,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 7.64,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 19
+        },
+        {
+          "build_us": 1110.708,
+          "hits_ns": 14.446666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 7.5,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3200,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 998.25,
+          "median": 969.958,
+          "minimum": 950.542
+        },
+        "hits_ns": {
+          "maximum": 5.416666666666667,
+          "median": 5.28,
+          "minimum": 5
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 4.583333333333333,
+          "median": 4.443333333333333,
+          "minimum": 4.303333333333334
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 230632,
+          "median": 230632,
+          "minimum": 230632
+        }
+      },
+      "n": 10000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 998.25,
+          "hits_ns": 5.28,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.583333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 230632,
+          "seed": 7
+        },
+        {
+          "build_us": 950.542,
+          "hits_ns": 5,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.443333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 230632,
+          "seed": 19
+        },
+        {
+          "build_us": 969.958,
+          "hits_ns": 5.416666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.303333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 230632,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 336.958,
+          "median": 334.833,
+          "minimum": 307.875
+        },
+        "hits_ns": {
+          "maximum": 3.3333333333333335,
+          "median": 3.0566666666666666,
+          "minimum": 2.5
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 6.526666666666666,
+          "median": 6.39,
+          "minimum": 6.25
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 422824,
+          "median": 422824,
+          "minimum": 422824
+        }
+      },
+      "n": 10000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 336.958,
+          "hits_ns": 3.3333333333333335,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.39,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 422824,
+          "seed": 7
+        },
+        {
+          "build_us": 307.875,
+          "hits_ns": 2.5,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.526666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 422824,
+          "seed": 19
+        },
+        {
+          "build_us": 334.833,
+          "hits_ns": 3.0566666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 422824,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 1122.084,
+          "median": 1091.583,
+          "minimum": 1051.792
+        },
+        "hits_ns": {
+          "maximum": 25.28,
+          "median": 25,
+          "minimum": 24.863333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 15.973333333333333,
+          "median": 15.556666666666667,
+          "minimum": 15.28
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.9733333333333334,
+          "minimum": 0.97
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 160656,
+          "median": 160656,
+          "minimum": 160656
+        }
+      },
+      "n": 10000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 1122.084,
+          "hits_ns": 25,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.973333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160656,
+          "seed": 7
+        },
+        {
+          "build_us": 1051.792,
+          "hits_ns": 25.28,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.28,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.97,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160656,
+          "seed": 19
+        },
+        {
+          "build_us": 1091.583,
+          "hits_ns": 24.863333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.556666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160656,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 1659.875,
+          "median": 1389.167,
+          "minimum": 1039.5
+        },
+        "hits_ns": {
+          "maximum": 27.776666666666667,
+          "median": 25.55666666666667,
+          "minimum": 24.44333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 21.25,
+          "median": 20.833333333333332,
+          "minimum": 19.72
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.97,
+          "median": 0.97,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 160160,
+          "median": 160160,
+          "minimum": 160160
+        }
+      },
+      "n": 10000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 1659.875,
+          "hits_ns": 25.55666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 20.833333333333332,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.97,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160160,
+          "seed": 7
+        },
+        {
+          "build_us": 1039.5,
+          "hits_ns": 24.44333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 19.72,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.97,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160160,
+          "seed": 19
+        },
+        {
+          "build_us": 1389.167,
+          "hits_ns": 27.776666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 21.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160160,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 1038.417,
+          "median": 1024.959,
+          "minimum": 971.416
+        },
+        "hits_ns": {
+          "maximum": 11.943333333333333,
+          "median": 11.39,
+          "minimum": 11.11
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 6.113333333333333,
+          "median": 6.11,
+          "minimum": 5.97
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.53,
+          "median": 1.11,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 866432,
+          "median": 866432,
+          "minimum": 866432
+        }
+      },
+      "n": 10000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 1038.417,
+          "hits_ns": 11.39,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.113333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.53,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 866432,
+          "seed": 7
+        },
+        {
+          "build_us": 971.416,
+          "hits_ns": 11.11,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 5.97,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 866432,
+          "seed": 19
+        },
+        {
+          "build_us": 1024.959,
+          "hits_ns": 11.943333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.11,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 866432,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 968.208,
+          "median": 896.417,
+          "minimum": 813.25
+        },
+        "hits_ns": {
+          "maximum": 35.973333333333336,
+          "median": 34.166666666666664,
+          "minimum": 32.78
+        },
+        "hits_p95_ns": {
+          "maximum": 83,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 18.333333333333332,
+          "median": 17.916666666666668,
+          "minimum": 17.636666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 160000,
+          "median": 160000,
+          "minimum": 160000
+        }
+      },
+      "n": 10000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 968.208,
+          "hits_ns": 34.166666666666664,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 18.333333333333332,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160000,
+          "seed": 7
+        },
+        {
+          "build_us": 813.25,
+          "hits_ns": 32.78,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 17.636666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160000,
+          "seed": 19
+        },
+        {
+          "build_us": 896.417,
+          "hits_ns": 35.973333333333336,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 17.916666666666668,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 160000,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 25344.0,
+          "median": 10202.041,
+          "minimum": 10166.417
+        },
+        "hits_ns": {
+          "maximum": 6.11,
+          "median": 5.28,
+          "minimum": 5.276666666666666
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 4.446666666666666,
+          "median": 4.026666666666666,
+          "minimum": 3.89
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.9733333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 2303856,
+          "median": 2303856,
+          "minimum": 2303856
+        }
+      },
+      "n": 100000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 10202.041,
+          "hits_ns": 5.28,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 3.89,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2303856,
+          "seed": 7
+        },
+        {
+          "build_us": 25344.0,
+          "hits_ns": 6.11,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.446666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2303856,
+          "seed": 19
+        },
+        {
+          "build_us": 10166.417,
+          "hits_ns": 5.276666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.026666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2303856,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 4333.917,
+          "median": 3195.875,
+          "minimum": 3054.25
+        },
+        "hits_ns": {
+          "maximum": 4.026666666666666,
+          "median": 3.1933333333333334,
+          "minimum": 3.0533333333333332
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 6.803333333333334,
+          "median": 5.14,
+          "minimum": 4.306666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 4023016,
+          "median": 4023016,
+          "minimum": 4023016
+        }
+      },
+      "n": 100000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 3054.25,
+          "hits_ns": 3.0533333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 5.14,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 4023016,
+          "seed": 7
+        },
+        {
+          "build_us": 4333.917,
+          "hits_ns": 4.026666666666666,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 6.803333333333334,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 4023016,
+          "seed": 19
+        },
+        {
+          "build_us": 3195.875,
+          "hits_ns": 3.1933333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 4.306666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 4023016,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 13018.125,
+          "median": 11562.958,
+          "minimum": 11433.792
+        },
+        "hits_ns": {
+          "maximum": 25.696666666666665,
+          "median": 25,
+          "minimum": 24.026666666666667
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 16.94333333333333,
+          "median": 14.723333333333333,
+          "minimum": 14.443333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.1133333333333333,
+          "median": 0.9733333333333334,
+          "minimum": 0.9733333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1606272,
+          "median": 1606272,
+          "minimum": 1606272
+        }
+      },
+      "n": 100000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 11433.792,
+          "hits_ns": 24.026666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.443333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1606272,
+          "seed": 7
+        },
+        {
+          "build_us": 13018.125,
+          "hits_ns": 25.696666666666665,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.94333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.1133333333333333,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1606272,
+          "seed": 19
+        },
+        {
+          "build_us": 11562.958,
+          "hits_ns": 25,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.723333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1606272,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 14169.417,
+          "median": 11489.75,
+          "minimum": 11370.542
+        },
+        "hits_ns": {
+          "maximum": 27.083333333333332,
+          "median": 27.083333333333332,
+          "minimum": 26.946666666666665
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 20.973333333333333,
+          "median": 20.696666666666665,
+          "minimum": 19.30666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1600416,
+          "median": 1600416,
+          "minimum": 1600416
+        }
+      },
+      "n": 100000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 11489.75,
+          "hits_ns": 27.083333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 19.30666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600416,
+          "seed": 7
+        },
+        {
+          "build_us": 14169.417,
+          "hits_ns": 26.946666666666665,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 20.696666666666665,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600416,
+          "seed": 19
+        },
+        {
+          "build_us": 11370.542,
+          "hits_ns": 27.083333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 20.973333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600416,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 16498.5,
+          "median": 16465.625,
+          "minimum": 15523.375
+        },
+        "hits_ns": {
+          "maximum": 36.806666666666665,
+          "median": 36.11,
+          "minimum": 34.166666666666664
+        },
+        "hits_p95_ns": {
+          "maximum": 83,
+          "median": 83,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 5.833333333333333,
+          "median": 5.833333333333333,
+          "minimum": 5.556666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 13631488,
+          "median": 13631488,
+          "minimum": 13631488
+        }
+      },
+      "n": 100000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 15523.375,
+          "hits_ns": 34.166666666666664,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 5.833333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 7
+        },
+        {
+          "build_us": 16498.5,
+          "hits_ns": 36.11,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 5.833333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 19
+        },
+        {
+          "build_us": 16465.625,
+          "hits_ns": 36.806666666666665,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 5.556666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "outlier52",
+      "metrics": {
+        "build_us": {
+          "maximum": 16514.916,
+          "median": 9415.833,
+          "minimum": 9412.583
+        },
+        "hits_ns": {
+          "maximum": 90.13666666666667,
+          "median": 48.473333333333336,
+          "minimum": 46.25
+        },
+        "hits_p95_ns": {
+          "maximum": 84,
+          "median": 84,
+          "minimum": 84
+        },
+        "in_range_misses_ns": {
+          "maximum": 28.473333333333333,
+          "median": 24.86,
+          "minimum": 24.583333333333332
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.8333333333333334,
+          "minimum": 0.6933333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1600000,
+          "median": 1600000,
+          "minimum": 1600000
+        }
+      },
+      "n": 100000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 9415.833,
+          "hits_ns": 48.473333333333336,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 24.86,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6933333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600000,
+          "seed": 7
+        },
+        {
+          "build_us": 16514.916,
+          "hits_ns": 90.13666666666667,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 28.473333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600000,
+          "seed": 19
+        },
+        {
+          "build_us": 9412.583,
+          "hits_ns": 46.25,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 24.583333333333332,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1600000,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 1293.166,
+          "median": 1093.833,
+          "minimum": 1026.875
+        },
+        "hits_ns": {
+          "maximum": 18.75,
+          "median": 16.94333333333333,
+          "minimum": 15.693333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 19.03,
+          "median": 18.75,
+          "minimum": 18.196666666666665
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.9733333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 219856,
+          "median": 219584,
+          "minimum": 219280
+        }
+      },
+      "n": 10000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 1026.875,
+          "hits_ns": 15.693333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 18.196666666666665,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 219856,
+          "seed": 7
+        },
+        {
+          "build_us": 1293.166,
+          "hits_ns": 16.94333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 18.75,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 219280,
+          "seed": 19
+        },
+        {
+          "build_us": 1093.833,
+          "hits_ns": 18.75,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 19.03,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 219584,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 401.542,
+          "median": 392.667,
+          "minimum": 370.5
+        },
+        "hits_ns": {
+          "maximum": 10.276666666666667,
+          "median": 10,
+          "minimum": 9.03
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 13.89,
+          "median": 12.916666666666666,
+          "minimum": 12.64
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 407848,
+          "median": 407464,
+          "minimum": 407048
+        }
+      },
+      "n": 10000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 370.5,
+          "hits_ns": 9.03,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 12.916666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 407848,
+          "seed": 7
+        },
+        {
+          "build_us": 401.542,
+          "hits_ns": 10,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 12.64,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 407048,
+          "seed": 19
+        },
+        {
+          "build_us": 392.667,
+          "hits_ns": 10.276666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 13.89,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 407464,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 1256.5,
+          "median": 1094.667,
+          "minimum": 1021.917
+        },
+        "hits_ns": {
+          "maximum": 30.136666666666667,
+          "median": 29.166666666666668,
+          "minimum": 28.89
+        },
+        "hits_p95_ns": {
+          "maximum": 83,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 29.72,
+          "median": 28.75,
+          "minimum": 27.223333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.39,
+          "median": 1.25,
+          "minimum": 0.97
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 153136,
+          "median": 152944,
+          "minimum": 152736
+        }
+      },
+      "n": 10000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 1021.917,
+          "hits_ns": 29.166666666666668,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 28.75,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.39,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 153136,
+          "seed": 7
+        },
+        {
+          "build_us": 1256.5,
+          "hits_ns": 30.136666666666667,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 29.72,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.97,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152736,
+          "seed": 19
+        },
+        {
+          "build_us": 1094.667,
+          "hits_ns": 28.89,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 27.223333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.25,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152944,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 1077.75,
+          "median": 1059.292,
+          "minimum": 1018.167
+        },
+        "hits_ns": {
+          "maximum": 25.833333333333332,
+          "median": 17.22,
+          "minimum": 15.693333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 23.473333333333333,
+          "median": 16.80666666666667,
+          "minimum": 16.386666666666667
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 152560,
+          "median": 152480,
+          "minimum": 152160
+        }
+      },
+      "n": 10000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 1018.167,
+          "hits_ns": 15.693333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.386666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152560,
+          "seed": 7
+        },
+        {
+          "build_us": 1059.292,
+          "hits_ns": 17.22,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 16.80666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152160,
+          "seed": 19
+        },
+        {
+          "build_us": 1077.75,
+          "hits_ns": 25.833333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 23.473333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152480,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 1562.917,
+          "median": 1471.625,
+          "minimum": 1444.5
+        },
+        "hits_ns": {
+          "maximum": 35.553333333333335,
+          "median": 31.526666666666667,
+          "minimum": 29.583333333333332
+        },
+        "hits_p95_ns": {
+          "maximum": 83,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 30.833333333333332,
+          "median": 27.64,
+          "minimum": 27.223333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.8066666666666666,
+          "median": 0.8333333333333334,
+          "minimum": 0.6933333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 862688,
+          "median": 862592,
+          "minimum": 862488
+        }
+      },
+      "n": 10000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 1471.625,
+          "hits_ns": 29.583333333333332,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 27.64,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6933333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 862688,
+          "seed": 7
+        },
+        {
+          "build_us": 1444.5,
+          "hits_ns": 35.553333333333335,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 30.833333333333332,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.8066666666666666,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 862488,
+          "seed": 19
+        },
+        {
+          "build_us": 1562.917,
+          "hits_ns": 31.526666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 27.223333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 862592,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 953.625,
+          "median": 915.625,
+          "minimum": 886.875
+        },
+        "hits_ns": {
+          "maximum": 31.25,
+          "median": 29.44333333333333,
+          "minimum": 29.44333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 31.25,
+          "median": 29.026666666666667,
+          "minimum": 28.75
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.11,
+          "median": 0.8333333333333334,
+          "minimum": 0.6966666666666667
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 152512,
+          "median": 152320,
+          "minimum": 152112
+        }
+      },
+      "n": 10000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 886.875,
+          "hits_ns": 29.44333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 29.026666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6966666666666667,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152512,
+          "seed": 7
+        },
+        {
+          "build_us": 953.625,
+          "hits_ns": 31.25,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 31.25,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152112,
+          "seed": 19
+        },
+        {
+          "build_us": 915.625,
+          "hits_ns": 29.44333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 28.75,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.11,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 152320,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 13674.041,
+          "median": 12556.292,
+          "minimum": 12182.75
+        },
+        "hits_ns": {
+          "maximum": 18.196666666666665,
+          "median": 16.39,
+          "minimum": 15.833333333333334
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 19.303333333333335,
+          "median": 18.61,
+          "minimum": 18.19333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.9733333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 2194312,
+          "median": 2192480,
+          "minimum": 2190944
+        }
+      },
+      "n": 100000,
+      "name": "alex_portable",
+      "seeds": [
+        {
+          "build_us": 12556.292,
+          "hits_ns": 18.196666666666665,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 19.303333333333335,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2194312,
+          "seed": 7
+        },
+        {
+          "build_us": 13674.041,
+          "hits_ns": 16.39,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 18.19333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2190944,
+          "seed": 19
+        },
+        {
+          "build_us": 12182.75,
+          "hits_ns": 15.833333333333334,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 18.61,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 2192480,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 5422.042,
+          "median": 4468.458,
+          "minimum": 4035.666
+        },
+        "hits_ns": {
+          "maximum": 12.5,
+          "median": 11.526666666666667,
+          "minimum": 10.973333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 15.556666666666667,
+          "median": 15.14,
+          "minimum": 14.723333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 3870856,
+          "median": 3868296,
+          "minimum": 3866184
+        }
+      },
+      "n": 100000,
+      "name": "hash_counts",
+      "seeds": [
+        {
+          "build_us": 5422.042,
+          "hits_ns": 10.973333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.14,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3870856,
+          "seed": 7
+        },
+        {
+          "build_us": 4468.458,
+          "hits_ns": 12.5,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 14.723333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3866184,
+          "seed": 19
+        },
+        {
+          "build_us": 4035.666,
+          "hits_ns": 11.526666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 15.556666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 3868296,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 13111.0,
+          "median": 12904.041,
+          "minimum": 11940.208
+        },
+        "hits_ns": {
+          "maximum": 32.36,
+          "median": 30.276666666666667,
+          "minimum": 30.136666666666667
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 31.526666666666667,
+          "median": 30.416666666666668,
+          "minimum": 29.723333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 1.25,
+          "median": 1.25,
+          "minimum": 1.1133333333333333
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1529904,
+          "median": 1528608,
+          "minimum": 1527552
+        }
+      },
+      "n": 100000,
+      "name": "pgm16_adapted",
+      "seeds": [
+        {
+          "build_us": 11940.208,
+          "hits_ns": 30.136666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 31.526666666666667,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.1133333333333333,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1529904,
+          "seed": 7
+        },
+        {
+          "build_us": 13111.0,
+          "hits_ns": 32.36,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 30.416666666666668,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.25,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1527552,
+          "seed": 19
+        },
+        {
+          "build_us": 12904.041,
+          "hits_ns": 30.276666666666667,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 29.723333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 1.25,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1528608,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 12381.542,
+          "median": 12097.833,
+          "minimum": 11488.292
+        },
+        "hits_ns": {
+          "maximum": 35.553333333333335,
+          "median": 32.776666666666664,
+          "minimum": 31.94333333333333
+        },
+        "hits_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "in_range_misses_ns": {
+          "maximum": 32.083333333333336,
+          "median": 30,
+          "minimum": 28.613333333333333
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.9733333333333334,
+          "median": 0.9733333333333334,
+          "minimum": 0.8333333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1524320,
+          "median": 1523040,
+          "minimum": 1521984
+        }
+      },
+      "n": 100000,
+      "name": "pgm64_adapted",
+      "seeds": [
+        {
+          "build_us": 12097.833,
+          "hits_ns": 32.776666666666664,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 32.083333333333336,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1524320,
+          "seed": 7
+        },
+        {
+          "build_us": 11488.292,
+          "hits_ns": 31.94333333333333,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 28.613333333333333,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.9733333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1521984,
+          "seed": 19
+        },
+        {
+          "build_us": 12381.542,
+          "hits_ns": 35.553333333333335,
+          "hits_p95_ns": 42,
+          "in_range_misses_ns": 30,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1523040,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 18774.917,
+          "median": 18192.208,
+          "minimum": 17444.375
+        },
+        "hits_ns": {
+          "maximum": 40.14,
+          "median": 37.36333333333334,
+          "minimum": 35.973333333333336
+        },
+        "hits_p95_ns": {
+          "maximum": 83,
+          "median": 83,
+          "minimum": 83
+        },
+        "in_range_misses_ns": {
+          "maximum": 36.38666666666666,
+          "median": 33.75,
+          "minimum": 32.916666666666664
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.6966666666666667,
+          "minimum": 0.6933333333333334
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 13631488,
+          "median": 13631488,
+          "minimum": 13631488
+        }
+      },
+      "n": 100000,
+      "name": "rnis_counts",
+      "seeds": [
+        {
+          "build_us": 18774.917,
+          "hits_ns": 40.14,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 36.38666666666666,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6933333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 7
+        },
+        {
+          "build_us": 17444.375,
+          "hits_ns": 35.973333333333336,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 33.75,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.6966666666666667,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 19
+        },
+        {
+          "build_us": 18192.208,
+          "hits_ns": 37.36333333333334,
+          "hits_p95_ns": 83,
+          "in_range_misses_ns": 32.916666666666664,
+          "in_range_misses_p95_ns": 42,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 13631488,
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "metrics": {
+        "build_us": {
+          "maximum": 11326.25,
+          "median": 10889.375,
+          "minimum": 10629.792
+        },
+        "hits_ns": {
+          "maximum": 52.22,
+          "median": 51.11,
+          "minimum": 49.306666666666665
+        },
+        "hits_p95_ns": {
+          "maximum": 84,
+          "median": 84,
+          "minimum": 84
+        },
+        "in_range_misses_ns": {
+          "maximum": 48.473333333333336,
+          "median": 48.333333333333336,
+          "minimum": 46.53
+        },
+        "in_range_misses_p95_ns": {
+          "maximum": 84,
+          "median": 84,
+          "minimum": 84
+        },
+        "out_of_range_misses_ns": {
+          "maximum": 0.8333333333333334,
+          "median": 0.8333333333333334,
+          "minimum": 0.6966666666666667
+        },
+        "out_of_range_misses_p95_ns": {
+          "maximum": 42,
+          "median": 42,
+          "minimum": 42
+        },
+        "retained_bytes": {
+          "maximum": 1523920,
+          "median": 1522640,
+          "minimum": 1521584
+        }
+      },
+      "n": 100000,
+      "name": "sorted_counts",
+      "seeds": [
+        {
+          "build_us": 11326.25,
+          "hits_ns": 51.11,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 48.473333333333336,
+          "in_range_misses_p95_ns": 84,
+          "out_of_range_misses_ns": 0.6966666666666667,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1523920,
+          "seed": 7
+        },
+        {
+          "build_us": 10889.375,
+          "hits_ns": 52.22,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 46.53,
+          "in_range_misses_p95_ns": 84,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1521584,
+          "seed": 19
+        },
+        {
+          "build_us": 10629.792,
+          "hits_ns": 49.306666666666665,
+          "hits_p95_ns": 84,
+          "in_range_misses_ns": 48.333333333333336,
+          "in_range_misses_p95_ns": 84,
+          "out_of_range_misses_ns": 0.8333333333333334,
+          "out_of_range_misses_p95_ns": 42,
+          "retained_bytes": 1522640,
+          "seed": 43
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed19.input",
+      "sha256": "633c39799230545cfcd252e40a1e8ca44bef9b7e21fca362d518be9d336df0b6"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed19.json",
+      "sha256": "69850efff368f7bf2f3fded7059cf6b1937a5ea875f4dd79ae37de7d99661c1d"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed43.input",
+      "sha256": "4444fe1f50f10b9d14f553d5f3f304d656ce36c9a9ca75907fe7ca820c6ed6f4"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed43.json",
+      "sha256": "d3f284769b8ba9127ccc5f5eee6ddee36cb4900b925ec03f9fe29f7424a285f8"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed7.input",
+      "sha256": "14880a01a76ff3ad84e76eb9d5d74c38c82a6ae1f0b1102d7a05d8e9aeeaaa6f"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-10000-seed7.json",
+      "sha256": "36411db541ea1fb44797917bcd85a9b5083d6a22b8e12802b13e65813ab74dea"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed19.input",
+      "sha256": "520d9e45d0a2783664941d05b4a081f797217bd68ea8b28099ca0b360c27efbc"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed19.json",
+      "sha256": "56478bab94e8e41a05fea44087770a48c19e3359e8d565c7066730049728360e"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed43.input",
+      "sha256": "06eabedd2c65b597c71e115ccdd75a7bd1b38611b19bfc6d25af5629e973a6aa"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed43.json",
+      "sha256": "a00ed1606caa57ee71ffee3d3cc465e1accfd01ca66a91e27b33f8fff6590b37"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed7.input",
+      "sha256": "06e57a63c902ce7ccb6af546d48de83fab07ac00c26908fd758992d945fd6d49"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/clustered-100000-seed7.json",
+      "sha256": "77c68dc1ecae791cb11456c75c2e71863860c194130800e1bdc1980cdc773ef2"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed19.input",
+      "sha256": "04bd2564127ef759a4d31a3a19fcc02e30bf25dfdc513f0ee3f377e256bf04f4"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed19.json",
+      "sha256": "96198a53aa6f7e8220b6e328981c27f59f7e80691ef2b9cb75e0aafeeb9847d3"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed43.input",
+      "sha256": "14b302e36eb5287802dc6c223613b52b23ced114768f6ad6513142d1544109cf"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed43.json",
+      "sha256": "51c495831677585c22787769d9aec952ef5ce16604932415169a07df0bd4e470"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed7.input",
+      "sha256": "315d2ad5a84f2736d528f7bd0bf5707dee1eb0f23ceda39d871abe0bb16e6b8c"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-10000-seed7.json",
+      "sha256": "790376ad90b1ef140d5b6df685debf84cae7cec5e9e5f031105520be8db933b6"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed19.input",
+      "sha256": "70421e6218e64785a8e4440774874b0f48d2790947b257f891f57a5118827e6c"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed19.json",
+      "sha256": "99a7f5bec94b3e5a7690aef985e1a61ac193692bc0835e294cc9795059c1e70d"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed43.input",
+      "sha256": "7393923e168ff86e4a0808c21b6f94e3bd5e489f74c418b96e1234b04428aa4b"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed43.json",
+      "sha256": "08d85c6e65f084b0d8a0aedd030b896fecb92ebe0843ae5ccf112f81e6443328"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed7.input",
+      "sha256": "524d530c221df7eb63e8e9cd514c3c1f75e45f308f0500363ac9b3a9148aabe3"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/outlier52-100000-seed7.json",
+      "sha256": "8b38820463f7c4e02c51a8b29353e5c87f571b1927f04a0f3b286acaf69459f4"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed19.input",
+      "sha256": "9ad723404243b5d9edbd414560dc1f915e0eb12ccbf71e8a7d251794ce93d990"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed19.json",
+      "sha256": "622dfcec52dfbcf2b38aaec175a4c614ba25048c24e84447248ba465f32b8e06"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed43.input",
+      "sha256": "9d5cdc3c1fd4dcc33e8963ec2835927315f5dcd5fa28fc20f12d872bafb16712"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed43.json",
+      "sha256": "4864c7e70293a51350418e30cfcd3f9e130fb4b6b82fe5f1d0fd268c2f723553"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed7.input",
+      "sha256": "e24df8ef7d7dd9be7b78b668c7e7ad8315adddbe086b704e08c4b165f80bb91f"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-10000-seed7.json",
+      "sha256": "f79cceb40b847820410b966ab222cc67e7a5fcb46927dfe26ee8d38c49b17583"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed19.input",
+      "sha256": "4ee1d03051ad88fb6d35ce526f7fd325465d4e9a1e3aa7979ad164ba647cf5e3"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed19.json",
+      "sha256": "a8c462cb191694264f8ae43d383d404a37f880d304bb8b0d445a6ec5dcb55b44"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed43.input",
+      "sha256": "5a2c04203b0452a6feb0e49602d19b4f5c33c02219dfddf18fa1a9452c6400d9"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed43.json",
+      "sha256": "09fce68de514f0ec1a35f7ce86636007bb9cf9ed8e85875b92b633564bbfe7e7"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed7.input",
+      "sha256": "8859f39d2d5cc68b18d63cd826dc741aff49cd65c8d7a0cd12d0b7773ede9958"
+    },
+    {
+      "path": "benchmarks/results/learned-seeds/uniform-100000-seed7.json",
+      "sha256": "7b20df9f35bde7203344217f05bed880b104c9f35ac7277a88bbe8c22cdab1a0"
+    }
+  ],
+  "trials": 324
+}

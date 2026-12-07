@@ -12,6 +12,8 @@ is claimed.
 The optional [pinned PGM/ALEX comparison](docs/native-learned.md) adds actual
 native learned-index implementations with documented portability repairs and a
 separate common multiset protocol. See the [initial results and plots](docs/learned-results.md).
+The [seed-level scale study](docs/learned-seeds.md) extends this to three seeds
+and up to 100,000 input records, with audited raw data and seed-level summaries.
 
 ## Run locally
 ```sh

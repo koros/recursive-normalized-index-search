@@ -207,6 +207,21 @@ def markdown(summary):
         lines.append(
             f"| {row['distribution']} | {row['name']} | {cell('build_us', 2)} | {cell('hits_ns', 2)} | {cell('retained_bytes', 0)} |"
         )
+    largest = max(plan["sizes"])
+    uniform = {
+        r["name"]: r["metrics"]
+        for r in summary["results"]
+        if r["distribution"] == "uniform" and r["n"] == largest
+    }
+    rnis, hashed = uniform["rnis_counts"], uniform["hash_counts"]
+    lines += [
+        "",
+        "## Observed tradeoffs",
+        "",
+        f"At {largest:,} uniform input records, RNIS's median hit time across seed medians was {rnis['hits_ns']['median']:.2f} ns/query, compared with {hashed['hits_ns']['median']:.2f} for hash counts. Its build cost was {rnis['build_us']['median']:.2f} versus {hashed['build_us']['median']:.2f} µs, and retained heap was {rnis['retained_bytes']['median']:.0f} versus {hashed['retained_bytes']['median']:.0f} bytes. This measured configuration did not improve on the hash-count reference in those three metrics. The table records other comparators' time/memory tradeoffs without ranking their best tuned implementations.",
+        "",
+        f"Recorded measurement source: `{plan['source_commit']}`. Configuration order was randomized, but CPU placement, frequency and operating-system activity were not controlled. Differences across seeds mix input/query changes with timing noise; three seed values do not establish statistical significance.",
+    ]
     lines += [
         "",
         "## Interpretation limits",
