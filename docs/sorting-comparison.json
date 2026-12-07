@@ -1,0 +1,6807 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "recorded_at_utc": "2026-12-07T15:52:38.433922+00:00",
+    "commit": "9d83357f3a386d60e9fb9dada2863fb9af9a41d5",
+    "dirty": true,
+    "source_sha256": "6659b4d2ba6cb7e084579e9aaece9ad317e71af8e32535108d6253c567b5f88c",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "sources": [
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-ascending-1000.json",
+      "sha256": "6c554d18f273dd9f9f60c949e50bf76bc34b252c57a77674589bf63ae3262ef6"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-ascending-10000.json",
+      "sha256": "86857f855c203169786d8d4611c0b404d372d352d005a15eb9d9b27d09dbc6a0"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-descending-1000.json",
+      "sha256": "2810704d2f285fb62781649a926b11a2ad0d89d1a33ba283b95edce9d166ccc5"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-descending-10000.json",
+      "sha256": "04b1ac34030f1943ee949a772e50c364480bfd8f8d258f8ecf9ee4e507f719fe"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-nearly_sorted-1000.json",
+      "sha256": "438a2fe52c36163b0ed07614d6892d5c90c41896dc9799839d8c3a00fa90168f"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-nearly_sorted-10000.json",
+      "sha256": "360c9ffdf6aa1e84e6cbd1fd2754a7c506ce04363cb2d7bc29c6fc010f3130d5"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-random-1000.json",
+      "sha256": "1606e4339c4621e52b130bb34b2deb7ca539fb87d593a0358542c89bb46dbccc"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/adversarial-random-10000.json",
+      "sha256": "851ecf31ccafb6e3659d57d1aa601e746b8daf93f1571c8782671f819c8507fa"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-ascending-1000.json",
+      "sha256": "6a784b459b21d98894688e278a3db48be317b393c763bc35402157c01e87a297"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-ascending-10000.json",
+      "sha256": "f1dddbc8fdd453585d19e22e88db8a5caa05215048338bd1e3c7af9912ba0654"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-descending-1000.json",
+      "sha256": "70fb8f2baa9b678f3ffff654a582fece11d72d58bfac3420aa0e3835d5de5090"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-descending-10000.json",
+      "sha256": "301669ff4e888eeef0ccfa16e40b25b3efd331a489e12826807e9eed4ba38e07"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-nearly_sorted-1000.json",
+      "sha256": "c1561a3a7c6df0164843119d5bc848f71417b44c4d9f519117a3aaa5ebd2f80a"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-nearly_sorted-10000.json",
+      "sha256": "86f233f67e93ea427fbc5cc321101960e26be87c464682ebb1410a8cb821ce13"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-random-1000.json",
+      "sha256": "934e5fd696059ed69207c508630957f2199876f8b89510d55b42a75cba7190af"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/duplicates-random-10000.json",
+      "sha256": "1cccd3e7cbc0398e995ab5b0f73491fa3c43f2c983d7b2a47949eef6e176fbce"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-ascending-1000.json",
+      "sha256": "bdaa953c0402343097aa32b568280d439d2a8024a97da9208baf66d179bd42ba"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-ascending-10000.json",
+      "sha256": "b5bd146717bb2891f6b1909fd1b09060727108fa4ac06edbe3e00f026dad4920"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-descending-1000.json",
+      "sha256": "86fc348746564643c88ac65ab5f606dcc9c57aec0d2c8b30d2cb0dc6a3c17569"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-descending-10000.json",
+      "sha256": "ce74fca2a10f51c77b570163c08ac11238b5a5ef9e393643ef2653606f01900f"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-nearly_sorted-1000.json",
+      "sha256": "8686cc76a92a6321d8b8517e7c1399fa929a5588e5b7269b30a7d2b723d5439e"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-nearly_sorted-10000.json",
+      "sha256": "29a8731dbceb5879d5aa97739e1029f29f0b2f7f21e150fd05095eb2ae4c5c4e"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-random-1000.json",
+      "sha256": "a9f8b7534cdd22e6a88a43a4ba8ad07b3ba2f4493d7d6680bac2906e3d2c5eae"
+    },
+    {
+      "path": "benchmarks/results/sorting-comparison/uniform-random-10000.json",
+      "sha256": "fb12e261ab2f1b3627280b268f93a726c8c2dc05809b2afcbee15431d0794142"
+    }
+  ],
+  "rows": [
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 558375,
+        "minimum": 551041,
+        "maximum": 603458
+      },
+      "peak_bytes": {
+        "median": 184464,
+        "minimum": 184464,
+        "maximum": 184464
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.471036774400907,
+        "minimum": 0.45953591160220997,
+        "maximum": 0.4991728126685394
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1511958,
+        "minimum": 1488750,
+        "maximum": 1545208
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.2506725033004775,
+        "minimum": 1.2415302824976546,
+        "maximum": 1.3035142907516932
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 55792,
+        "minimum": 55417,
+        "maximum": 62791
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.04706529432258859,
+        "minimum": 0.0462145314291671,
+        "maximum": 0.05193991972974135
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 691250,
+        "minimum": 681834,
+        "maximum": 712875
+      },
+      "peak_bytes": {
+        "median": 28344,
+        "minimum": 28344,
+        "maximum": 28344
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.576462003544251,
+        "minimum": 0.5751849349216351,
+        "maximum": 0.5896811689149618
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 478500,
+        "minimum": 467500,
+        "maximum": 539708
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.3990409673720421,
+        "minimum": 0.3943759875216907,
+        "maximum": 0.4464396202879274
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2304209,
+        "minimum": 2286917,
+        "maximum": 2370375
+      },
+      "peak_bytes": {
+        "median": 95220,
+        "minimum": 95220,
+        "maximum": 95220
+      },
+      "retained_bytes": {
+        "median": 32676,
+        "minimum": 32676,
+        "maximum": 32676
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.9215753153340978,
+        "minimum": 1.891708770501838,
+        "maximum": 1.9996127944849786
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1154208,
+        "minimum": 1142750,
+        "maximum": 1342291
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9640067588030203,
+        "minimum": 0.9625418534347963,
+        "maximum": 1.110326110333555
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1199125,
+        "minimum": 1185417,
+        "maximum": 1208916
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 7958,
+        "minimum": 7625,
+        "maximum": 8125
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.006713249430369229,
+        "minimum": 0.006307303402386932,
+        "maximum": 0.006775774001876368
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5806166,
+        "minimum": 5556542,
+        "maximum": 6031458
+      },
+      "peak_bytes": {
+        "median": 1785744,
+        "minimum": 1785744,
+        "maximum": 1785744
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.452547018640496,
+        "minimum": 0.354232515211399,
+        "maximum": 0.5257164881841749
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 21406834,
+        "minimum": 20760750,
+        "maximum": 24789041
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.690838567807222,
+        "minimum": 1.3060247761660435,
+        "maximum": 2.1606728555472867
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9078375,
+        "minimum": 9034709,
+        "maximum": 12506000
+      },
+      "peak_bytes": {
+        "median": 254904,
+        "minimum": 254904,
+        "maximum": 254904
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7629874576844264,
+        "minimum": 0.7393791930935486,
+        "maximum": 0.7874871195730715
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6015375,
+        "minimum": 5963583,
+        "maximum": 6677250
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5243146549492479,
+        "minimum": 0.363836481037907,
+        "maximum": 0.5438219634112821
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 17803166,
+        "minimum": 17479541,
+        "maximum": 18008208
+      },
+      "peak_bytes": {
+        "median": 900180,
+        "minimum": 900180,
+        "maximum": 900180
+      },
+      "retained_bytes": {
+        "median": 396996,
+        "minimum": 396996,
+        "maximum": 396996
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.4666605312185041,
+        "minimum": 1.08616602951174,
+        "maximum": 1.5235591310743275
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13371542,
+        "minimum": 11422833,
+        "maximum": 13754209
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9303212355055127,
+        "minimum": 0.8391403292315894,
+        "maximum": 1.1654959881751972
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 12278375,
+        "minimum": 11472834,
+        "maximum": 16390833
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "ascending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 81042,
+        "minimum": 71584,
+        "maximum": 96834
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.005830087450497318,
+        "minimum": 0.004944349076096376,
+        "maximum": 0.008440285983393466
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 883042,
+        "minimum": 622000,
+        "maximum": 969458
+      },
+      "peak_bytes": {
+        "median": 184464,
+        "minimum": 184464,
+        "maximum": 184464
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.20206286039145618,
+        "minimum": 0.15602595526455654,
+        "maximum": 0.7639043309224062
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1603000,
+        "minimum": 1429292,
+        "maximum": 1763333
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5207504263786242,
+        "minimum": 0.3115658324004026,
+        "maximum": 1.1262399701201575
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 44361167,
+        "minimum": 44065541,
+        "maximum": 49989542
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 14.315127426297408,
+        "minimum": 8.832723747893839,
+        "maximum": 34.955292128253234
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 802250,
+        "minimum": 756917,
+        "maximum": 1012083
+      },
+      "peak_bytes": {
+        "median": 28536,
+        "minimum": 28536,
+        "maximum": 28536
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.26061885811743685,
+        "minimum": 0.13374074843663422,
+        "maximum": 0.7974915746251428
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 635292,
+        "minimum": 479708,
+        "maximum": 1740917
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.3076051172665694,
+        "minimum": 0.155837894907821,
+        "maximum": 0.5005913718803262
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2576167,
+        "minimum": 2560292,
+        "maximum": 3633375
+      },
+      "peak_bytes": {
+        "median": 95220,
+        "minimum": 95220,
+        "maximum": 95220
+      },
+      "retained_bytes": {
+        "median": 32676,
+        "minimum": 32676,
+        "maximum": 32676
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.180337854300333,
+        "minimum": 0.4551866356255159,
+        "maximum": 2.0174346358748796
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2024083,
+        "minimum": 1229417,
+        "maximum": 3233208
+      },
+      "peak_bytes": {
+        "median": 227284,
+        "minimum": 227284,
+        "maximum": 227284
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.3993882888004548,
+        "minimum": 0.357638123226018,
+        "maximum": 2.5476726108536636
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3078250,
+        "minimum": 1269083,
+        "maximum": 5659584
+      },
+      "peak_bytes": {
+        "median": 227284,
+        "minimum": 227284,
+        "maximum": 227284
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13041,
+        "minimum": 11542,
+        "maximum": 13250
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.003749533013887761,
+        "minimum": 0.0023042329612918545,
+        "maximum": 0.01044060947944303
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5749417,
+        "minimum": 5624666,
+        "maximum": 6764166
+      },
+      "peak_bytes": {
+        "median": 1785744,
+        "minimum": 1785744,
+        "maximum": 1785744
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5017801035971158,
+        "minimum": 0.4946446371840957,
+        "maximum": 0.53719917703487
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 19399667,
+        "minimum": 18720208,
+        "maximum": 19527708
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.6462933966516067,
+        "minimum": 1.5508591402069738,
+        "maximum": 1.6931050429999335
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8964083,
+        "minimum": 8572458,
+        "maximum": 9642166
+      },
+      "peak_bytes": {
+        "median": 305976,
+        "minimum": 305976,
+        "maximum": 305976
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7657653049960045,
+        "minimum": 0.753879497411206,
+        "maximum": 0.7823399305343732
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6132333,
+        "minimum": 6080708,
+        "maximum": 6172625
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5347499038133869,
+        "minimum": 0.4902199428791168,
+        "maximum": 0.5351990798427061
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 18065750,
+        "minimum": 17840917,
+        "maximum": 18259709
+      },
+      "peak_bytes": {
+        "median": 900180,
+        "minimum": 900180,
+        "maximum": 900180
+      },
+      "retained_bytes": {
+        "median": 396996,
+        "minimum": 396996,
+        "maximum": 396996
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5887390209851708,
+        "minimum": 1.4168969138172274,
+        "maximum": 1.593615261107898
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 12282417,
+        "minimum": 11947875,
+        "maximum": 12360375
+      },
+      "peak_bytes": {
+        "median": 2256404,
+        "minimum": 2256404,
+        "maximum": 2256404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0719473773919992,
+        "minimum": 0.9488810028191941,
+        "maximum": 1.0869966691950006
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 11458041,
+        "minimum": 11371125,
+        "maximum": 12591542
+      },
+      "peak_bytes": {
+        "median": 2256404,
+        "minimum": 2256404,
+        "maximum": 2256404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "descending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 87458,
+        "minimum": 79958,
+        "maximum": 92916
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.007691235475821434,
+        "minimum": 0.006350135670436552,
+        "maximum": 0.008109239616091442
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 582625,
+        "minimum": 567291,
+        "maximum": 590083
+      },
+      "peak_bytes": {
+        "median": 184464,
+        "minimum": 184464,
+        "maximum": 184464
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.49178706115220333,
+        "minimum": 0.18604023491354715,
+        "maximum": 0.5089170210851713
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1591083,
+        "minimum": 1525459,
+        "maximum": 1664417
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.3260406292322118,
+        "minimum": 0.5458371976183324,
+        "maximum": 1.3324729458357683
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1818166,
+        "minimum": 1801875,
+        "maximum": 3490458
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5017189290551098,
+        "minimum": 0.5962584101489788,
+        "maximum": 3.048879618249998
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 925041,
+        "minimum": 910709,
+        "maximum": 934375
+      },
+      "peak_bytes": {
+        "median": 26544,
+        "minimum": 26544,
+        "maximum": 26544
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7590032295030732,
+        "minimum": 0.3064235894758521,
+        "maximum": 0.8080139199341738
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 535750,
+        "minimum": 527708,
+        "maximum": 562708
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.46797218458936807,
+        "minimum": 0.1730591888215363,
+        "maximum": 0.4689721846025628
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2497375,
+        "minimum": 2320542,
+        "maximum": 2669375
+      },
+      "peak_bytes": {
+        "median": 95220,
+        "minimum": 95220,
+        "maximum": 95220
+      },
+      "retained_bytes": {
+        "median": 32676,
+        "minimum": 32676,
+        "maximum": 32676
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.0269698724617475,
+        "minimum": 0.8754081275259962,
+        "maximum": 2.081362641941869
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1198083,
+        "minimum": 1162708,
+        "maximum": 1249292
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.015613630983733,
+        "minimum": 0.39290530391972955,
+        "maximum": 1.0411851234503595
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1199875,
+        "minimum": 1144833,
+        "maximum": 3049292
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 57167,
+        "minimum": 50792,
+        "maximum": 59083
+      },
+      "peak_bytes": {
+        "median": 11848,
+        "minimum": 11848,
+        "maximum": 11848
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.0443662962196233,
+        "minimum": 0.019375973176724303,
+        "maximum": 0.047644129596833
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5620084,
+        "minimum": 5586625,
+        "maximum": 5692250
+      },
+      "peak_bytes": {
+        "median": 1785744,
+        "minimum": 1785744,
+        "maximum": 1785744
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.48716026821845987,
+        "minimum": 0.48146896587623583,
+        "maximum": 0.49503387684946865
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 20847375,
+        "minimum": 20642833,
+        "maximum": 20939625
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.813018906124062,
+        "minimum": 1.7790496869336736,
+        "maximum": 1.8150891216917697
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 12837792,
+        "minimum": 12781041,
+        "maximum": 13286625
+      },
+      "peak_bytes": {
+        "median": 245624,
+        "minimum": 245624,
+        "maximum": 245624
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1128058217729127,
+        "minimum": 1.1115197463923774,
+        "maximum": 1.1450737428653868
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6251667,
+        "minimum": 6091709,
+        "maximum": 6472917
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5436842991403904,
+        "minimum": 0.5249983366789356,
+        "maximum": 0.5610855606207716
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 17602000,
+        "minimum": 17510167,
+        "maximum": 18312375
+      },
+      "peak_bytes": {
+        "median": 900180,
+        "minimum": 900180,
+        "maximum": 900180
+      },
+      "retained_bytes": {
+        "median": 396996,
+        "minimum": 396996,
+        "maximum": 396996
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5257770241835051,
+        "minimum": 1.5090688918282846,
+        "maximum": 1.5925593553640982
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 11831667,
+        "minimum": 11687459,
+        "maximum": 12273541
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0289562096889493,
+        "minimum": 1.0072537173071228,
+        "maximum": 1.0638954018392366
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 11536417,
+        "minimum": 11498708,
+        "maximum": 11603292
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 547625,
+        "minimum": 534750,
+        "maximum": 548500
+      },
+      "peak_bytes": {
+        "median": 120072,
+        "minimum": 120072,
+        "maximum": 120072
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.04719565792190699,
+        "minimum": 0.046505224760903574,
+        "maximum": 0.04754509133988482
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 582959,
+        "minimum": 578375,
+        "maximum": 636208
+      },
+      "peak_bytes": {
+        "median": 184464,
+        "minimum": 184464,
+        "maximum": 184464
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5003759521115977,
+        "minimum": 0.3825441475954037,
+        "maximum": 0.545067764213607
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1553375,
+        "minimum": 1408458,
+        "maximum": 1757584
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.3333210304864547,
+        "minimum": 0.931570979094752,
+        "maximum": 1.5058005892689312
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 16428875,
+        "minimum": 15019042,
+        "maximum": 16450167
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 12.891416790124305,
+        "minimum": 10.866254562915822,
+        "maximum": 14.093591636116582
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1291709,
+        "minimum": 1118875,
+        "maximum": 1502542
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1087231189948517,
+        "minimum": 0.7400373168632934,
+        "maximum": 1.287294734704753
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 671375,
+        "minimum": 664209,
+        "maximum": 673333
+      },
+      "peak_bytes": {
+        "median": 16864,
+        "minimum": 16864,
+        "maximum": 16864
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5690574695705739,
+        "minimum": 0.4440554607164282,
+        "maximum": 0.5779474044712551
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2433125,
+        "minimum": 2343750,
+        "maximum": 3079208
+      },
+      "peak_bytes": {
+        "median": 95220,
+        "minimum": 95220,
+        "maximum": 95220
+      },
+      "retained_bytes": {
+        "median": 32676,
+        "minimum": 32676,
+        "maximum": 32676
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.036625026373802,
+        "minimum": 2.0079951405446668,
+        "maximum": 2.088444021760589
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1183541,
+        "minimum": 1176542,
+        "maximum": 1264875
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0098708887748253,
+        "minimum": 0.7828081832534458,
+        "maximum": 1.0836748174491457
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1167209,
+        "minimum": 1165042,
+        "maximum": 1511917
+      },
+      "peak_bytes": {
+        "median": 227316,
+        "minimum": 227316,
+        "maximum": 227316
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 90417,
+        "minimum": 89083,
+        "maximum": 95792
+      },
+      "peak_bytes": {
+        "median": 12072,
+        "minimum": 12072,
+        "maximum": 12072
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.07632137860485996,
+        "minimum": 0.06335797533859332,
+        "maximum": 0.07760836090029373
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5666417,
+        "minimum": 5617917,
+        "maximum": 14254334
+      },
+      "peak_bytes": {
+        "median": 1785744,
+        "minimum": 1785744,
+        "maximum": 1785744
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.47354149964888137,
+        "minimum": 0.4529482383294364,
+        "maximum": 1.1285496742610406
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Counting sort range exceeds min(1000000, max(256, 32*n))"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 20996708,
+        "minimum": 19879042,
+        "maximum": 21731042
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.692873337095864,
+        "minimum": 1.5738712432107698,
+        "maximum": 1.8160594636103955
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 14442584,
+        "minimum": 14297791,
+        "maximum": 15579458
+      },
+      "peak_bytes": {
+        "median": 245624,
+        "minimum": 245624,
+        "maximum": 245624
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1527687656212207,
+        "minimum": 1.1434538764622546,
+        "maximum": 1.3019726407422472
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8294292,
+        "minimum": 8176209,
+        "maximum": 8549000
+      },
+      "peak_bytes": {
+        "median": 163232,
+        "minimum": 163232,
+        "maximum": 163232
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6768447522878049,
+        "minimum": 0.6687327259533984,
+        "maximum": 0.6832843878773271
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 18296542,
+        "minimum": 18237958,
+        "maximum": 19616834
+      },
+      "peak_bytes": {
+        "median": 900180,
+        "minimum": 900180,
+        "maximum": 900180
+      },
+      "retained_bytes": {
+        "median": 396996,
+        "minimum": 396996,
+        "maximum": 396996
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.529038885960695,
+        "minimum": 1.470447311134403,
+        "maximum": 1.5531116094749082
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 12427625,
+        "minimum": 12096500,
+        "maximum": 12545708
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0109024363195813,
+        "minimum": 0.9839247589952897,
+        "maximum": 1.0115059259856487
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 12403000,
+        "minimum": 11966041,
+        "maximum": 12630666
+      },
+      "peak_bytes": {
+        "median": 2256436,
+        "minimum": 2256436,
+        "maximum": 2256436
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "order": "random",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1420417,
+        "minimum": 1298250,
+        "maximum": 1685458
+      },
+      "peak_bytes": {
+        "median": 120120,
+        "minimum": 120120,
+        "maximum": 120120
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.1187040057776837,
+        "minimum": 0.10467225671208578,
+        "maximum": 0.13344173616814822
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 278541,
+        "minimum": 273041,
+        "maximum": 382167
+      },
+      "peak_bytes": {
+        "median": 88060,
+        "minimum": 88060,
+        "maximum": 88060
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8079506889050037,
+        "minimum": 0.729892216721378,
+        "maximum": 1.0681291592018805
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 45583,
+        "minimum": 45375,
+        "maximum": 47416
+      },
+      "peak_bytes": {
+        "median": 10264,
+        "minimum": 10264,
+        "maximum": 10264
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.12681984734104548,
+        "minimum": 0.1218523112456026,
+        "maximum": 0.13753734590282812
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1228000,
+        "minimum": 1188375,
+        "maximum": 1610459
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.5620014503263233,
+        "minimum": 3.3214222828411,
+        "maximum": 4.305073192117279
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 61000,
+        "minimum": 51417,
+        "maximum": 64416
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.1704905936706066,
+        "minimum": 0.14914285714285713,
+        "maximum": 0.17219661894120036
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 691667,
+        "minimum": 674542,
+        "maximum": 711959
+      },
+      "peak_bytes": {
+        "median": 28344,
+        "minimum": 28344,
+        "maximum": 28344
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.9331593024978269,
+        "minimum": 1.8031832422664429,
+        "maximum": 2.065145757795504
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 151750,
+        "minimum": 142500,
+        "maximum": 162833
+      },
+      "peak_bytes": {
+        "median": 16832,
+        "minimum": 16832,
+        "maximum": 16832
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.43528458848814705,
+        "minimum": 0.39827720652559734,
+        "maximum": 0.44017403915881076
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 108584,
+        "minimum": 96625,
+        "maximum": 112917
+      },
+      "peak_bytes": {
+        "median": 42960,
+        "minimum": 42960,
+        "maximum": 42960
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.31496446700507613,
+        "minimum": 0.2582976016081949,
+        "maximum": 0.31559485845088336
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 476834,
+        "minimum": 343542,
+        "maximum": 718000
+      },
+      "peak_bytes": {
+        "median": 139748,
+        "minimum": 139748,
+        "maximum": 139748
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.2746709295238503,
+        "minimum": 0.9964960116026106,
+        "maximum": 2.0067581353359922
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 357791,
+        "minimum": 344750,
+        "maximum": 374084
+      },
+      "peak_bytes": {
+        "median": 139748,
+        "minimum": 139748,
+        "maximum": 139748
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 4084,
+        "minimum": 3208,
+        "maximum": 6875
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.011846265409717187,
+        "minimum": 0.008575614033211791,
+        "maximum": 0.01921512838500689
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2926625,
+        "minimum": 2772541,
+        "maximum": 2985375
+      },
+      "peak_bytes": {
+        "median": 829404,
+        "minimum": 829404,
+        "maximum": 829404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.64290179666656,
+        "minimum": 0.3660398179226631,
+        "maximum": 0.8580905259299981
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 503125,
+        "minimum": 483375,
+        "maximum": 520792
+      },
+      "peak_bytes": {
+        "median": 89832,
+        "minimum": 89832,
+        "maximum": 89832
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.12076218620015759,
+        "minimum": 0.05926709273989609,
+        "maximum": 0.14751695070551585
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 19776333,
+        "minimum": 16232666,
+        "maximum": 21872791
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 5.071902140315387,
+        "minimum": 1.990303431575398,
+        "maximum": 5.798448378229796
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9908500,
+        "minimum": 8769542,
+        "maximum": 10070667
+      },
+      "peak_bytes": {
+        "median": 254904,
+        "minimum": 254904,
+        "maximum": 254904
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.297600811771804,
+        "minimum": 1.234774564347786,
+        "maximum": 2.571241927799157
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1556208,
+        "minimum": 1329542,
+        "maximum": 2563667
+      },
+      "peak_bytes": {
+        "median": 164064,
+        "minimum": 164064,
+        "maximum": 164064
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.36085631166026905,
+        "minimum": 0.16301647585329593,
+        "maximum": 0.7516707348359905
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 747958,
+        "minimum": 742125,
+        "maximum": 900292
+      },
+      "peak_bytes": {
+        "median": 272976,
+        "minimum": 272976,
+        "maximum": 272976
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.17343784709806884,
+        "minimum": 0.09099268931904915,
+        "maximum": 0.26396686824262416
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3883708,
+        "minimum": 3617833,
+        "maximum": 4319250
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8389096268511704,
+        "minimum": 0.529587567244471,
+        "maximum": 1.1387085944658237
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 4312542,
+        "minimum": 3410625,
+        "maximum": 8155875
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "ascending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 30625,
+        "minimum": 30375,
+        "maximum": 33917
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.0071013801140951205,
+        "minimum": 0.0037243091636397076,
+        "maximum": 0.009944511636430273
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 473833,
+        "minimum": 326208,
+        "maximum": 485291
+      },
+      "peak_bytes": {
+        "median": 88060,
+        "minimum": 88060,
+        "maximum": 88060
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7866080099605728,
+        "minimum": 0.191502139523088,
+        "maximum": 0.9137761894091884
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 55625,
+        "minimum": 54625,
+        "maximum": 65208
+      },
+      "peak_bytes": {
+        "median": 10264,
+        "minimum": 10264,
+        "maximum": 10264
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.09234280971155842,
+        "minimum": 0.03206789646927323,
+        "maximum": 0.12278306780672701
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1523958,
+        "minimum": 1330917,
+        "maximum": 2094083
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.2094492633326417,
+        "minimum": 1.2293425508844869,
+        "maximum": 2.8695288683689744
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 30576666,
+        "minimum": 28958833,
+        "maximum": 86198750
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 57.574175787965345,
+        "minimum": 17.000436769152827,
+        "maximum": 143.09815314380577
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 904500,
+        "minimum": 876083,
+        "maximum": 2484209
+      },
+      "peak_bytes": {
+        "median": 28336,
+        "minimum": 28336,
+        "maximum": 28336
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5015563394895206,
+        "minimum": 0.5143091797252229,
+        "maximum": 4.677628543937576
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 155000,
+        "minimum": 153917,
+        "maximum": 312792
+      },
+      "peak_bytes": {
+        "median": 16832,
+        "minimum": 16832,
+        "maximum": 16832
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.25731479560074705,
+        "minimum": 0.09035779260157671,
+        "maximum": 0.5889700856551613
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 116209,
+        "minimum": 104250,
+        "maximum": 319583
+      },
+      "peak_bytes": {
+        "median": 42960,
+        "minimum": 42960,
+        "maximum": 42960
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.21881513812341952,
+        "minimum": 0.061200516373853264,
+        "maximum": 0.5305382859514423
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 513750,
+        "minimum": 463041,
+        "maximum": 936625
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8718806664871592,
+        "minimum": 0.3015996670222265,
+        "maximum": 1.554886905997095
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 602375,
+        "minimum": 531083,
+        "maximum": 1703417
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9958,
+        "minimum": 5375,
+        "maximum": 10209
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.010120828571051982,
+        "minimum": 0.005845896806242981,
+        "maximum": 0.016947914505084042
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2920708,
+        "minimum": 2722584,
+        "maximum": 3863167
+      },
+      "peak_bytes": {
+        "median": 829404,
+        "minimum": 829404,
+        "maximum": 829404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8412480288028803,
+        "minimum": 0.8269361782907476,
+        "maximum": 1.1542178069913356
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 516667,
+        "minimum": 516125,
+        "maximum": 541375
+      },
+      "peak_bytes": {
+        "median": 89832,
+        "minimum": 89832,
+        "maximum": 89832
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.15593159315931593,
+        "minimum": 0.15420525844039437,
+        "maximum": 0.15692835718895934
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 17017625,
+        "minimum": 16640292,
+        "maximum": 18764250
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 5.054190971563082,
+        "minimum": 4.901566156615662,
+        "maximum": 5.606289214221691
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8776208,
+        "minimum": 8439500,
+        "maximum": 9198250
+      },
+      "peak_bytes": {
+        "median": 304632,
+        "minimum": 304632,
+        "maximum": 304632
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.6656161585481604,
+        "minimum": 2.430819081908191,
+        "maximum": 2.748207349865551
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1231834,
+        "minimum": 1225583,
+        "maximum": 1424500
+      },
+      "peak_bytes": {
+        "median": 164064,
+        "minimum": 164064,
+        "maximum": 164064
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.3722489084627359,
+        "minimum": 0.3548036723672367,
+        "maximum": 0.42560501942037643
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 877417,
+        "minimum": 817458,
+        "maximum": 1116125
+      },
+      "peak_bytes": {
+        "median": 272976,
+        "minimum": 272976,
+        "maximum": 272976
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.2527213681368137,
+        "minimum": 0.2482882417707582,
+        "maximum": 0.3334702718852704
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3913250,
+        "minimum": 3286959,
+        "maximum": 14431458
+      },
+      "peak_bytes": {
+        "median": 1377732,
+        "minimum": 1377732,
+        "maximum": 1377732
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1691813564386018,
+        "minimum": 0.9983549869015528,
+        "maximum": 4.156675571557155
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3347000,
+        "minimum": 3292375,
+        "maximum": 3471875
+      },
+      "peak_bytes": {
+        "median": 1377732,
+        "minimum": 1377732,
+        "maximum": 1377732
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "descending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 60250,
+        "minimum": 43584,
+        "maximum": 62375
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.01829985952389992,
+        "minimum": 0.012553447344734474,
+        "maximum": 0.018636092022706902
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 316917,
+        "minimum": 276875,
+        "maximum": 323291
+      },
+      "peak_bytes": {
+        "median": 88060,
+        "minimum": 88060,
+        "maximum": 88060
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8271010475877296,
+        "minimum": 0.668376584188292,
+        "maximum": 0.8595307411100033
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 55708,
+        "minimum": 53000,
+        "maximum": 61333
+      },
+      "peak_bytes": {
+        "median": 10264,
+        "minimum": 10264,
+        "maximum": 10264
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.1481103356596876,
+        "minimum": 0.12794206397103197,
+        "maximum": 0.16006900403480476
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1431708,
+        "minimum": 1388083,
+        "maximum": 1471083
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.6226674600564768,
+        "minimum": 3.551196137598069,
+        "maximum": 3.806468594217348
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1938708,
+        "minimum": 1610583,
+        "maximum": 1943042
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 5.05970780288439,
+        "minimum": 3.887949305974653,
+        "maximum": 5.165947490860751
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1057625,
+        "minimum": 967334,
+        "maximum": 1103667
+      },
+      "peak_bytes": {
+        "median": 27248,
+        "minimum": 27248,
+        "maximum": 27248
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.664253470126735,
+        "minimum": 2.5245820349404697,
+        "maximum": 2.811897640412097
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 356416,
+        "minimum": 161709,
+        "maximum": 495333
+      },
+      "peak_bytes": {
+        "median": 16832,
+        "minimum": 16832,
+        "maximum": 16832
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9475998670654703,
+        "minimum": 0.42203379214230907,
+        "maximum": 1.19573445986723
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 114250,
+        "minimum": 108709,
+        "maximum": 117958
+      },
+      "peak_bytes": {
+        "median": 42960,
+        "minimum": 42960,
+        "maximum": 42960
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.2890235958790296,
+        "minimum": 0.27579963789981893,
+        "maximum": 0.30785090535172743
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 426959,
+        "minimum": 372583,
+        "maximum": 807833
+      },
+      "peak_bytes": {
+        "median": 139748,
+        "minimum": 139748,
+        "maximum": 139748
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1142924998564592,
+        "minimum": 0.9905829179129279,
+        "maximum": 1.9501098370549186
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 383166,
+        "minimum": 376125,
+        "maximum": 414250
+      },
+      "peak_bytes": {
+        "median": 139748,
+        "minimum": 139748,
+        "maximum": 139748
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 36167,
+        "minimum": 35500,
+        "maximum": 36416
+      },
+      "peak_bytes": {
+        "median": 11368,
+        "minimum": 11368,
+        "maximum": 11368
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.09438351611831174,
+        "minimum": 0.08730718165359083,
+        "maximum": 0.09503974778555509
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3419041,
+        "minimum": 2981917,
+        "maximum": 4990750
+      },
+      "peak_bytes": {
+        "median": 829404,
+        "minimum": 829404,
+        "maximum": 829404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8464894135624348,
+        "minimum": 0.8400454797843993,
+        "maximum": 1.4415279633173268
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 501750,
+        "minimum": 481500,
+        "maximum": 1005542
+      },
+      "peak_bytes": {
+        "median": 89832,
+        "minimum": 89832,
+        "maximum": 89832
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.14134961485575295,
+        "minimum": 0.11921022667768898,
+        "maximum": 0.29044069754847096
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 17700542,
+        "minimum": 17494375,
+        "maximum": 19732084
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 4.928396947468088,
+        "minimum": 4.382316976402812,
+        "maximum": 5.6994140881683935
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13160125,
+        "minimum": 13148875,
+        "maximum": 13300458
+      },
+      "peak_bytes": {
+        "median": 257976,
+        "minimum": 257976,
+        "maximum": 257976
+      },
+      "retained_bytes": {
+        "median": 90104,
+        "minimum": 90104,
+        "maximum": 90104
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.7469150288094037,
+        "minimum": 3.255410943523567,
+        "maximum": 3.801169801783587
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1390750,
+        "minimum": 1343958,
+        "maximum": 2330417
+      },
+      "peak_bytes": {
+        "median": 164064,
+        "minimum": 164064,
+        "maximum": 164064
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.38818875690508,
+        "minimum": 0.3443232040539895,
+        "maximum": 0.6565093082278012
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 805250,
+        "minimum": 760209,
+        "maximum": 1294208
+      },
+      "peak_bytes": {
+        "median": 272976,
+        "minimum": 272976,
+        "maximum": 272976
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.23258836697115212,
+        "minimum": 0.18821326523866927,
+        "maximum": 0.3645955203651905
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3769875,
+        "minimum": 3567166,
+        "maximum": 5077416
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.062023675743561,
+        "minimum": 0.8831623415512878,
+        "maximum": 1.4665605661262953
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3549709,
+        "minimum": 3462125,
+        "maximum": 4039083
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 275083,
+        "minimum": 263167,
+        "maximum": 350000
+      },
+      "peak_bytes": {
+        "median": 112576,
+        "minimum": 112576,
+        "maximum": 112576
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.07945495902083258,
+        "minimum": 0.0741376264927632,
+        "maximum": 0.08665333195678326
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 285042,
+        "minimum": 282042,
+        "maximum": 296417
+      },
+      "peak_bytes": {
+        "median": 88060,
+        "minimum": 88060,
+        "maximum": 88060
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.795605077574048,
+        "minimum": 0.7835301490961868,
+        "maximum": 0.8224301917783894
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 48333,
+        "minimum": 48000,
+        "maximum": 52750
+      },
+      "peak_bytes": {
+        "median": 10264,
+        "minimum": 10264,
+        "maximum": 10264
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.13317943709491253,
+        "minimum": 0.13285888639662224,
+        "maximum": 0.14880112834978843
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1272084,
+        "minimum": 1266417,
+        "maximum": 1417334
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.5724033850493653,
+        "minimum": 3.496734397677794,
+        "maximum": 3.932494672822516
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13204375,
+        "minimum": 13163791,
+        "maximum": 13976125
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 37.13340197461213,
+        "minimum": 36.63648395187783,
+        "maximum": 38.41790088841976
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1008458,
+        "minimum": 988709,
+        "maximum": 1031500
+      },
+      "peak_bytes": {
+        "median": 26608,
+        "minimum": 26608,
+        "maximum": 26608
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.7980389327887774,
+        "minimum": 2.789023977433004,
+        "maximum": 2.83541144390201
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 182667,
+        "minimum": 178583,
+        "maximum": 208250
+      },
+      "peak_bytes": {
+        "median": 16832,
+        "minimum": 16832,
+        "maximum": 16832
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5037602256699577,
+        "minimum": 0.5021193429212297,
+        "maximum": 0.5778045369794904
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 111708,
+        "minimum": 98167,
+        "maximum": 133542
+      },
+      "peak_bytes": {
+        "median": 42960,
+        "minimum": 42960,
+        "maximum": 42960
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.31511424541607896,
+        "minimum": 0.2723713708603392,
+        "maximum": 0.3670833883098034
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 352917,
+        "minimum": 352208,
+        "maximum": 459542
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9935345557122708,
+        "minimum": 0.9701065443989972,
+        "maximum": 1.2750321850306312
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 360416,
+        "minimum": 354500,
+        "maximum": 363792
+      },
+      "peak_bytes": {
+        "median": 139716,
+        "minimum": 139716,
+        "maximum": 139716
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 57542,
+        "minimum": 47125,
+        "maximum": 61959
+      },
+      "peak_bytes": {
+        "median": 11736,
+        "minimum": 11736,
+        "maximum": 11736
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.1596543993607387,
+        "minimum": 0.13293370944992947,
+        "maximum": 0.1703143554558649
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2919292,
+        "minimum": 2733417,
+        "maximum": 3337000
+      },
+      "peak_bytes": {
+        "median": 829404,
+        "minimum": 829404,
+        "maximum": 829404
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8243094733869829,
+        "minimum": 0.7616537821082972,
+        "maximum": 0.9772311296581009
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 523792,
+        "minimum": 518584,
+        "maximum": 551500
+      },
+      "peak_bytes": {
+        "median": 89832,
+        "minimum": 89832,
+        "maximum": 89832
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.15339102423310638,
+        "minimum": 0.14450099086266355,
+        "maximum": 0.15572497529295495
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 23056333,
+        "minimum": 17971833,
+        "maximum": 25767375
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 6.510329803755471,
+        "minimum": 5.007766680264557,
+        "maximum": 7.5459037996925105
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13271417,
+        "minimum": 13202000,
+        "maximum": 22835709
+      },
+      "peak_bytes": {
+        "median": 246840,
+        "minimum": 246840,
+        "maximum": 246840
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.727798955244953,
+        "minimum": 3.6980178845695155,
+        "maximum": 6.687373599824292
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1668917,
+        "minimum": 1408500,
+        "maximum": 1674958
+      },
+      "peak_bytes": {
+        "median": 164064,
+        "minimum": 164064,
+        "maximum": 164064
+      },
+      "retained_bytes": {
+        "median": 80984,
+        "minimum": 80984,
+        "maximum": 80984
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.4729515741917267,
+        "minimum": 0.3924718958357018,
+        "maximum": 0.4887376821143568
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 862291,
+        "minimum": 839125,
+        "maximum": 877792
+      },
+      "peak_bytes": {
+        "median": 272976,
+        "minimum": 272976,
+        "maximum": 272976
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.2457354125485028,
+        "minimum": 0.2402733287412589,
+        "maximum": 0.2478588168855005
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 4074000,
+        "minimum": 3474041,
+        "maximum": 5191750
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1503600169419737,
+        "minimum": 1.0173632037484444,
+        "maximum": 1.4466567023109727
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3541500,
+        "minimum": 3414750,
+        "maximum": 3588792
+      },
+      "peak_bytes": {
+        "median": 1377764,
+        "minimum": 1377764,
+        "maximum": 1377764
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "order": "random",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 567208,
+        "minimum": 504000,
+        "maximum": 592500
+      },
+      "peak_bytes": {
+        "median": 116192,
+        "minimum": 116192,
+        "maximum": 116192
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.16016038401807145,
+        "minimum": 0.14043722790287094,
+        "maximum": 0.17351197012958489
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 593167,
+        "minimum": 576250,
+        "maximum": 598125
+      },
+      "peak_bytes": {
+        "median": 100228,
+        "minimum": 100228,
+        "maximum": 100228
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6802749196065562,
+        "minimum": 0.6734794209480557,
+        "maximum": 0.6907752273711564
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 767375,
+        "minimum": 751917,
+        "maximum": 792625
+      },
+      "peak_bytes": {
+        "median": 119244,
+        "minimum": 119244,
+        "maximum": 119244
+      },
+      "retained_bytes": {
+        "median": 38872,
+        "minimum": 38872,
+        "maximum": 38872
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8876534086347989,
+        "minimum": 0.871274481975589,
+        "maximum": 0.9154034935758626
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1454375,
+        "minimum": 1454208,
+        "maximum": 1712667
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.7169194554495186,
+        "minimum": 1.6511019017882487,
+        "maximum": 1.9779610220874837
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 65375,
+        "minimum": 53917,
+        "maximum": 68959
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.07422651149588419,
+        "minimum": 0.06365012206581638,
+        "maximum": 0.07964082575429479
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 751459,
+        "minimum": 686750,
+        "maximum": 1259792
+      },
+      "peak_bytes": {
+        "median": 28344,
+        "minimum": 28344,
+        "maximum": 28344
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.853203519727505,
+        "minimum": 0.810722431305514,
+        "maximum": 1.454935181175112
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 498000,
+        "minimum": 476875,
+        "maximum": 964417
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5751407535729753,
+        "minimum": 0.5629606981125839,
+        "maximum": 1.0949951745671302
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 209791,
+        "minimum": 183500,
+        "maximum": 241375
+      },
+      "peak_bytes": {
+        "median": 110304,
+        "minimum": 110304,
+        "maximum": 110304
+      },
+      "retained_bytes": {
+        "median": 40120,
+        "minimum": 40120,
+        "maximum": 40120
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.2381958558047119,
+        "minimum": 0.21662550585302048,
+        "maximum": 0.2787642558105962
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1315792,
+        "minimum": 1314666,
+        "maximum": 1357666
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 8920,
+        "minimum": 8920,
+        "maximum": 8920
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5533193874515396,
+        "minimum": 1.492666477434005,
+        "maximum": 1.5679699725710985
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 865875,
+        "minimum": 847084,
+        "maximum": 880750
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 9048,
+        "minimum": 9048,
+        "maximum": 9048
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 7500,
+        "minimum": 4834,
+        "maximum": 7709
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.008515469770082317,
+        "minimum": 0.005706635941653956,
+        "maximum": 0.008903132669265195
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5811583,
+        "minimum": 5500125,
+        "maximum": 6485500
+      },
+      "peak_bytes": {
+        "median": 939020,
+        "minimum": 939020,
+        "maximum": 939020
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6796940969969213,
+        "minimum": 0.6591481937592788,
+        "maximum": 0.7771331258821459
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 7678333,
+        "minimum": 7617208,
+        "maximum": 8061083
+      },
+      "peak_bytes": {
+        "median": 1188876,
+        "minimum": 1188876,
+        "maximum": 1188876
+      },
+      "retained_bytes": {
+        "median": 388568,
+        "minimum": 388568,
+        "maximum": 388568
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.920189873508741,
+        "minimum": 0.9127414483901763,
+        "maximum": 0.9427845271249216
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 20766833,
+        "minimum": 20568250,
+        "maximum": 20881333
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.4646162079138767,
+        "minimum": 2.4421777642213858,
+        "maximum": 2.488747157937426
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9197125,
+        "minimum": 9171625,
+        "maximum": 13927916
+      },
+      "peak_bytes": {
+        "median": 254904,
+        "minimum": 254904,
+        "maximum": 254904
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1022055556061556,
+        "minimum": 1.0726680445533323,
+        "maximum": 1.6689299048807267
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5896709,
+        "minimum": 5832666,
+        "maximum": 6043666
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6990007061114352,
+        "minimum": 0.6896500142919095,
+        "maximum": 0.7241898157994981
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2066875,
+        "minimum": 1883000,
+        "maximum": 4123083
+      },
+      "peak_bytes": {
+        "median": 912256,
+        "minimum": 912256,
+        "maximum": 912256
+      },
+      "retained_bytes": {
+        "median": 404472,
+        "minimum": 404472,
+        "maximum": 404472
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.24769926555782085,
+        "minimum": 0.22022639694644347,
+        "maximum": 0.4940535625721279
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13352833,
+        "minimum": 13243250,
+        "maximum": 20199958
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.586888947550494,
+        "minimum": 1.5616815191808655,
+        "maximum": 2.4208114960502343
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8345417,
+        "minimum": 8344292,
+        "maximum": 8550292
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 87256,
+        "minimum": 87256,
+        "maximum": 87256
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "ascending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 41542,
+        "minimum": 32458,
+        "maximum": 50709
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.004858547520950162,
+        "minimum": 0.003889844698627517,
+        "maximum": 0.00607626916665758
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 574625,
+        "minimum": 565459,
+        "maximum": 574750
+      },
+      "peak_bytes": {
+        "median": 100228,
+        "minimum": 100228,
+        "maximum": 100228
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6738169141090842,
+        "minimum": 0.6699751184834123,
+        "maximum": 0.6802781476549785
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 774292,
+        "minimum": 758417,
+        "maximum": 839084
+      },
+      "peak_bytes": {
+        "median": 119244,
+        "minimum": 119244,
+        "maximum": 119244
+      },
+      "retained_bytes": {
+        "median": 38872,
+        "minimum": 38872,
+        "maximum": 38872
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9174075829383886,
+        "minimum": 0.8976677023228288,
+        "maximum": 0.9839268941628136
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1281791,
+        "minimum": 1270708,
+        "maximum": 1288291
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.5106761211129105,
+        "minimum": 1.5040189377126794,
+        "maximum": 1.5187097156398104
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 32154166,
+        "minimum": 29437542,
+        "maximum": 32168875
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 37.7046263386926,
+        "minimum": 34.842482023968046,
+        "maximum": 38.114780805687204
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 717042,
+        "minimum": 694542,
+        "maximum": 731291
+      },
+      "peak_bytes": {
+        "median": 28536,
+        "minimum": 28536,
+        "maximum": 28536
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8408179729851746,
+        "minimum": 0.8220648024855748,
+        "maximum": 0.8664585308056872
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 478250,
+        "minimum": 467917,
+        "maximum": 495000
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5608056370200905,
+        "minimum": 0.554404028436019,
+        "maximum": 0.5858854860186418
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 191958,
+        "minimum": 189375,
+        "maximum": 193750
+      },
+      "peak_bytes": {
+        "median": 110304,
+        "minimum": 110304,
+        "maximum": 110304
+      },
+      "retained_bytes": {
+        "median": 40120,
+        "minimum": 40120,
+        "maximum": 40120
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.22719517443312606,
+        "minimum": 0.2241455836662228,
+        "maximum": 0.22743838862559243
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1335042,
+        "minimum": 1317709,
+        "maximum": 1360959
+      },
+      "peak_bytes": {
+        "median": 192868,
+        "minimum": 192868,
+        "maximum": 192868
+      },
+      "retained_bytes": {
+        "median": 8920,
+        "minimum": 8920,
+        "maximum": 8920
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.581803317535545,
+        "minimum": 1.5596496523154313,
+        "maximum": 1.5958880898133305
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 844875,
+        "minimum": 844000,
+        "maximum": 852791
+      },
+      "peak_bytes": {
+        "median": 192868,
+        "minimum": 192868,
+        "maximum": 192868
+      },
+      "retained_bytes": {
+        "median": 9048,
+        "minimum": 9048,
+        "maximum": 9048
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 4792,
+        "minimum": 4791,
+        "maximum": 4875
+      },
+      "peak_bytes": {
+        "median": 8128,
+        "minimum": 8128,
+        "maximum": 8128
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.005671844947477437,
+        "minimum": 0.005618023642369584,
+        "maximum": 0.0057760663507109
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5897500,
+        "minimum": 5599500,
+        "maximum": 5918250
+      },
+      "peak_bytes": {
+        "median": 939020,
+        "minimum": 939020,
+        "maximum": 939020
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6427802729190283,
+        "minimum": 0.46579304645534503,
+        "maximum": 0.6833093281948317
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8077584,
+        "minimum": 7591417,
+        "maximum": 12357250
+      },
+      "peak_bytes": {
+        "median": 1188876,
+        "minimum": 1188876,
+        "maximum": 1188876
+      },
+      "retained_bytes": {
+        "median": 388568,
+        "minimum": 388568,
+        "maximum": 388568
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8795737262088724,
+        "minimum": 0.6357424000944454,
+        "maximum": 1.4185188905310586
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 24545375,
+        "minimum": 21201583,
+        "maximum": 24694375
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.456505203289015,
+        "minimum": 1.9318320445467603,
+        "maximum": 2.834727583188647
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9120042,
+        "minimum": 8610042,
+        "maximum": 10928542
+      },
+      "peak_bytes": {
+        "median": 305976,
+        "minimum": 305976,
+        "maximum": 305976
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9975959329799552,
+        "minimum": 0.8601256911240973,
+        "maximum": 1.0469118824525405
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 5909375,
+        "minimum": 5883458,
+        "maximum": 13659541
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6753765048571552,
+        "minimum": 0.4650945438089054,
+        "maximum": 1.5826522737023756
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2065959,
+        "minimum": 1994458,
+        "maximum": 2134459
+      },
+      "peak_bytes": {
+        "median": 912256,
+        "minimum": 912256,
+        "maximum": 912256
+      },
+      "retained_bytes": {
+        "median": 404472,
+        "minimum": 404472,
+        "maximum": 404472
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.23715647644602603,
+        "minimum": 0.15697286661550872,
+        "maximum": 0.24730745999990036
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13831334,
+        "minimum": 13423791,
+        "maximum": 14573750
+      },
+      "peak_bytes": {
+        "median": 1900740,
+        "minimum": 1900740,
+        "maximum": 1900740
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.540949735259933,
+        "minimum": 1.1470200499773724,
+        "maximum": 1.6025569382922145
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8711375,
+        "minimum": 8630791,
+        "maximum": 12705750
+      },
+      "peak_bytes": {
+        "median": 1900740,
+        "minimum": 1900740,
+        "maximum": 1900740
+      },
+      "retained_bytes": {
+        "median": 87256,
+        "minimum": 87256,
+        "maximum": 87256
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "descending",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 50833,
+        "minimum": 46667,
+        "maximum": 55542
+      },
+      "peak_bytes": {
+        "median": 80128,
+        "minimum": 80128,
+        "maximum": 80128
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.005407036272805123,
+        "minimum": 0.004000787045235425,
+        "maximum": 0.006375801753454535
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 959583,
+        "minimum": 624416,
+        "maximum": 983125
+      },
+      "peak_bytes": {
+        "median": 100228,
+        "minimum": 100228,
+        "maximum": 100228
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7616747616549178,
+        "minimum": 0.17243901893439062,
+        "maximum": 1.138040804514542
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 802292,
+        "minimum": 795166,
+        "maximum": 1222542
+      },
+      "peak_bytes": {
+        "median": 119244,
+        "minimum": 119244,
+        "maximum": 119244
+      },
+      "retained_bytes": {
+        "median": 38872,
+        "minimum": 38872,
+        "maximum": 38872
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.631167781761551,
+        "minimum": 0.3376177789904291,
+        "maximum": 0.9287130661264651
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 3063125,
+        "minimum": 1728958,
+        "maximum": 3599375
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.4313738408185848,
+        "minimum": 0.4774698619170011,
+        "maximum": 4.166546085949935
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2872417,
+        "minimum": 1931125,
+        "maximum": 3811459
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 3.0253684416902877,
+        "minimum": 0.5333003965940576,
+        "maximum": 3.3250377658804804
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1231334,
+        "minimum": 1097292,
+        "maximum": 3144167
+      },
+      "peak_bytes": {
+        "median": 26544,
+        "minimum": 26544,
+        "maximum": 26544
+      },
+      "retained_bytes": {
+        "median": 9080,
+        "minimum": 9080,
+        "maximum": 9080
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8709821063585411,
+        "minimum": 0.3400457818834862,
+        "maximum": 3.639608739690349
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 557167,
+        "minimum": 544166,
+        "maximum": 729458
+      },
+      "peak_bytes": {
+        "median": 16800,
+        "minimum": 16800,
+        "maximum": 16800
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.579011662656876,
+        "minimum": 0.1502771408443275,
+        "maximum": 0.6449625235132398
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 223667,
+        "minimum": 223375,
+        "maximum": 228916
+      },
+      "peak_bytes": {
+        "median": 110304,
+        "minimum": 110304,
+        "maximum": 110304
+      },
+      "retained_bytes": {
+        "median": 40120,
+        "minimum": 40120,
+        "maximum": 40120
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.17753702276412825,
+        "minimum": 0.06321755121326962,
+        "maximum": 0.25857328895962955
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1929167,
+        "minimum": 1462125,
+        "maximum": 6998166
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 8920,
+        "minimum": 8920,
+        "maximum": 8920
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.233155259730864,
+        "minimum": 0.4037811339867106,
+        "maximum": 5.55483623623131
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1259833,
+        "minimum": 863875,
+        "maximum": 3621083
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 9048,
+        "minimum": 9048,
+        "maximum": 9048
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 42375,
+        "minimum": 41708,
+        "maximum": 96292
+      },
+      "peak_bytes": {
+        "median": 11848,
+        "minimum": 11848,
+        "maximum": 11848
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.03363541040756989,
+        "minimum": 0.026592044424278594,
+        "maximum": 0.04828013312111127
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6587250,
+        "minimum": 6314541,
+        "maximum": 6685166
+      },
+      "peak_bytes": {
+        "median": 939020,
+        "minimum": 939020,
+        "maximum": 939020
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5803488833091053,
+        "minimum": 0.5604853942893784,
+        "maximum": 0.653118565306054
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 9498750,
+        "minimum": 8833792,
+        "maximum": 11490833
+      },
+      "peak_bytes": {
+        "median": 1188876,
+        "minimum": 1188876,
+        "maximum": 1188876
+      },
+      "retained_bytes": {
+        "median": 388568,
+        "minimum": 388568,
+        "maximum": 388568
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.9136869262947375,
+        "minimum": 0.8368574071626801,
+        "maximum": 0.9633932896682595
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 22283834,
+        "minimum": 22008041,
+        "maximum": 23086000
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.9632469054226687,
+        "minimum": 1.935533958702684,
+        "maximum": 2.276311162302504
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 15121667,
+        "minimum": 14072708,
+        "maximum": 15343000
+      },
+      "peak_bytes": {
+        "median": 245624,
+        "minimum": 245624,
+        "maximum": 245624
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.3322467732699,
+        "minimum": 1.179858105557781,
+        "maximum": 1.5869400717313875
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6825792,
+        "minimum": 6376542,
+        "maximum": 24066084
+      },
+      "peak_bytes": {
+        "median": 164128,
+        "minimum": 164128,
+        "maximum": 164128
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.5722755007814742,
+        "minimum": 0.5617851195982556,
+        "maximum": 2.4891763715866255
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2406583,
+        "minimum": 1970875,
+        "maximum": 7361958
+      },
+      "peak_bytes": {
+        "median": 912256,
+        "minimum": 912256,
+        "maximum": 912256
+      },
+      "retained_bytes": {
+        "median": 404472,
+        "minimum": 404472,
+        "maximum": 404472
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.24891501001417832,
+        "minimum": 0.165238477469382,
+        "maximum": 0.6486020880137439
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 15491083,
+        "minimum": 15075375,
+        "maximum": 24068542
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.6022564275054993,
+        "minimum": 1.328168362627197,
+        "maximum": 2.0179104382509667
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 11350500,
+        "minimum": 9668292,
+        "maximum": 11927458
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 87256,
+        "minimum": 87256,
+        "maximum": 87256
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "nearly_sorted",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 366167,
+        "minimum": 357000,
+        "maximum": 462709
+      },
+      "peak_bytes": {
+        "median": 120072,
+        "minimum": 120072,
+        "maximum": 120072
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.036924826018907994,
+        "minimum": 0.030699500262335862,
+        "maximum": 0.04076551693757984
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 587292,
+        "minimum": 575125,
+        "maximum": 608584
+      },
+      "peak_bytes": {
+        "median": 100228,
+        "minimum": 100228,
+        "maximum": 100228
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6605766684178306,
+        "minimum": 0.5873117181516466,
+        "maximum": 0.6735
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 782959,
+        "minimum": 778292,
+        "maximum": 859916
+      },
+      "peak_bytes": {
+        "median": 119244,
+        "minimum": 119244,
+        "maximum": 119244
+      },
+      "retained_bytes": {
+        "median": 38872,
+        "minimum": 38872,
+        "maximum": 38872
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.8781373500127648,
+        "minimum": 0.8447831957728928,
+        "maximum": 0.8978887614678899
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1388000,
+        "minimum": 1386375,
+        "maximum": 1402417
+      },
+      "peak_bytes": {
+        "median": 8500,
+        "minimum": 8500,
+        "maximum": 8500
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.50481606265983,
+        "minimum": 1.41741128414603,
+        "maximum": 1.608276376146789
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "insertion_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 15013500,
+        "minimum": 14983708,
+        "maximum": 22915500
+      },
+      "peak_bytes": {
+        "median": 8204,
+        "minimum": 8204,
+        "maximum": 8204
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 17.217316513761467,
+        "minimum": 16.26379909952545,
+        "maximum": 23.401072249170284
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1027875,
+        "minimum": 1026542,
+        "maximum": 1402834
+      },
+      "peak_bytes": {
+        "median": 26104,
+        "minimum": 26104,
+        "maximum": 26104
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.1156886198946696,
+        "minimum": 1.0482941026295634,
+        "maximum": 1.6087545871559632
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 643583,
+        "minimum": 640875,
+        "maximum": 648459
+      },
+      "peak_bytes": {
+        "median": 16768,
+        "minimum": 16768,
+        "maximum": 16768
+      },
+      "retained_bytes": {
+        "median": 8856,
+        "minimum": 8856,
+        "maximum": 8856
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7038582772888509,
+        "minimum": 0.6572203216747511,
+        "maximum": 0.7349483944954128
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 186250,
+        "minimum": 183792,
+        "maximum": 220083
+      },
+      "peak_bytes": {
+        "median": 110304,
+        "minimum": 110304,
+        "maximum": 110304
+      },
+      "retained_bytes": {
+        "median": 40120,
+        "minimum": 40120,
+        "maximum": 40120
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.20216174676432663,
+        "minimum": 0.18768649476640287,
+        "maximum": 0.2523887614678899
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 1352083,
+        "minimum": 1351333,
+        "maximum": 1359750
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 8920,
+        "minimum": 8920,
+        "maximum": 8920
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.4759164304042585,
+        "minimum": 1.3799673219300486,
+        "maximum": 1.550553899082569
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 921292,
+        "minimum": 872000,
+        "maximum": 979250
+      },
+      "peak_bytes": {
+        "median": 192900,
+        "minimum": 192900,
+        "maximum": 192900
+      },
+      "retained_bytes": {
+        "median": 9048,
+        "minimum": 9048,
+        "maximum": 9048
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 1000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 64208,
+        "minimum": 63459,
+        "maximum": 64959
+      },
+      "peak_bytes": {
+        "median": 12096,
+        "minimum": 12096,
+        "maximum": 12096
+      },
+      "retained_bytes": {
+        "median": 8056,
+        "minimum": 8056,
+        "maximum": 8056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.06969343053016851,
+        "minimum": 0.06480367628286954,
+        "maximum": 0.07449426605504587
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "bucket_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 6725709,
+        "minimum": 5587708,
+        "maximum": 7033167
+      },
+      "peak_bytes": {
+        "median": 939020,
+        "minimum": 939020,
+        "maximum": 939020
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.6544905972509427,
+        "minimum": 0.45646547533952825,
+        "maximum": 0.7210947132801515
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "counting_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 7727834,
+        "minimum": 7679500,
+        "maximum": 8163750
+      },
+      "peak_bytes": {
+        "median": 1188876,
+        "minimum": 1188876,
+        "maximum": 1188876
+      },
+      "retained_bytes": {
+        "median": 388568,
+        "minimum": 388568,
+        "maximum": 388568
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.7473056805741394,
+        "minimum": 0.6312945164913714,
+        "maximum": 0.8370108324657778
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "heap_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 20217959,
+        "minimum": 19761541,
+        "maximum": 20932667
+      },
+      "peak_bytes": {
+        "median": 80500,
+        "minimum": 80500,
+        "maximum": 80500
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 2.0369947208368813,
+        "minimum": 1.6143401204942305,
+        "maximum": 2.0729016314008835
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "insertion_python",
+      "valid_trials": 0,
+      "unavailable_trials": 3,
+      "reasons": [
+        "Educational insertion guard: n > 2000"
+      ],
+      "execution_ns": null,
+      "peak_bytes": null,
+      "retained_bytes": null,
+      "algorithm_time_over_hybrid": null
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "merge_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 14620584,
+        "minimum": 14509459,
+        "maximum": 16423000
+      },
+      "peak_bytes": {
+        "median": 245648,
+        "minimum": 245648,
+        "maximum": 245648
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.4227547986862912,
+        "minimum": 1.3416113550495252,
+        "maximum": 1.4876220310786186
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "quick_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 8579917,
+        "minimum": 8497833,
+        "maximum": 8848292
+      },
+      "peak_bytes": {
+        "median": 166144,
+        "minimum": 166144,
+        "maximum": 166144
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.834926845882496,
+        "minimum": 0.7228258552026958,
+        "maximum": 0.8712636072252529
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "radix_python",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 2210750,
+        "minimum": 1992042,
+        "maximum": 2497250
+      },
+      "peak_bytes": {
+        "median": 912256,
+        "minimum": 912256,
+        "maximum": 912256
+      },
+      "retained_bytes": {
+        "median": 404472,
+        "minimum": 404472,
+        "maximum": 404472
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.22666319986203867,
+        "minimum": 0.16273191054835087,
+        "maximum": 0.24301179905121031
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 13687000,
+        "minimum": 13520083,
+        "maximum": 15079458
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 85176,
+        "minimum": 85176,
+        "maximum": 85176
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.3156631066780198,
+        "minimum": 1.1181047687123455,
+        "maximum": 1.5460627400046218
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 10276250,
+        "minimum": 9753458,
+        "maximum": 12241250
+      },
+      "peak_bytes": {
+        "median": 1900772,
+        "minimum": 1900772,
+        "maximum": 1900772
+      },
+      "retained_bytes": {
+        "median": 87256,
+        "minimum": 87256,
+        "maximum": 87256
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      }
+    },
+    {
+      "distribution": "uniform",
+      "order": "random",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "valid_trials": 3,
+      "unavailable_trials": 0,
+      "reasons": [],
+      "execution_ns": {
+        "median": 879041,
+        "minimum": 865458,
+        "maximum": 922041
+      },
+      "peak_bytes": {
+        "median": 120112,
+        "minimum": 120112,
+        "maximum": 120112
+      },
+      "retained_bytes": {
+        "median": 80056,
+        "minimum": 80056,
+        "maximum": 80056
+      },
+      "algorithm_time_over_hybrid": {
+        "median": 0.08873345227918139,
+        "minimum": 0.07180974165220055,
+        "maximum": 0.08972543486193894
+      }
+    }
+  ],
+  "valid_trials": 660,
+  "unavailable_trials": 60
+}

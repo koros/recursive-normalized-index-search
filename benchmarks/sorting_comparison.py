@@ -305,6 +305,18 @@ def markdown(data):
                 for n in ("rnis_hybrid", "sorted_builtin")
             )
             lines.append(f"| {d} | {o} | {a:.3f} | {b:.3f} |")
+
+    def measured(distribution, name, metric="execution_ns", scale=1e6):
+        return lookup[(distribution, "random", 10000, name)][metric]["median"] / scale
+
+    lines += [
+        "",
+        "## Observed tradeoffs",
+        "",
+        f"For random uniform data at 10,000 records, RNIS hybrid took {measured('uniform', 'rnis_hybrid'):.3f} ms, compared with {measured('uniform', 'radix_python'):.3f} for radix, {measured('uniform', 'bucket_python'):.3f} for recursive bucket and {measured('uniform', 'sorted_builtin'):.3f} for built-in sorted. Its traced peak was {measured('uniform', 'rnis_hybrid', 'peak_bytes', 1024):.1f} KiB versus {measured('uniform', 'heap_python', 'peak_bytes', 1024):.1f} for heap. Time and memory favor different implementations.",
+        "",
+        f"On duplicate-heavy random data, dense counting took {measured('duplicates', 'counting_python'):.3f} ms versus {measured('duplicates', 'rnis_hybrid'):.3f} for RNIS hybrid. On the huge-outlier random data, RNIS hybrid took {measured('adversarial', 'rnis_hybrid'):.3f} ms versus {measured('adversarial', 'radix_python'):.3f} for radix; dense counting was skipped. These observations reflect declared implementations and resource limits, not a universal ordering of sorting algorithms.",
+    ]
     lines += [
         "",
         "## Skips and interpretation",
@@ -409,6 +421,7 @@ def figures(data):
                     capsize=2,
                 )
             ax.set(title=d, ylabel=unit, yscale="log")
+            ax.set_xlim(-0.6, len(NAMES) - 0.4)
             ax.set_xticks(
                 range(len(NAMES)),
                 [LABELS[n] for n in NAMES],
