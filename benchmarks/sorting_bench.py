@@ -15,12 +15,11 @@ from rnis.sorting import SortConfig, SortLimitError, SortMetrics, rnis_sort
 
 from .datasets import DEFAULT_TIMESTAMPS, DISTRIBUTIONS, dataset, digest
 from .harness import environment
-from .inflection import INFLECTION_REFERENCES
 from .sorting_references import ALL_REFERENCES, REFERENCES, ReferenceLimitError
 
 PROTOCOL = "isolated-sorting-v1; copy time separate; validation untimed; separate tracemalloc pass; diagnostics separately timed"
 
-BENCHMARK_REFERENCES = {**ALL_REFERENCES, **INFLECTION_REFERENCES}
+BENCHMARK_REFERENCES = ALL_REFERENCES
 
 ALGORITHMS = ("rnis_baseline", "rnis_hybrid", *REFERENCES)
 ORDERS = (

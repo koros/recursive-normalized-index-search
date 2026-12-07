@@ -33,3 +33,13 @@ Do not create empty modules for future flat/adaptive/native/GPU phases. Add
 actual implementations incrementally after oracle tests and verified citations.
 Ask before selecting a project license or publishing code/reports; creating the
 requested planning issues is not authorization to deploy or publish findings.
+
+
+## Current focus — RNIS
+
+The user retired Inflection Sort from active work. Keep it out of the active
+sorting registry, CLI choices, default test collection and CI. Preserve its
+historical measurements and adapters for archival verification; do not erase
+negative results or reintroduce the comparison unless requested. Current work
+focuses on RNIS sorting runtime and allocation costs against established
+references. Profile before optimizing and keep the original RNIS mapping intact.

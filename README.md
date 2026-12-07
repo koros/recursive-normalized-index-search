@@ -116,7 +116,7 @@ The [expanded sorting comparison](docs/sorting-comparison.md) compares both RNIS
 variants with quick, merge, heap, insertion, counting, radix, recursive bucket
 and production built-in sorting at larger sizes and across input orders.
 
-The [Inflection Sort comparison](docs/inflection-comparison.md) adds a labeled
-Python V5 port to the same-runtime sorting analysis and a separate trace-free
-Node track for the five supplied Inflection versions. See the
-[source/adaptation method](docs/inflection-method.md).
+The active focus is RNIS-Sort: improve its runtime and allocation costs while
+keeping the original mapping and established sorting references available.
+Profile measured bottlenecks before choosing an optimization. Retired comparison
+work is listed separately in the [experiment archive](docs/archived-experiments.md).

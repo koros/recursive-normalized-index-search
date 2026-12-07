@@ -1,5 +1,10 @@
 # Including the supplied Inflection Sort
 
+> Archived at the user’s request. This is historical methodology, excluded from
+> active comparisons and CI. Rerun instructions below refer to the recorded
+> historical source, not the current active registry. See the
+> [archive index](archived-experiments.md).
+
 The user requested `/Users/koros/Desktop/SANDBOX/inflection-sort` in the runtime
 comparison. It is a JavaScript educational prototype with five generator-based
 versions. The repository is left unchanged at commit

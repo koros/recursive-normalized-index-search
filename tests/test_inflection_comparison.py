@@ -28,24 +28,22 @@ def test_plan_retains_comparison_inputs_and_adds_only_python_v5():
     assert len(NAMES) == 11 and len(JS_NAMES) == 6
 
 
-def test_python_worker_registry_accepts_labeled_port():
-    record = run(
-        dict(
-            n=20,
-            distribution="uniform",
-            order="random",
-            seed=42,
-            trials=1,
-            warmup=1,
-            timeout=30,
-            alpha=1,
-            max_depth=32,
-            algorithms=[PORT],
+def test_archived_port_is_not_registered_in_the_active_worker():
+    with pytest.raises(ValueError, match="unique supported"):
+        run(
+            dict(
+                n=20,
+                distribution="uniform",
+                order="random",
+                seed=42,
+                trials=1,
+                warmup=1,
+                timeout=30,
+                alpha=1,
+                max_depth=32,
+                algorithms=[PORT],
+            )
         )
-    )
-    row = record["trials"][0]
-    assert row["name"] == PORT and row["status"] == "ok"
-    assert row["output_sha256"] == record["expected_output_sha256"]
 
 
 @pytest.fixture(scope="module")

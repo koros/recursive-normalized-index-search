@@ -155,13 +155,14 @@ For individual runs, `benchmarks.sorting_bench --algorithms` explicitly selects
 supported algorithms; omitting it retains the original seven-algorithm default.
 
 
-## Inflection Sort addition
+## Current focus
 
-The [Inflection comparison](inflection-comparison.md) includes the supplied
-project through a labeled trace-free Python V5 port and a separate Node track
-for all five original variants. It reruns the Python references together rather
-than appending new times to the historical cohort. See the
-[source pin and adaptation method](inflection-method.md).
-For an individual Python run, select `--algorithms rnis_hybrid
-inflection_v5_python_port sorted_builtin` in `benchmarks.sorting_bench`.
-Native JavaScript timings are kept out of that Python ranking.
+Active development and comparisons focus on RNIS baseline/hybrid and the
+established sorting references above. Inflection is retired from the active
+registry, command-line choices, routine tests and CI. Its full historical
+measurements and source adapters remain in the
+[experiment archive](archived-experiments.md).
+
+For the next RNIS performance step, profile bucket allocation, decorated-record
+storage and terminal processing against the current baseline before optimizing.
+Keep timing, memory and diagnostic passes separate and retain unfavorable results.

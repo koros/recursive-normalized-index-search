@@ -64,3 +64,24 @@ def test_selected_algorithms_run_and_validation():
     ]:
         with pytest.raises(ValueError, match="unique supported"):
             run(dict(config, algorithms=names))
+
+
+def test_active_comparisons_exclude_inflection():
+    from benchmarks.sorting_bench import BENCHMARK_REFERENCES
+
+    assert not any("inflection" in name for name in BENCHMARK_REFERENCES)
+    with pytest.raises(ValueError, match="unique supported"):
+        run(
+            dict(
+                n=20,
+                distribution="uniform",
+                order="random",
+                seed=42,
+                trials=1,
+                warmup=1,
+                timeout=20,
+                alpha=1,
+                max_depth=32,
+                algorithms=["inflection_v5_python_port"],
+            )
+        )
