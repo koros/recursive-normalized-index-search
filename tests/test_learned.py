@@ -8,7 +8,15 @@ import pytest
 from hypothesis import given, settings
 from hypothesis import strategies as st
 
-from benchmarks.learned import ALGORITHMS, MAX_KEY, MIN_KEY, encode_input, run
+from benchmarks.learned import (
+    ALGORITHMS,
+    MAX_KEY,
+    MIN_KEY,
+    encode_input,
+    fixed_width_dataset,
+    fixed_width_workloads,
+    run,
+)
 from benchmarks.learned_build import BUILD, build_targets
 
 
@@ -92,3 +100,24 @@ def test_learned_benchmark_protocol(learned):
     for rows in result["allocations"].values():
         assert len(rows) == 1
         assert rows[0]["peak_bytes"] >= rows[0]["retained_bytes"] > 0
+
+
+@pytest.mark.parametrize("distribution", ["uniform", "clustered", "outlier52"])
+@pytest.mark.parametrize("seed", [7, 19, 43])
+def test_large_learned_count_oracle(learned, distribution, seed):
+    values, _ = fixed_width_dataset(100000, distribution, seed)
+    workloads = fixed_width_workloads(values, 300, seed + 1)
+    queries = [MIN_KEY, MAX_KEY, *[q for keys in workloads.values() for q in keys]]
+    payload = (
+        f"{len(values)} {len(queries)}\n" + " ".join(map(str, values + queries)) + "\n"
+    )
+    output = subprocess.check_output(
+        [learned["binaries"]["learned_probe"]["path"]],
+        input=payload,
+        text=True,
+        timeout=60,
+    )
+    reference = Counter(values)
+    assert [list(map(int, row.split())) for row in output.splitlines()] == [
+        [reference[key]] * len(ALGORITHMS) for key in queries
+    ]

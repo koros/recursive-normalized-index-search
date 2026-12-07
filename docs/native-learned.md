@@ -77,3 +77,21 @@ x86 ALEX build or a claim about best attainable ALEX performance. Hardware-count
 profiling, independent seeds, larger data, broader tuning, RMI and interpolation
 search trees remain further work. Small smoke measurements establish integration
 and reproducibility, not superiority or novelty.
+
+
+## Seed-level scale study
+
+`python -m benchmarks.learned_study --run --directory /tmp/rnis-learned-seeds`
+runs a separate fixed study: seeds 7, 19 and 43; 10,000 and 100,000 records;
+uniform, clustered and outlier52 inputs; three trials and 300 queries per
+available workload. Configuration order is randomized with a recorded fixed
+seed. The command refuses to overwrite its destination. Use `--audit` with that
+directory to verify raw records without generating figures or downloading
+external headers.
+
+Aggregation takes a median within each seed, then an equally weighted median
+and observed range across seed medians. It does not pool repeated trials into
+independent observations. The outlier multiset is fixed across seeds; only
+permutation and query selection change. Clustered inputs share a possible
+200-key support. This study addresses seed sensitivity and one larger size,
+not generalization across machines or independent real-world datasets.
