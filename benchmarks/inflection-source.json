@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "upstream_url": "https://github.com/koros/InflectionSort.git",
+  "commit": "187f817ddecd988d5444676d4cfe4e8f770a2e17",
+  "source_path": "docs/algorithms.js",
+  "source_sha256": "5f125113e0867c129d448cff68316669c30cfb6bf9eb8e77cc326ee8b40834fd",
+  "license_status": "No LICENSE file is declared in the pinned user-provided repository",
+  "adaptations": [
+    "Removed generator yields, animation snapshots and counters from JavaScript timing core",
+    "Python reference ports only default V5; exact Python integer keys; same tournament tie rule",
+    "Native JavaScript timing restricted to exact safe integer keys; no numeric coercion"
+  ]
+}

@@ -15,9 +15,12 @@ from rnis.sorting import SortConfig, SortLimitError, SortMetrics, rnis_sort
 
 from .datasets import DEFAULT_TIMESTAMPS, DISTRIBUTIONS, dataset, digest
 from .harness import environment
+from .inflection import INFLECTION_REFERENCES
 from .sorting_references import ALL_REFERENCES, REFERENCES, ReferenceLimitError
 
 PROTOCOL = "isolated-sorting-v1; copy time separate; validation untimed; separate tracemalloc pass; diagnostics separately timed"
+
+BENCHMARK_REFERENCES = {**ALL_REFERENCES, **INFLECTION_REFERENCES}
 
 ALGORITHMS = ("rnis_baseline", "rnis_hybrid", *REFERENCES)
 ORDERS = (
@@ -92,7 +95,7 @@ def worker(request):
     sort = (
         (lambda xs: rnis_sort(xs, config=config))
         if name.startswith("rnis_")
-        else ALL_REFERENCES[name]
+        else BENCHMARK_REFERENCES[name]
     )
     expected = sorted(values)
     try:
@@ -165,7 +168,7 @@ def run(config):
         not isinstance(selected, (list, tuple))
         or not selected
         or any(
-            type(name) is not str or name not in (*ALGORITHMS, *ALL_REFERENCES)
+            type(name) is not str or name not in (*ALGORITHMS, *BENCHMARK_REFERENCES)
             for name in selected
         )
         or len(set(selected)) != len(selected)
@@ -267,7 +270,7 @@ def main():
     parser.add_argument(
         "--algorithms",
         nargs="+",
-        choices=tuple(dict.fromkeys((*ALGORITHMS, *ALL_REFERENCES))),
+        choices=tuple(dict.fromkeys((*ALGORITHMS, *BENCHMARK_REFERENCES))),
     )
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
