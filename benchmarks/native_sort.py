@@ -181,6 +181,11 @@ def audit(record):
     if set(binaries) != {"sort_bench", "sort_memory"}:
         raise ValueError("missing native binary metadata")
     for name, binary in binaries.items():
+        expected_flags = record["native_build"]["flags"] + (
+            ["-DRNIS_TRACK_ALLOCATIONS"] if name == "sort_memory" else []
+        )
+        if binary["flags"] != expected_flags:
+            raise ValueError("native sorting binary flags differ from build protocol")
         if ("-DRNIS_TRACK_ALLOCATIONS" in binary["flags"]) != (name == "sort_memory"):
             raise ValueError("allocation instrumentation overlaps timing")
     if len(record["trials"]) != c["trials"] * len(NAMES):
@@ -334,6 +339,30 @@ def markdown(data):
                 + " |"
             )
     lines += [
+        "",
+        "## Observed tradeoff",
+        "",
+    ]
+    lookup = {(r["distribution"], r["n"], r["name"]): r for r in data["rows"]}
+    for reference in ("merge", "radix", "std_stable_sort", "std_sort"):
+        ratios = [
+            lookup[(d, n, reference)]["ns"] / lookup[(d, n, "rnis_hybrid")]["ns"]
+            for d in ("uniform", "duplicates", "adversarial64")
+            for n in (10000, 100000)
+        ]
+        lines += [
+            f"Hybrid RNIS speedup versus `{reference}` ranges from {min(ratios):.2f} to {max(ratios):.2f} across the six groups (ratios of reported median times).",
+            "",
+        ]
+    peaks = [
+        lookup[(d, n, "rnis_hybrid")]["peak"] / lookup[(d, n, "merge")]["peak"]
+        for d in ("uniform", "duplicates", "adversarial64")
+        for n in (10000, 100000)
+    ]
+    lines += [
+        f"Hybrid RNIS used {min(peaks):.2f}–{max(peaks):.2f} times the requested-allocation peak of merge/radix in these cases. Its histogram, pending-region stack and scatter storage have a measurable cost. Native duplicate-heavy results differ from the Python layout experiment; language, record representation and fallback implementation differ, so those cohorts do not isolate a cause.",
+        "",
+        "The separate Linux cache simulation has mixed results: RNIS does not minimize every instruction or cache-miss counter. It cannot explain the macOS timing wins by itself. Larger sizes, ordered inputs, wider payloads, other compilers and machines remain necessary before making broader performance claims.",
         "",
         "## Reproduction and limits",
         "",

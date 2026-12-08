@@ -63,3 +63,21 @@ Its requested-byte counts exclude allocator overhead, existing inputs/oracles
 and process RSS. Both binaries validate the actual result outside measurement.
 All stable algorithms must exactly match a stable record oracle; `std_sort`
 checks sortedness and original-identity permutation because it is unstable.
+
+## Validation
+
+`tests/test_native_sort.py` compares C++ stable identities, routing counters and
+guard reasons against Python flat RNIS under randomized configurations. It also
+checks every native reference, allocation mode, extremes, duplicates, empty
+inputs and invalid headers. `tests/test_native_sort_study.py` rejects corrupted
+sources, checksums, measurements and incomplete evidence.
+
+```sh
+python -m pytest tests/test_native_sort.py --no-cov
+RNIS_NATIVE_SORT_SANITIZE=undefined python -m pytest tests/test_native_sort.py --no-cov
+```
+
+Linux CI runs the same native tests with `RNIS_NATIVE_SORT_SANITIZE=address,undefined`.
+Locally, the host UBSan suite passed; the macOS AddressSanitizer runtime failed
+before program initialization. Separate Linux ASan/UBSan boundary smoke checks
+passed. CI configuration is included; no remote CI execution is claimed.

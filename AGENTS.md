@@ -43,3 +43,16 @@ historical measurements and adapters for archival verification; do not erase
 negative results or reintroduce the comparison unless requested. Current work
 focuses on RNIS sorting runtime and allocation costs against established
 references. Profile before optimizing and keep the original RNIS mapping intact.
+
+## Native sorting handoff
+
+`native/include/rnis_sort.hpp` is the experimental stable int64-key/uint64-payload
+sorter. Keep exact 128-bit routing, pure-mode guard failures and the existing
+Python baseline intact. Native hybrid explicitly uses `std::stable_sort` locally.
+The recorded native study is in `benchmarks/results/native-sort/`; its generated
+report is `docs/native-sorting.md`. Callgrind evidence lives separately in
+`benchmarks/results/native-sort-cache/` and reports simulated Linux cache events,
+not Apple M1 hardware counters. Offline checks are `benchmarks.native_sort --check`
+and `benchmarks.native_sort_cache --check`. Keep the rejected provenance pilot
+under `native-sort-attempt` out of rankings. Next performance validation should
+expand sizes/input orders and machines before adding SIMD or broader claims.
