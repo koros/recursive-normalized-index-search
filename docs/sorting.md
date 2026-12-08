@@ -166,3 +166,6 @@ measurements and source adapters remain in the
 For the next RNIS performance step, profile bucket allocation, decorated-record
 storage and terminal processing against the current baseline before optimizing.
 Keep timing, memory and diagnostic passes separate and retain unfavorable results.
+
+The opt-in [flat-buffer API](sorting-flat.md) now implements that experiment.
+The original `rnis_sort` and default `buckets` CLI layout remain unchanged.

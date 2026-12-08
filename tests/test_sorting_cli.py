@@ -31,3 +31,8 @@ def test_research_dispatch(monkeypatch, tmp_path):
     assert observed[-1][-1] == "--check"
     main(["plot", "--input", str(tmp_path)])
     assert observed[-1][-1] == "--write"
+
+
+def test_flat_cli_is_explicit(capsys):
+    main(["sort", "--values", "8,1,-5,1", "--layout", "flat", "--variant", "baseline"])
+    assert json.loads(capsys.readouterr().out) == [-5, 1, 1, 8]

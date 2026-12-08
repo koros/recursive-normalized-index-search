@@ -12,12 +12,20 @@ from dataclasses import asdict
 from pathlib import Path
 
 from rnis.sorting import SortConfig, SortLimitError, SortMetrics, rnis_sort
+from rnis.sorting_flat import rnis_sort_flat
 
 from .datasets import DEFAULT_TIMESTAMPS, DISTRIBUTIONS, dataset, digest
 from .harness import environment
 from .sorting_references import ALL_REFERENCES, REFERENCES, ReferenceLimitError
 
 PROTOCOL = "isolated-sorting-v1; copy time separate; validation untimed; separate tracemalloc pass; diagnostics separately timed"
+
+RNIS_SORTERS = {
+    "rnis_baseline": (rnis_sort, "baseline"),
+    "rnis_hybrid": (rnis_sort, "hybrid"),
+    "rnis_flat_baseline": (rnis_sort_flat, "baseline"),
+    "rnis_flat_hybrid": (rnis_sort_flat, "hybrid"),
+}
 
 BENCHMARK_REFERENCES = ALL_REFERENCES
 
@@ -88,12 +96,12 @@ def sorting_dataset(n, distribution, seed, order="random"):
 def worker(request):
     values, name = request["values"], request["name"]
     config = SortConfig(
-        variant="baseline" if name == "rnis_baseline" else "hybrid",
+        variant=RNIS_SORTERS[name][1] if name in RNIS_SORTERS else "hybrid",
         **request["sort_config"],
     )
     sort = (
-        (lambda xs: rnis_sort(xs, config=config))
-        if name.startswith("rnis_")
+        (lambda xs: RNIS_SORTERS[name][0](xs, config=config))
+        if name in RNIS_SORTERS
         else BENCHMARK_REFERENCES[name]
     )
     expected = sorted(values)
@@ -126,10 +134,12 @@ def worker(request):
             tracemalloc.stop()
         assert result == expected and working == values
         metrics, diagnostic_ns = None, None
-        if name.startswith("rnis_"):
+        if name in RNIS_SORTERS:
             observed = SortMetrics()
             start = time.perf_counter_ns()
-            instrumented = rnis_sort(working, config=config, metrics=observed)
+            instrumented = RNIS_SORTERS[name][0](
+                working, config=config, metrics=observed
+            )
             diagnostic_ns = time.perf_counter_ns() - start
             assert instrumented == expected
             metrics = asdict(observed)
@@ -167,7 +177,7 @@ def run(config):
         not isinstance(selected, (list, tuple))
         or not selected
         or any(
-            type(name) is not str or name not in (*ALGORITHMS, *BENCHMARK_REFERENCES)
+            type(name) is not str or name not in (*RNIS_SORTERS, *BENCHMARK_REFERENCES)
             for name in selected
         )
         or len(set(selected)) != len(selected)
@@ -230,6 +240,8 @@ def run(config):
                 else "educational Python",
                 implementation="Python built-in sorted"
                 if name == "sorted_builtin"
+                else "Python flat-buffer RNIS"
+                if name.startswith("rnis_flat_")
                 else "Python reference",
                 in_place=False,
                 stability="stable records tested"
@@ -269,7 +281,7 @@ def main():
     parser.add_argument(
         "--algorithms",
         nargs="+",
-        choices=tuple(dict.fromkeys((*ALGORITHMS, *BENCHMARK_REFERENCES))),
+        choices=tuple(dict.fromkeys((*RNIS_SORTERS, *BENCHMARK_REFERENCES))),
     )
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()

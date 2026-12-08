@@ -19,6 +19,7 @@ def main(argv: Sequence[str] | None = None) -> None:
         help="Comma-separated exact integers; empty string is allowed",
     )
     sort.add_argument("--variant", choices=["baseline", "hybrid"], default="hybrid")
+    sort.add_argument("--layout", choices=["buckets", "flat"], default="buckets")
     sort.add_argument("--alpha", type=float, default=1)
     sort.add_argument("--max-depth", type=int, default=32)
     search = commands.add_parser("search")
@@ -45,7 +46,13 @@ def main(argv: Sequence[str] | None = None) -> None:
         except ValueError:
             parser.error("--values requires comma-separated integers")
         if args.command == "sort":
-            result = rnis_sort(
+            if args.layout == "flat":
+                from .sorting_flat import rnis_sort_flat
+
+                sorter = rnis_sort_flat
+            else:
+                sorter = rnis_sort
+            result = sorter(
                 values,
                 config=SortConfig(
                     variant=args.variant, alpha=args.alpha, max_depth=args.max_depth
