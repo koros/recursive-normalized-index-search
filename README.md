@@ -125,3 +125,7 @@ The [flat-buffer RNIS experiment](docs/sorting-flat.md) follows measured tuple,
 bucket-header and terminal-processing costs. It is opt-in (`--layout flat`);
 [seed-level runtime and memory results](docs/rnis-sort-layout.md) compare it
 with unchanged bucket baseline/hybrid and production built-in sorting.
+
+Native sorting: [API](docs/native-sorting-api.md),
+[reproducible native comparison](docs/native-sorting.md), and
+[separate cache simulation](docs/native-sorting-cache.md).

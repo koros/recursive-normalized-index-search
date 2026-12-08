@@ -28,3 +28,4 @@ docs/figures/inflection-comparison/*.svg -text -whitespace
 
 # Preserve generated RNIS layout vector exports.
 docs/figures/rnis-sort-layout/*.svg -text -whitespace
+docs/figures/native-sort/*.svg -text -whitespace
