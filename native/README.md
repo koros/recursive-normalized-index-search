@@ -14,3 +14,12 @@ Build from the repository root using `python -m benchmarks.native_build`.
 Generated files are ignored under `native/build/`. The implementation requires
 Clang or GCC with unsigned 128-bit integer support; MSVC is not supported.
 No range/update/adaptive native API is provided yet, and no license is selected.
+
+## Sorting
+
+`include/rnis_sort.hpp` adds stable int64-key / uint64-payload RNIS sorting,
+explicit pure/hybrid modes, and native merge/radix references. `sort_bench.cpp`
+provides oracle-checked timing/probe and separately compiled allocation modes.
+See [API](../docs/native-sorting-api.md), [runtime study](../docs/native-sorting.md)
+and [cache simulation](../docs/native-sorting-cache.md). Run
+`python -m benchmarks.native_sort --run` to collect a fresh study.

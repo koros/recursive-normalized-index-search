@@ -51,11 +51,15 @@ def build_targets(targets=("bench", "memory", "probe", "tests"), sanitize=None):
         binaries={},
     )
     for target in targets:
-        extra = ["-DRNIS_TRACK_ALLOCATIONS"] if target == "memory" else []
+        extra = (
+            ["-DRNIS_TRACK_ALLOCATIONS"] if target in ("memory", "sort_memory") else []
+        )
         if target == "tests_scalar":
             extra += ["-DRNIS_DISABLE_SIMD"]
         source = (
-            "bench.cpp"
+            "sort_bench.cpp"
+            if target == "sort_memory"
+            else "bench.cpp"
             if target == "memory"
             else "tests.cpp"
             if target == "tests_scalar"
