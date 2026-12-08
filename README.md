@@ -120,3 +120,8 @@ The active focus is RNIS-Sort: improve its runtime and allocation costs while
 keeping the original mapping and established sorting references available.
 Profile measured bottlenecks before choosing an optimization. Retired comparison
 work is listed separately in the [experiment archive](docs/archived-experiments.md).
+
+The [flat-buffer RNIS experiment](docs/sorting-flat.md) follows measured tuple,
+bucket-header and terminal-processing costs. It is opt-in (`--layout flat`);
+[seed-level runtime and memory results](docs/rnis-sort-layout.md) compare it
+with unchanged bucket baseline/hybrid and production built-in sorting.

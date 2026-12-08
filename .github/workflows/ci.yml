@@ -19,10 +19,12 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - name: Type-check sorting API
-        run: python -m mypy src/rnis/sorting.py src/rnis/cli.py --follow-imports=skip
+        run: python -m mypy src/rnis/sorting.py src/rnis/sorting_flat.py src/rnis/cli.py --follow-imports=skip
       - run: python -m benchmarks.sorting_bench --n 20 --trials 1 --output /tmp/sorting-smoke.json
       - run: python -m benchmarks.sorting_report --check
       - run: python -m benchmarks.sorting_comparison --check
+      - run: python -m benchmarks.rnis_sort_layout --check
+      - run: python -m benchmarks.sorting_bench --n 20 --trials 1 --algorithms rnis_flat_baseline rnis_flat_hybrid --output /tmp/flat-smoke.json
       - run: python -m benchmarks.report --check
       - name: Audit seed-level learned-index evidence
         run: python -m benchmarks.learned_study --check
@@ -53,3 +55,5 @@ jobs:
           python -m benchmarks.sorting_report --check
           python -m benchmarks.sorting_comparison --write
           python -m benchmarks.sorting_comparison --check
+          python -m benchmarks.rnis_sort_layout --write
+          python -m benchmarks.rnis_sort_layout --check

@@ -25,3 +25,6 @@ docs/figures/sorting-comparison/*.svg -text -whitespace
 
 # Preserve Inflection comparison vector exports.
 docs/figures/inflection-comparison/*.svg -text -whitespace
+
+# Preserve generated RNIS layout vector exports.
+docs/figures/rnis-sort-layout/*.svg -text -whitespace
