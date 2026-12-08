@@ -1,0 +1,3018 @@
+# callgrind format
+version: 1
+creator: callgrind-3.19.0
+pid: 1
+cmd:  native/build/sort-profile-linux rnis_hybrid measure 0
+part: 1
+
+
+desc: I1 cache: 32768 B, 64 B, 8-way associative
+desc: D1 cache: 32768 B, 64 B, 8-way associative
+desc: LL cache: 8388608 B, 64 B, 16-way associative
+
+desc: Timerange: Basic block 0 - 554353
+desc: Trigger: Program termination
+
+positions: line
+events: Ir Dr Dw I1mr D1mr D1mw ILmr DLmr DLmw
+summary: 18446744073709551601 18446744073709551614 18446744073709551609 18446744073709551614 18446744073709551615 18446744073709551613 18446744073709551614 18446744073709551615 18446744073709551613
+
+
+ob=(6) /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+fl=(31) ???
+fn=(108) __udivti3
+0 680000 0 0 4 0 0 4
+
+ob=(5) /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+fl=(25) ./elf/../sysdeps/generic/ldsodefs.h
+fn=(94) do_lookup_x
+141 8 4 0 1 0 0 1
++1 4
+fi=(22) ./elf/./elf/dl-lookup.c
+460 8 0 0 1 0 0 1
+fi=(26) ./elf/../sysdeps/generic/dl-protected.h
+29 16 4
+fi=(22)
+467 28 4
++16 4 4
++1 4 0 8
++1 4
++21 32 48
+-35 3 1 0 1 1 0 1
+fe=(25)
+
+fl=(24) ./string/../sysdeps/aarch64/strcmp.S
+fn=(92) strcmp
+64 8 0 0 1 0 0 1
++3 8
++1 8
++1 8
++1 8
++1 8
++1 4
++5 1 1 0 0 1
++1 1 1 0 0 1 0 0 1
++7 1
++1 1
++2 1
++1 1
++1 1
+-13 1 1
++1 1 1
++7 1
++1 1
++2 1
++1 1
++1 1
++4 1
++1 1
++3 1
++1 1
++1 1
++2 1
++5 1
++1 1
++3 1
++1 1
++1 1
+-15 2 0 0 1 0 0 1
++1 2
++1 2
++2 2
++5 2
++1 2
++3 2
++1 2
++1 2
++8 2
++1 2 2 0 0 1 0 0 1
++1 2 2 0 0 2 0 0 1
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
+cfn=(93) strcmp'2
+calls=2 -44 
+* 102 20 0 0 1 0 0 1
++5 5 0 0 1 0 0 1
++2 21 21 0 0 5 0 0 5
++1 21 21 0 0 2 0 0 1
++1 21
++1 21
++1 21
++1 20
++1 20
++3 4
++1 4
++1 4 4
++4 4 0 0 1 0 0 1
++1 4
++1 4
++1 4
++1 4
++1 4
++2 6
++5 3 3
++1 3 3
++4 3
++1 3
++1 3 3 0 0 1 0 0 1
++1 3
++1 3
++1 3
++2 3 0 0 1 0 0 1
++4 3
++1 3
++1 3
++2 2 2
++1 2
++1 2
++1 2
++5 2
++1 2
++1 2
+cfn=(93)
+calls=2 -95 
+* 18
++3 1
++1 1
+
+fn=(93)
+77 10 10
++1 10 10 0 0 1 0 0 1
++7 10
++1 10
++2 10
++1 10
++1 10
+-5 2
++1 2
++2 2
++1 2
++1 2
++4 2
++1 2
++3 2
++1 2
++1 2
++2 2
++5 2
++1 2
++3 2
++1 2
++1 2
+-15 2
++1 2
++1 2
++2 2
++5 2
++1 2
++3 2
++1 2
++1 2
+
+fl=(21) ./elf/./elf/dl-runtime.c
+fn=(82) _dl_fixup
+46 12 0 8 1 0 3 1
++2 4 4 0 0 3 0 0 1
+-2 8 0 8 1 0 0 1
+fi=(25)
++35 4 4 0 0 3 0 0 1
+fe=(21)
+-35 4 0 8
++2 12 8 0 0 6 0 0 2
++6 4 4 0 0 4 0 0 2
++1 4
+-6 4 4
++6 4 4 0 0 4 0 0 2
+-6 4 4
++6 8
+-6 4 0 0 1 0 0 1
++9 4 4 0 0 4 0 0 4
+-2 8 4 8 0 1 0 0 1
++2 4
+-2 20 0 4 0 0 3
++7 8
++4 12 4 0 0 4 0 0 4
++4 8 4 0 1 4 0 1 2
++4 8 4 0 0 4 0 0 2
++1 8 4 0 0 3 0 0 1
+-1 4 4 0 0 4 0 0 3
++1 8
++1 4 4 0 0 4 0 0 3
+-8 8
++16 4
+-1 4
++1 12 4 0 0 3 0 0 1
++10 32 8 0 1 4 0 1 2
+cfi=(22)
+cfn=(84) _dl_lookup_symbol_x
+calls=4 756 
+* 2674 860 306 43 141 31 43 80 8
+fi=(20) ./elf/../sysdeps/aarch64/dl-trampoline.S
++8 4
++3 4 8
++1 4 8
++1 4 8
++1 4 8
++1 4 8
++1 4 8
++1 4 8
++1 4 8
++1 4 8 0 1 0 0 1
++3 4 8
++4 4
+fe=(21)
+
+fn=(83) _dl_fixup'2
+133 4 2
++26 12 4 0 1 2 0 1 1
+fi=(29) ./elf/../sysdeps/aarch64/dl-machine.h
+-14 4 0 4
+fe=(21)
++18 20 32
+-1 4 2 0 1 0 0 1
+cfn=(83)
+calls=2 -3 
+* 18 18 2 1 1 0 1 1
+
+fl=(22)
+fn=(90) check_match
+71 8 0 8 1 0 4 1 0 2
++3 4 4 0 0 4 0 0 4
+-3 40 8 20 1 0 0 1
++3 12 4
++13 4
+-13 4
++13 4
+-13 4
++13 12 0 0 1 0 0 1
++3 24 4
+cfi=(24)
+cfn=(92)
+calls=4 -26 
+* 250 47 0 5 6 0 5 6
+* 4
++4 4 4 0 0 1 0 0 1
++1 4
++2 4
++19 4 4 0 0 4 0 0 4
++1 36 12 0 1 4 0 1 3
+-38 4
++84 20 28 0 1 0 0 1
+-45 12 8 0 1 1 0 1
+cfi=(24)
+cfn=(92)
+calls=4 -54 
+* 227 38 0 0 8 0 0 5
+* 4
+
+fn=(88) do_lookup_x
+348 36 12 24 2 0 3 2 0 1
++1 4 4
+-1 32 0 44 0 0 6 0 0 2
++7 4 4
++41 4
+-30 4 0 0 1 0 0 1
++33 4
+-25 24 0 4
+cfn=(89) do_lookup_x'2
+calls=4 -15 
+* 1655 550 118 23 116 7 23 65 3
+776 4
++5 4 4
++23 8 4
+-23 4
++24 20 4
++7 4 4
+-7 4 0 0 1 0 0 1
++35 16 4
++34 8 4
+-20 8 4 0 0 4 0 0 3
++3 8 4
++19 24 40 0 1 0 0 1
+-76 4 0 4
++76 12 8
+
+fn=(89)
+380 34 17 0 0 11 0 0 4
++8 17 17 0 0 11 0 0 4
+-4 17 0 17
+fi=(25)
+81 17 17
+fe=(22)
+388 17
+-3 17 0 17
++3 34 17 0 1 11 0 1 4
++1 17 17
++3 17 17
+-3 34 17
++4 17
++4 17 17
++3 17 17
+-3 17
++3 17
+-5 17 17 0 0 15 0 0 9
++8 68
++99 39
+359 34 34 0 1 14 0 1 5
++3 34
++4 17
++4 34 17 0 0 11 0 0 4
++4 34 17 0 0 2
++33 6 0 0 1 0 0 1
+-1 18 12 0 0 6 0 0 6
++2 6
++2 6 6
++6 12
+-6 60 0 36 1 0 0 1
+cfn=(89)
+calls=6 +3 
+* 1569 487 96 19 71 9 19 45 5
++13 12
+-10 40 10 0 0 6 0 0 6
++2 4 4 0 1 0 0 1
++1 12 12 8 0 0 3 0 0 1
+-1 4
++1 8 4
++1 4
+-1 12 0 4
++1 4
+-1 8
+cfn=(90)
+calls=4 71 
+* 689 161 28 11 28 4 11 23 2
++4 4
++34 6 2 0 1 0 0 1
+308 14 12 0 1 0 0 1
+cfn=(89)
+calls=2 454 
+* 611 195 48 1 36 2 1 16 2
+177 32 24 0 2 0 0 2
+cfi=(25)
+cfn=(94)
+calls=4 -36 
+* 111 65 8 3 1 0 3
+
+fn=(84)
+756 56 0 40 2 0 6 2 0 1
++6 8
+-6 4 0 8
++6 4 0 8 0 0 3
+fi=(23) ./elf/../sysdeps/generic/dl-new-hash.h
+74 4 4 0 0 4 0 0 4
++3 4
+-8 4
++1 4
++31 8
+-21 8 4
++1 4
+-1 86 43 0 0 1 0 0 1
++1 43
++21 46
+-28 92 46 0 1 0 0 1
++30 46
+-27 46
+fe=(22)
+762 3 3
+-4 6 0 3 0 0 2
++1 3 0 6
++3 9 3 3 0 2 0 0 1
++4 6
++5 6 6 0 0 2 0 0 1
+-2 3
++6 3 0 0 1 0 0 1
+-7 18 6 6
+cfn=(85) _dl_lookup_symbol_x'2
+calls=3 +8 
+* 1478 504 161 29 87 13 29 57 7
+fi=(23)
+87 1 0 0 1 0 0 1
++2 1
++1 1
+cfi=(22)
+cfn=(85)
+calls=1 762 
+* 480 160 55 0 35 7 0 11
+fi=(21)
++5 4
++4 8 4
++10 48 16 4 1 3 0 1 2
+fi=(27) ./elf/../sysdeps/aarch64/dl-irel.h
+-71 4
+fi=(21)
++86 16 4
++9 4 2
++29 4 2
+cfn=(83)
+calls=2 -3 
+* 18 18 2 0 1
+fi=(27)
+38 2 0 0 1 0 0 1
+-1 4 0 2
++3 2
+-2 2 2 0 0 2 0 0 1
++1 4 2 4 0 2 0 0 1
++1 4
+cob=(3) /usr/lib/aarch64-linux-gnu/libc.so.6
+cfi=(36) ./string/../sysdeps/aarch64/multiarch/memcpy.c
+cfn=(156) memcpy
+calls=1 +1 
+* 15 4 0 2 0 0 2
+cob=(3)
+cfi=(28) ./string/../sysdeps/aarch64/multiarch/memset.c
+cfn=(100) memset
+calls=1 +2 
+* 20 5 0 3 1 0 3
+fi=(21)
++85 4 0 2
+cfn=(83)
+calls=2 +8 
+* 26 22 2 2 1 0 2 1
+fe=(22)
+
+fn=(85)
+762 1 1
+-4 2 0 1 0 0 1
++1 1 0 2
++3 3 1 1 0 1
++4 2
++5 2 2 0 0 1
+-2 1
++6 1
+-7 6 2 2
+cfn=(85)
+calls=1 +8 
+* 461 154 49 0 33 6 0 11
++8 44 8 16 1 0 3 1 0 1
+cfn=(88)
+calls=4 348 
+* 1895 650 194 28 120 16 28 68 6
+
+fl=(20)
+fn=(80) _dl_runtime_resolve
+38 3 0 0 1 0 0 1
++12 3 0 6 0 0 1
++5 3 0 6
++4 3 0 6
++4 3 0 6
++4 3 0 6 0 0 1
++4 3 0 6
++4 3 0 6 0 0 1
++4 3 0 6
++4 3 0 6
++5 3 3
++3 3 3 0 1 0 0 1
++2 3
++1 3
++1 3
++1 3
++1 3
++3 3
+cob=(2) /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30
+cfi=(3) ???
+cfn=(150) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_replace(unsigned long, unsigned long, char const*, unsigned long)
+calls=1 0 
+* 1483096 424072 308120 54 3298 3 54 28 1
+cob=(6)
+cfi=(31)
+cfn=(108)
+calls=1 0 
+* 34 0 0 4 0 0 4
+cob=(3)
+cfi=(30) ./string/../sysdeps/aarch64/nptl/../memset.S
+cfn=(104) __GI_memset
+calls=1 -58 
+* 6268 0 5002 4 0 1250 4 0 1249
+cfi=(21)
+cfn=(82)
+calls=3 -54 
+* 2208 751 244 45 156 36 45 88 7
+
+fn=(81) _dl_runtime_resolve'2
+38 1
++12 1 0 2
++5 1 0 2
++4 1 0 2
++4 1 0 2
++4 1 0 2
++4 1 0 2
++4 1 0 2
++4 1 0 2
++4 1 0 2
++5 1 1
++3 1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++3 1
+cob=(3)
+cfi=(14) ./string/../sysdeps/aarch64/multiarch/../memcpy.S
+cfn=(56) __GI_memcpy
+calls=1 -28 
+* 15 2 2 2 1 0 2
+cfi=(21)
+cfn=(82)
+calls=1 -54 
+* 746 265 98 4 40 1 4 23 1
+
+ob=(3)
+fl=(30)
+fn=(104)
+42 1 0 0 1 0 0 1
++4 1
++1 1
++1 1
++2 1
++1 1
++1 1
++36 1 0 0 1 0 0 1
++1 1
++1 1
++9 1 0 1
++1 1 0 1 0 0 1 0 0 1
++1 1
++1 1
++2 1
++1 1
++1 1
++1 1
++21 1 0 0 1 0 0 1
++1 1
++2 1 0 2 1 0 0 1
++1 1 0 2 0 0 1 0 0 1
++1 1
++1 1
++1 1
+-4 1248 0 2496
++1 1248 0 2496 0 0 1248 0 0 1247
++1 1248
++1 1248
++1 1248
++1 1 0 2
++1 1 0 2
++1 1
+
+fl=(12) ???
+fn=(40) __aarch64_ldadd4_acq
+0 18 6 3 1 2 0 1 1
+
+fn=(42) __aarch64_cas4_acq
+0 12 2 2 1 0 0 1
+
+fn=(44) __aarch64_ldadd8_acq
+0 18 6 3 1 0 0 1
+
+fn=(46) __aarch64_cas8_acq
+0 12 2 2 1 0 0 1
+
+fl=(5) ./string/../sysdeps/aarch64/memcmp.S
+fn=(12) bcmp
+46 4 0 0 1 0 0 1
++5 4
++1 4
++58 4 0 0 1 0 0 1
++1 4
++1 4
++1 3 3
++1 3 3
++1 3 3
++1 3 3
++1 3
+cfn=(13) bcmp'2
+calls=3 -24 
+* 27
++4 1 0 0 1 0 0 1
++1 1 1
++1 1 1
++1 1 1
++1 1 1
++1 1
+cfn=(13)
+calls=1 -33 
+* 9
+
+fn=(13)
+93 4
++1 4
++1 4
++5 4
++1 4
++2 4
++1 4
++1 4
++1 4
+
+fl=(28)
+fn=(100)
+42 2 1 0 1 1 0 1
++2 2 1
+-2 1 1
++5 1 1
+-5 1 1
++7 1
+-2 1
++9 2 0 0 1 0 0 1
++3 2
++4 6 0 0 1 0 0 1
++5 1
+
+fl=(34) ./misc/./misc/sbrk.c
+fn=(144) sbrk
+37 4 0 8 1 0 2 1
++6 4
+-6 4
++6 4 4 0 0 2
+-6 4 0 4
++3 8 4 0 0 2 0 0 1
+-3 8 0 8
++3 4 4 0 0 2 0 0 1
++3 4
++35 10 10
+-20 4 0 0 1 0 0 1
++4 8
++4 4 0 0 1 0 0 1
++2 1
+-2 3
++8 1
+cfi=(35) ./misc/../sysdeps/unix/sysv/linux/brk.c
+cfn=(146) brk
+calls=1 -38 
+* 10 1 1
+* 1 0 0 1 0 0 1
+cfi=(35)
+cfn=(146)
+calls=1 -38 
+* 10 1 1 1 0 0 1
+* 2
++4 10 10
+
+fl=(35)
+fn=(146)
+36 2 0 0 1 0 0 1
+fi=(40) ./misc/../sysdeps/unix/sysv/linux/brk_call.h
+-12 4
+fe=(35)
++13 6 2 2
++1 4
++6 2
++1 2
+
+fl=(39) ./misc/../sysdeps/unix/syscall-template.S
+fn=(192) munmap
+120 5 0 0 1 0 0 1
++2 1
+
+fl=(36)
+fn=(156)
+41 2 1 0 1 0 0 1
++2 2 1
+-2 1 1
++5 1 1
++2 1
+-2 1
++7 2
++3 2
++3 2 0 0 1 0 0 1
++3 1
+
+fl=(10) ./malloc/./malloc/malloc.c
+fn=(36) sysmalloc_mmap.constprop.0
+2414 6 0 8 1 0 2 1 0 2
++13 6
+-13 2 0 4 0 0 1 0 0 1
++13 2
++5 4
++3 22 2 0 1 0 0 1
+cfi=(11) ./misc/../sysdeps/unix/sysv/linux/mmap64.c
+cfn=(38) mmap
+calls=2 50 
+* 20 0 0 2 0 0 2
+* 2
++3 4 0 0 1 0 0 1
++4 6 0 6 0 0 1
++18 6
++19 4 0 4 0 0 2 0 0 2
++4 8
++1 2
+-1 2
+cfi=(12)
+cfn=(40)
+calls=2 0 
+* 12 4 2 1 2 0 1 1
+* 2 0 0 1 0 0 1
++1 14 2
+cfi=(12)
+cfn=(42)
+calls=2 0 
+* 12 2 2 1 0 0 1
+* 4
++3 6
++1 2
+-1 2
+cfi=(12)
+cfn=(44)
+calls=2 0 
+* 12 4 2 1 0 0 1
+* 2
++1 14 2 0 1 0 0 1
+cfi=(12)
+cfn=(46)
+calls=2 0 
+* 12 2 2 1 0 0 1
+* 4
++5 14 18
+2022 10 2 0 1 0 0 1
+
+fn=(48) alloc_perturb
+1999 48 16 0 1 0 0 1
++2 16
+
+fn=(140) unlink_chunk.constprop.0
+1620 14 0 14 1 0 2 1
++2 35 14
++4 7 14
++2 42 14 0 1 3 0 1
++3 7 0 7
++1 7 0 7
++1 28 7
++2 21 7
++1 28 14
++3 14 7 0 1 0 0 1
++14 7 0 7
++1 7 0 7
++3 14 14
+
+fn=(188) systrim.constprop.0
+2980 2
+-9 2 0 2 0 0 1
++9 1 1 0 1 0 0 1
+-9 3 1 2
++11 1
++1 2
++5 1
++1 1
+-1 2 1 0 0 1
++4 5 2
++2 1 0 0 1 0 0 1
++7 1 0 2
++1 1
+-1 2
+cfi=(33) ./malloc/./malloc/morecore.c
+cfn=(142) __glibc_morecore
+calls=1 26 
+* 29 11 7 0 3 1
+* 1
++1 4 1
++12 2 0 0 1 0 0 1
+cfi=(33)
+cfn=(142)
+calls=1 26 
+* 46 12 8
++1 2
+cfi=(33)
+cfn=(142)
+calls=1 26 
+* 29 11 7
++4 1
++4 2
++4 2 1
+-1 1 1
++1 1
++2 1
+-3 2 0 1
++1 2 2 1
++2 1
+cfn=(189) systrim.constprop.0'2
+calls=1 +5 
+* 3 4
+4676 1 0 0 1 0 0 1
+cfn=(137) _int_free'2
+calls=1 +12 
+* 16 14
+
+fn=(189)
+3034 3 4
+
+fn=(32) _int_malloc
+3766 51 0 68 1 0 7 1 0 1
+1338 17
++10 170 17 102 1 0 5 1 0 1
++9 68
+3807 17
+1804 17
+3834 51 17
++2 16 0 8
++3 8 4 0 1 3 0 1 1
++2 4
++56 26 0 0 1 0 0 1
++62 75 0 20
++1 9 3 0 0 1
++20 9 3
+-1 3
+-1 3
++2 3
+-1 3
++1 18 6
++10 3
+-6 3
++6 9 3
+-1 1 0 0 1 0 0 1
++1 1
++3 2 1
++1 1
++2 2
++1 3 1
++2 1 1
++1 3
++2 4 1 0 1 0 0 1
+-10 1 1
++12 3 1
++1 3 1
++2 1
++11 3
++31 1 0 1
++1 1 0 1
++4 2 0 0 1 0 0 1
++29 2
++8 3
+3900 20 8 0 1 0 0 1
+cfn=(33) _int_malloc'2
+calls=4 * 
+* 862 143 58 8 14 2 8 2 2
+4179 4
++2 4
++3 8 2 0 0 2 0 0 2
++68 2
++1 6
++2 2
+-1 2
++1 2
+-2 2
++3 2
+-3 2
++3 2
++12 2
+-13 2 2
++6 8
+cfn=(33)
+calls=2 3854 
+* 92 33 6 0 0 2 0 0 2
+3959 46 0 0 2 0 0 2
+cfn=(33)
+calls=5 +1 
+* 1072 258 108 45 38 15 45 14 10
+-59 6
+-1 9 0 0 1 0 0 1
+cfn=(33)
+calls=3 +1 
+* 309 74 15 0 3 3 0 3 3
+4091 2 0 0 1 0 0 1
+cfn=(33)
+calls=1 +1 
+* 97 21 10 1 1 1 1 1 1
+3959 4
+cfn=(33)
+calls=2 +1 
+* 324 66 24 1 3 2 1 3 2
+3341 102 136 0 1 0 0 1
+1473 17
+3315 17
+1473 34 17
+3316 17
+476 17
+3316 17
+476 34 17
+3316 34 17 0 1 0 0 1
+fi=(15) ./malloc/./malloc/arena.c
+162 30 15
+fe=(10)
+
+fn=(33)
+3960 21 7 0 0 4 0 0 1
++20 42 14 0 1 0 0 1
+-1 14
+-1 14
++2 14
+-1 14
++1 84 28
++10 14
+-6 14
++6 42 14 0 0 5 0 0 1
+-1 5
++1 5
++3 10 5 0 0 1
++1 5
++2 10
+-3 2 1
++1 1
++2 2
++1 18 6 0 0 1
++2 6 6 0 0 3
++1 18
++2 24 6
+-10 6 6
++12 18 6
++1 18 6
++2 6
++11 18
++31 6 0 6
++1 6 0 6
++4 12
++29 12
++8 37
++1 3
++1 1 1 0 0 1 0 0 1
++3 2
+-4 18
++1 6 6 0 0 3
++3 12
++5 1 1 0 1 0 0 1
+-2 1
++2 2 1
++1 2
++7 2 1 2
++1 3 0 2
+cfn=(33)
+calls=1 +33 
+* 378 41 26 3 4 0 3
+3900 14 0 0 1 0 0 1
++2 21 7 0 0 7 0 0 5
+1999 4 8
+4409 68 68 0 1 0 0 1
+4001 14 0 14 1 0 0 1
+cfn=(33)
+calls=7 -21 
+* 1122 210 59 6 10 5 6 0 5
+4143 14 0 0 1 0 0 1
++9 14
+-9 28 7 7
++1 7 0 14
++2 7 0 7
++1 7 0 7
++6 7
+3990 21 7
+4168 6
++11 30 0 0 1 0 0 1
++2 16 0 0 1 0 0 1
++3 32 8 0 0 7 0 0 5
++68 15
++1 45
++2 15
+-1 15
++1 15
+-2 15 0 0 1 0 0 1
++3 15
+-3 15
++3 15
++12 15
+-13 15 15 0 0 5 0 0 1
++6 76
+cfn=(33)
+calls=16 3854 
+* 1779 437 158 46 25 23 46 9 18
++16 29
++1 29
++1 29
+-4 70
++8 6 6 0 0 4
++3 12
++2 15
++1 5
++1 5
+-2 5 0 5
+-27 5
+cfn=(33)
+calls=5 * 
+* 831 161 90 10 6 0 10
+-99 28
+4019 3 1 0 1 0 0 1
+4140 18 0 12
+cfn=(33)
+calls=6 +3 
+* 1070 200 106 21 14 8 21 7 5
+3854 36 0 0 1 0 0 1
+cfn=(33)
+calls=18 4265 
+* 1835 470 164 45 25 25 45 9 20
+4268 63 21
+-3 111
+4365 16 16
++3 16 16
+-2 32 16 0 1 4 0 1 1
++2 32
++3 48
++17 12 3 6
+4091 19 0 0 1 0 0 1
+cfn=(33)
+calls=2 +1 
+* 360 87 49 15 9 5 15 5 2
+4295 2 1 0 1 0 0 1
++3 2
++2 1
++3 2
+cfn=(140)
+calls=1 1620 
+* 33 13 6
++3 2
++15 1 1
+-5 1
++6 3 1
++2 1 0 2
++2 1 0 1 1 0 0 1
++1 1 0 1
++3 2
++1 1 0 1
++1 2
++2 1 0 2
++3 2
++2 1
+-2 5 0 1
++2 1 0 1
++1 1 0 1
+1999 1 1
+4343 1
+1999 1
+4270 6 0 0 1 0 0 1
++1 2
+-1 4
++1 2
+cfn=(33)
+calls=2 +4 
+* 565 70 41 4 7 0 4
+4091 15 0 0 1 0 0 1
+cfn=(33)
+calls=3 +1 
+* 965 122 79 9 10 1 9 0 1
+4376 39 0 0 1 0 0 1
+-2 13
++2 13
+-3 13
++2 13 0 13
++6 13
+-5 13
++2 13
+-2 26 0 13
++6 13
+-4 13 0 13 0 0 12 0 0 12
++4 13
++23 13
+cfn=(48)
+calls=13 1999 
+* 52 13
+* 3 0 0 1 0 0 1
+cfn=(48)
+calls=3 1999 
+* 12 3 0 1 0 0 1
+* 80 128 0 1 0 0 1
+cfn=(33)
+calls=16 +4 
+* 64 64 0 1 0 0 1
+-2 9 0 0 1 0 0 1
+cfn=(34) sysmalloc
+calls=3 2542 
+* 504 133 78 33 14 13 33 8 8
+* 2
++1 2
++1 4
+cfn=(33)
+calls=2 * 
+* 28 26 0 4 0 0 4
+
+fn=(34)
+2542 15 3 6 2 2 3 2 1 1
++20 6 3
+-20 27 3 21 0 2 2 0 1 1
++20 3 3
++11 3
++1 12 3 0 1 3 0 1 1
+-11 3 0 5
++37 2 1
++1 2 1
++1 1
++9 8 0 0 1 0 0 1
++6 3
++3 4
+2958 26 22 0 1 0 0 1
+2575 6 4 0 1 0 0 1
++4 10 2 0 1 0 0 1
++9 8
+cfn=(36)
+calls=2 2414 
+* 218 38 30 12 2 6 12 1 5
++1 4
++92 1 0 0 1 0 0 1
++8 1 1
+-8 1 1 0 0 1 0 0 1
++9 1
++13 1 1
+-22 2
++9 2
++13 1
++8 5 0 1 1 0 0 1
++8 2
++2 3 0 1 1 0 0 1
+cfi=(33)
+cfn=(142)
+calls=1 26 
+* 44 12 8 7 3 1 7 2
+* 1
++1 2 1
+2022 6 1
+2604 2 0 0 1 0 0 1
+cfn=(35) sysmalloc'2
+calls=1 2758 
+* 50 20 6 3 1 1 3 1 1
+4403 1
++1 1
++1 2
+cfn=(33)
+calls=1 * 
+* 14 13
+
+fn=(35)
+2935 3 1 0 1 1 0 1 1
++1 1 0 1
++5 2 1
++3 2
++5 1
+-2 1
++2 1
+-3 1
++3 1
++1 1
++2 1 2
+-3 1
+-1 1 0 1
++1 2 0 1
++3 2 2
+-2 1 0 1 0 0 1 0 0 1
++8 13 11
+2758 3 1 0 1 0 0 1
++2 1
++6 2
+-6 3 1 1 1 0 0 1
++6 1
++1 1
+2940 1 1
+2767 3 0 1
+cfn=(35)
+calls=1 2935 
+* 35 17 4 1 1 1 1 1 1
+
+fn=(136) _int_free
+4417 22212 2468 14808 1 5 5 1
++10 2468 2468
+-10 7404 2468 2468 0 4 1
++10 4936 0 4936
++6 9872 0 4936 1 0 0 1
++1 4936
++4 9872
++8 24680 4936 0 1 0 0 1
+-1 2468
++10 2468
+-9 2468 2468 0 0 3
+-1 2468
++1 4936
++9 2460
+-6 2460
++6 4920 4920
++9 2460 2460
+-9 4920 0 0 1 0 0 1
++20 9840 2460
+1804 8
+4489 24 8
+4698 98 91
+4565 8
++3 16
++3 16 0 8
+-3 24 8 0 0 4
++3 16 0 0 1 0 0 1
++7 8 8 0 0 4
+-4 8
++4 16
++3 16 8 0 0 4
++5 16 8 0 0 1
++3 8
++1 16
++1 24 8 0 0 4
+2006 16 8 0 1 0 0 1
+4597 16 8
++1 6 6
++2 6
+-1 6
++2 24 6 0 0 4
++2 12
+cfn=(140)
+calls=6 1620 
+* 198 78 36 3 3 2 3
++3 24 8
++2 14 7 0 1 1 0 1
++3 7
++4 21 7 7
++9 7 7
+-1 7
++2 21 7 0 0 1
++3 7 0 14
++9 7
+-8 14
++2 7 0 14
++3 7 0 7 1 0 0 1
++1 7 0 7
++2 7 0 7
++1 7 0 7
++30 21
++1 6 2
++3 8
+3175 2460 0 0 1 0 0 1
++4 2460
+-2 4920 2460 0 0 5 0 0 4
+-2 2460 0 4920
++3 2460 0 2460
++1 2460 0 2460
+4478 2460 0 0 1 0 0 1
+cfn=(137)
+calls=2460 4698 
+* 34440 31980 0 2 0 0 2
+4688 14 7 0 1 0 0 1
+-39 1 0 0 1 0 0 1
++1 2 0 1
++1 2 0 1
+cfn=(137)
+calls=1 +17 
+* 191 67 30 4 5 2 4
+-68 24 8 0 1 5 0 1
+-2 16
++93 2 2 0 1 0 0 1
++1 4
+-1 10 4 0 0 2
+3388 2461 0 2461
++1 12305 17227
+
+fn=(137)
+4698 34454 31993 0 2 0 0 2
+-30 3
++1 3 1
++3 4
++16 2 1
+-14 1 1
++1 2
+-1 5 2 0 0 1
++2 2 1
+cfn=(188)
+calls=1 2980 
+* 171 62 30 4 4 2 4
+
+fn=(132) free
+fi=(32) /usr/include/c++/12/bits/alloc_traits.h
+496 12
+cob=(1) /work/native/build/sort-profile-linux
+cfi=(18) /usr/include/c++/12/bits/vector.tcc
+cfn=(113) void std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> >::_M_realloc_insert<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region>(__gnu_cxx::__normal_iterator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region*, std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> > >, rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region&&)'2
+calls=12 +22 
+* 108 132 36 0 4 2
+fi=(6) /work/native/include/rnis_sort.hpp
+64 2 1
+fi=(8) /usr/include/c++/12/bits/stl_vector.h
+1320 1
+fi=(6)
+64 1 1
+fi=(8)
+1320 1 0 1
+fi=(6)
+64 3 1 1
++3 1
++2 2 0 1
++1 2
+fi=(16) /usr/include/c++/12/bits/stl_iterator.h
+1073 1 1
++71 3 0 2
+-71 1 1 0 0 1
++71 3 0 1
+fi=(6)
+20 1 1 0 0 1
+fi=(17) /usr/include/c++/12/bits/stl_algo.h
+3319 3
+fi=(16)
+1107 1
+fi=(17)
+3319 2
+fi=(6)
+20 1 1
+fi=(16)
+1107 1
+fi=(17)
+3323 4
++14 2
+fi=(16)
+1107 1
+fi=(17)
+3340 3
+cob=(1)
+cfi=(6)
+cfn=(19) rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)'2
+calls=1 20 
+* 1484014 424365 308221 58 3348 15 58 45 1
+fi=(7) /usr/include/c++/12/bits/basic_string.h
+285 1 1 0 0 1
+-51 1 1
++51 2 0 0 1 0 0 1
+fi=(6)
+63 3 1
+fe=(10)
+3350 13 0 0 1 0 0 1
+-4 39 0 52 0 0 4
++9 26
+-9 13 0 26
++12 13
++2 13
+-5 13 13 0 0 3
+-9 13 0 13
++12 39 26 0 0 9 0 0 2
+-3 13
++7 26 13 0 1 2 0 1
++17 65 26 0 1 5 0 1
++3 39 13
+fi=(15)
+162 52 0 0 1 0 0 1
+cfi=(10)
+cfn=(133) free'2
+calls=13 3385 
+* 1641 556 280 18 42 8 18 4
+fe=(10)
+
+fn=(133)
+fi=(6)
+64 5254 2627 0 0 914
+fi=(8)
+1320 2627
+fi=(6)
+64 2627 2627
+fi=(8)
+1320 2627 0 2627
+fi=(6)
+64 7881 2627 2627
++3 2627
++2 5254 0 2627
++1 5254
+fi=(16)
+1073 2627 2627
++71 7881 0 5254
+-71 2627 2627
++71 7881 0 2627
+fi=(6)
+20 2627 2627 0 0 1358
+fi=(17)
+3319 7881
+fi=(16)
+1107 2627
+fi=(17)
+3319 5254
+fi=(6)
+20 2627 2627 0 0 691
+fi=(16)
+1107 2627
+fi=(17)
+3323 10508
++14 5254
+fi=(16)
+1107 824
+fi=(17)
+3340 2282
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=634 20 
+* 467426460 133663373 97101120 5706 1046505 1268 5706
+* 85
+fi=(16)
+1107 340
+fi=(17)
+3337 170
++3 93
+fi=(6)
+20 396 396 0 0 93
+fi=(17)
+3349 509
+fi=(16)
+1107 452
+fi=(17)
+3337 226
+fi=(6)
+75 3940
++4 1809 1809
+fi=(41) /usr/include/c++/12/bits/char_traits.h
+354 1809 0 1809
+fi=(7)
+204 1809 1809
++25 1809 0 3618
+fi=(6)
+79 7236 3618
++2 12663 7236
+fi=(7)
+285 2454 2454
+-51 2454 2454
++51 4908
+fi=(6)
+63 7884 2628
+fi=(8)
+386 1
+-19 1 1
+fi=(9) /usr/include/c++/12/bits/new_allocator.h
+158 3
+cob=(2)
+cfi=(3)
+cfn=(125) operator delete(void*, unsigned long)'2
+calls=1 0 
+* 487 158 75 9 15 2 9
+* 4 1
+fi=(8)
+730 1 1
+386 1
+-19 1 1
+fi=(9)
+158 2
+cob=(2)
+cfi=(3)
+cfn=(125)
+calls=1 0 
+* 111 41 17 4 2 0 4
+* 4 1
+fi=(6)
+-31 8 13 0 0 1
+-33 2454
+-74 23 23 0 0 7
+fi=(17)
+3342 46
++2 46
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=5 75 
+* 3925956 1122669 815567 45 8788 10 45
+fi=(8)
+378 10
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=5 75 
+* 2093857 598836 434831 45 4702 10 45
+fi=(7)
+1647 12663 1809
+cob=(2)
+cfi=(3)
+cfn=(151) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_replace(unsigned long, unsigned long, char const*, unsigned long)'2
+calls=1809 0 
+* 1345927793 384877710 279612389 16284 3011589 3618 16284
+* 7236 1809
+fe=(10)
+3350 2456
+-4 7368 0 9824
++9 4912
+-9 2456 0 4912
++12 2456
++2 2456
+-5 2456 2456
+-9 2456 0 2456
++12 7368 4912
+-3 2456
++7 4912 2456 0 0 2
++4 4 1
++2 5 1
++7 2
+cfn=(190) munmap_chunk
+calls=1 3038 
+* 54 13 7 3 0 0 3
++13 1 0 1
++1 5 7
+-10 12275 4910
++3 7365 2455
+fi=(15)
+162 2455
+fe=(10)
+3385 7404
+cfn=(136)
+calls=2468 4417 
+* 198205 76686 39588 23 55 10 23 4
++3 7 0 7
++1 35 49
+fi=(15)
+162 7365
+cfi=(10)
+cfn=(133)
+calls=2455 3385 
+* 204010 76179 39315 5 13 2 5
+fe=(10)
+3370 2 0 1 1 0 0 1
++1 3 0 1
+cfn=(133)
+calls=1 +4 
+* 62 20 8 3 0 0 3
+
+fn=(30) malloc
+3281 7410 0 9880 1 0 5 1 0 1
++7 4940
+-7 4940 0 4940
++7 2470 2470 0 0 6 0 0 1
+-7 2470 0 4940
++7 2470
+1338 2470
++10 9880 2470
+3300 7410 2470 0 1 6 0 1 1
+1357 2470
+3300 2470
+-2 7410
++2 2470 2470 0 0 6 0 0 1
+-2 4940
++2 2470
++3 9880 2470 0 0 6 0 0 1
++10 51 17 0 1 6 0 1 1
++28 14718 19624
+-37 4920 0 0 1 0 0 1
++1 4920 2460 0 0 4 0 0 2
+3187 4906 2453
++1 4906
++2 2453 2453
+1473 2453
+3191 2453
+-1 2453
+1473 2453 2453 0 1 0 0 1
+3190 2453 0 2453
++1 2453 0 2453
++1 2453 0 2453
+1473 2453
+3315 68 0 0 1 0 0 1
+cfn=(32)
+calls=17 3766 
+* 3833 869 421 69 65 37 69 26 22
+0 68 51
+
+fn=(190)
+3038 1 0 2
++1 2 1
+-1 1
++2 1 1
+-2 2 0 3
++1 1 1
++3 1 0 0 1 0 0 1
++3 2 1
++7 1
+-8 1
++9 1
+-8 1
++1 1
++7 1
+-1 1
++1 1
+-1 1
++1 2
++3 5 0 0 1 0 0 1
+cfi=(12)
+cfn=(40)
+calls=1 0 
+* 6 2 1
++1 3
+cfi=(12)
+cfn=(44)
+calls=1 0 
+* 6 2 1
++6 1 1
+-1 2
++1 2 4
+-1 1
+cfi=(39)
+cfn=(192)
+calls=1 120 
+* 6 0 0 1 0 0 1
+
+fl=(33)
+fn=(142)
+26 12 4 0 1 0 0 1
+-1 8 0 8 1 0 0 1
++4 4
+cfi=(34)
+cfn=(144)
+calls=4 +8 
+* 108 34 22 5 6 2 5 2
++1 8
++4 8 8
+
+fl=(4) ./string/../sysdeps/aarch64/multiarch/strlen_asimd.S
+fn=(8) __strlen_asimd
+89 4 0 0 1 0 0 1
++2 4
++1 4
++1 4
++3 4 8 0 0 2 0 0 2
++1 4
++10 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++4 4
++1 4
++1 4 0 0 1 0 0 1
++1 4
++1 4
++1 4
++1 4
+
+fl=(11)
+fn=(38)
+50 4 0 0 1 0 0 1
++8 14 0 0 1 0 0 1
++2 2
+
+fl=(14)
+fn=(54) __GI_memmove
+127 10 20 0 1 0 0 1
++1 10 20
++1 10
++1 10
++1 9 0 18
++1 9 0 18
++1 9
++5 1 2
++1 1
++1 1
++4 1 0 2 0 0 1 0 0 1
++1 1 0 2
++1 1 0 2
++1 1
++8 11 11 0 1 2 0 1 1
++1 11
++1 11
++1 11
++1 11
++1 11 22 0 0 2
++1 11 0 11 0 0 4 0 0 3
++1 11 22 0 0 2 0 0 1
++1 11
++1 11
++2 6511 0 13022 1 0 604 1 0 604
++1 6511 13022 0 0 1148
++1 6511 0 13022 0 0 5907 0 0 3409
++1 6511 13022 0 0 4988 0 0 2498
++1 6511
++1 6511
++1 6511
++1 6511
++4 11 22 0 0 1
++1 11 0 22 0 0 4 0 0 4
++1 11 22 0 0 3 0 0 1
++1 11 0 22 0 0 7 0 0 6
++1 11 0 22 0 0 1
++1 11 0 22 0 0 2 0 0 1
++1 11
++6 3999 0 0 1 0 0 1
++5 3999
++1 3999
++1 3999
++1 3999
++1 3988
++1 3988
++3 3978
++1 3978
++1 3978 3978
++1 3978 3978
++1 3978 0 3978
++1 3978 0 3978
++1 3978
++4 11
++1 11
++1 11 0 0 1 0 0 1
++1 11
+
+fn=(56)
+72 2454 0 0 1 0 0 1
++5 2454
++1 2454
++1 2454
++1 2454
++1 2454
++1 2454
++3 2454
++1 2454
++9 2454
++1 2454 2454 0 0 1
++1 2454 2454 0 1 0 0 1
++1 2454 0 2454
++1 2454 0 2454
++1 2454
+
+ob=(2)
+fl=(3)
+fn=(150)
+fi=(7)
+1648 1
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=1 90 
+* 1482252 423786 307986 41 3255 2 41 3
+fe=(3)
+0 26 2 12 3 0 0 3
+cfn=(151)
+calls=1 0 
+0 817 284 122 10 43 1 10 25 1
+
+fn=(151)
+fi=(7)
+1648 2453
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=2453 90 
+* 1819168631 520211328 377922703 22080 4071422 4906 22080
+fe=(3)
+0 103044 4906 29436 2 0 0 2
+cob=(3)
+cfi=(14)
+cfn=(56)
+calls=2453 72 
+0 36795 4906 4906
+cob=(5)
+cfi=(20)
+cfn=(81)
+calls=1 38 
+0 779 269 118 6 41 1 6 23 1
+0 36815 34357 4910 2 2 0 2 2
+0 4906
+cfn=(151)
+calls=2453 0 
+0 117744 39248 9812
+
+fn=(26) operator new(unsigned long)
+fi=(9)
+137 1
+fi=(8)
+395 1 1
++2 1
+-1 1 0 2
++1 1 0 1
+fi=(16)
+1073 1 2
+fi=(13) /usr/include/c++/12/bits/stl_algobase.h
+429 1
++1 2
++1 3
+cfi=(3)
+cfn=(27) operator new(unsigned long)'2
+calls=1 0 
+* 2952777 593352 419071 201 32376 18184 201 146 6287
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=1 189 
+* 20010 10001 10001 4 2501 2500 4 2501 2500
+* 20 3 9 2 3 3 2 1 1
+fe=(3)
+0 7 0 3 1 0 0 1
+cob=(3)
+cfi=(10)
+cfn=(30)
+calls=1 3281 
+0 343 84 46 40 14 8 40 14 8
+0 4 1 0 1 1 0 1 1
+
+fn=(27)
+fi=(19) /usr/include/c++/12/bits/stl_uninitialized.h
+1104 1 2
+fi=(18)
+655 1
+fi=(42) /usr/include/c++/12/bits/stl_construct.h
+119 1 0 1
+fi=(13)
+1114 1 0 0 1 0 0 1
+fi=(9)
+137 1
+fi=(18)
+695 1
+fi=(42)
+119 1 0 1
+fi=(19)
+1104 1
+fi=(13)
++10 1
+fi=(19)
+662 1
+fi=(13)
+1119 1
+910 2 2 2
+-1 2
++1 19996 19996 19996 0 0 2500 0 0 2500
+-1 19996
+fi=(19)
+1105 2
+fi=(8)
+386 1
+fi=(18)
+695 1 1 0 0 1
+-1 2 0 2 1 0 1 1
++1 1 0 1
++3 2 4 0 0 1
+-3 1 2
++3 2 2
+fi=(9)
+137 12
+fi=(18)
+517 24
+cob=(1)
+cfi=(9)
+cfn=(119) void std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> >::_M_realloc_insert<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region>(__gnu_cxx::__normal_iterator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region*, std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> > >, rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region&&)'2
+calls=12 175 
+* 14833 6976 6567 28 1220 1552 28 8 1541
+fi=(7)
+1647 2
+fi=(13)
+431 2 2
+fi=(7)
+1647 1 0 2
+fi=(8)
++41 1 0 0 1 0 0 1
+fi=(7)
+204 1
+fi=(13)
+431 3 1 3
+fi=(7)
+204 1 0 1
+fi=(6)
+62 1 0 1 0 0 1 0 0 1
+fi=(8)
+1687 1 0 1
++1 1 0 1
+fi=(16)
+1072 1
+fi=(6)
+64 2 1
+fi=(8)
+1320 1
+fi=(6)
+64 1 1
+fi=(8)
+1320 1 0 1
+fi=(6)
+64 3 1 1 1 0 0 1
++3 1
++2 2 0 1
++1 2
+fi=(16)
+1073 1 1
++71 3 0 2
+-71 1 1
++71 3 0 1 1 0 0 1
+fi=(6)
+20 1 1 0 0 1
+fi=(17)
+3319 3
+fi=(16)
+1107 1
+fi=(17)
+3319 2
+fi=(6)
+20 1 1
+fi=(16)
+1107 1
+fi=(17)
+3323 4
++14 2 0 0 1 0 0 1
+fi=(16)
+1107 1
+fi=(17)
+3340 2482
+fi=(16)
+1107 9920
+fi=(17)
+3337 4960
++3 14994
+fi=(6)
+20 9998 9998 0 1 2500 0 1
+fi=(17)
+3349 12517
+fi=(16)
+1107 10076
+fi=(17)
+3337 5038
+fi=(6)
+75 2
++4 1 1 0 0 1
+fi=(41)
+354 1 0 1 0 0 1
+fi=(7)
+204 1 1
++25 1 0 2 1 0 0 1
+fi=(6)
+79 4 2 0 0 1
++2 7 4 0 0 1
++5 7 4 0 1 0 0 1
+fi=(13)
+235 2
+922 1
+fi=(9)
+137 1
+fi=(13)
+922 2
+cob=(1)
+cfi=(18)
+cfn=(112) void std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> >::_M_realloc_insert<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region>(__gnu_cxx::__normal_iterator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region*, std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> > >, rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region&&)
+calls=1 439 
+* 1654059 462615 333711 115 5889 2575 115 69 2527
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=1 189 
+* 20010 10001 10001 0 2490 2501
+cob=(6)
+cfi=(31)
+cfn=(108)
+calls=19999 0 
+* 679966
+cob=(5)
+cfi=(20)
+cfn=(80)
+calls=2 38 
+* 7686 476 5204 54 111 1277 54 72 1256
+* 480132 90034 50021 11 21338 9310 11 2
+236 2 0 0 1 0 0 1
+cob=(1)
+cfi=(6)
+cfn=(19)
+calls=1 85 
+* 2882496 583279 419025 187 29861 18178 187 144 6286
+fe=(3)
+0 17283 0 7407 0 0 4
+cob=(3)
+cfi=(10)
+cfn=(30)
+calls=2469 3281 
+0 136694 42646 27494 35 85 34 35 19 15
+0 19688 9828 0 0 7
+0 4908 4908
+
+fn=(4) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const
+fi=(1) /work/native/sort_bench.cpp
+63 15 6 4 1 2 0 1 2
+cob=(1)
+cfi=(6)
+cfn=(14) rnis_sorting::run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config, rnis_sorting::Metrics*)
+calls=1 165 
+* 2973505 603513 429185 258 34899 20701 258 2665 8802
+fe=(3)
+-63 8 0 6 2 0 2 2 0 2
+cob=(3)
+cfi=(5)
+cfn=(12)
+calls=1 46 
+0 21 4 0 3 0 0 3
+cob=(3)
+cfi=(4)
+cfn=(8)
+calls=1 89 
+0 21 2 0 2 1 0 2 1
+0 21 10 0 3 4 0 3 4
+
+fn=(5) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const'2
+fi=(6)
+166 1
+fi=(7)
+3601 3 0 0 1 0 0 1
+cfi=(3)
+cfn=(5)
+calls=1 0 
+* 2973396 603495 429163 255 34898 20698 255 2664 8799
+* 4 1
+fi=(6)
+166 1
+fi=(7)
+3601 3
+cfi=(3)
+cfn=(5)
+calls=1 0 
+* 2973310 603478 429157 255 34898 20698 255 2664 8799
+* 4 1
+* 2
+fi=(6)
+168 4
+fi=(7)
+3601 1 0 1
+fi=(6)
+168 1
+cob=(1)
+cfn=(18) rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)
+calls=1 50 
+* 2973224 603462 429150 255 34898 20698 255 2664 8799
+fe=(3)
+0 24 0 18 0 0 1 0 0 1
+cob=(3)
+cfi=(5)
+cfn=(12)
+calls=3 46 
+0 60 12
+cob=(3)
+cfi=(4)
+cfn=(8)
+calls=3 89 
+0 63 6 0 0 1 0 0 1
+0 79 30
+
+fn=(124) operator delete(void*, unsigned long)
+0 13 0 0 1 0 0 1
+cfn=(128) operator delete(void*)
+calls=13 0 
+0 1486264 425167 308634 82 3421 29 82 52 1
+0 52 13 0 1 5 0 1 1
+
+fn=(125)
+0 2456
+cfn=(129) operator delete(void*)'2
+calls=2456 0 
+0 1819833470 520403085 378041705 22102 4074680 4910 22102
+0 9824 2456
+
+fn=(162) operator new(unsigned long, std::nothrow_t const&)
+fi=(37) /usr/include/c++/12/bits/stl_tempbuf.h
+110 1
++2 1
+fi=(17)
+5001 7 1
+cob=(1)
+cfi=(16)
+cfn=(166) void std::__stable_sort_adaptive<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>) [clone .constprop.0]
+calls=1 1333 
+* 1481552 423679 307918 30 3242 2 30
+fe=(3)
+0 3 0 2 1 0 0 1
+cfn=(27)
+calls=1 0 
+0 660 98 66 5 10 0 5
+0 4 1 0 1 1 0 1 1
+
+fn=(163) operator new(unsigned long, std::nothrow_t const&)'2
+fi=(37)
+110 2453
++2 2453
+fi=(17)
+5001 17171 2453
+cob=(1)
+cfi=(16)
+cfn=(167) void std::__stable_sort_adaptive<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>) [clone .constprop.0]'2
+calls=2453 1333 
+* 1007211414 288021420 209267782 12332 2254589 2740 12332
+fi=(37)
+74 3249
+cfi=(3)
+cfn=(125)
+calls=1083 -74 
+* 811677353 232110329 168615673 9747 1816833 2166 9747
+* 4332 1083
+fe=(3)
+-74 7359 0 4906
+cfn=(27)
+calls=2453 0 
+0 174163 56419 34342 1 0 0 1
+0 9812 2453
+
+fn=(128)
+0 13
+cob=(3)
+cfi=(10)
+cfn=(132)
+calls=13 3350 
+0 1486199 425154 308634 81 3416 29 81 51 1
+0 52 13 0 1 5 0 1 1
+
+fn=(129)
+0 2456
+cob=(3)
+cfi=(10)
+cfn=(133)
+calls=2456 3350 
+0 1819821190 520400629 378041705 22102 4074680 4910 22102
+0 9824 2456
+
+ob=(1)
+fl=(16)
+fn=(166)
+1333 1 0 0 1 0 0 1
+fi=(17)
+2709 1 0 2
+fe=(16)
+1333 1
+fi=(17)
+2709 1
++5 1
+-5 2 0 2
++5 1
+-5 2 0 2
++5 1
+-5 4 0 3 1 0 0 1
+fe=(16)
+1144 1
+fi=(17)
+2709 1
+fe=(16)
+1144 1
+fi=(17)
+2716 2
++9 3 0 0 2 0 0 2
+cfn=(170) void std::__merge_sort_with_buffer<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>) [clone .constprop.0]
+calls=1 -43 
+* 122 47 40 6 0 0 6
+2390 1 0 2 1 0 0 1
++7 1
+-7 8 0 6 1 0 0 1
++7 3
+fi=(13)
+742 4 0 2 1 0 0 1
+fi=(17)
+2403 3
+fi=(13)
+430 2 0 0 1 0 0 1
++1 3
+cfi=(6)
+cfn=(174) rnis_sorting::less(rnis_sorting::Record const&, rnis_sorting::Record const&)
+calls=1 20 
+* 17 14 2 4 0 0 4
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=1 189 
+* 14 2 2
+* 15 1 0 0 1
+fi=(37)
+74 3
+cob=(2)
+cfi=(3)
+cfn=(125)
+calls=1 -74 
+* 1481329 423614 307855 12 3241 2 12
+* 4 1
+fe=(16)
+
+fn=(167)
+1333 2453
+fi=(17)
+2709 2453 0 4906
+fe=(16)
+1333 2453
+fi=(17)
+2709 2453
++5 2453
+-5 4906 0 4906
++5 2453
+-5 4906 0 4906
++5 2453
+-5 9812 0 7359
+fe=(16)
+1144 2453
+fi=(17)
+2709 2453
+fe=(16)
+1144 2453
+fi=(17)
+2716 4906
+fe=(16)
+1333 2454
+fi=(17)
+2729 7362
++5 2454 4908
+-5 2454
++5 2454 2454
+-5 7362
++5 2454 4908
+-5 2454
++5 4908 9816
+-5 2454
+-4 7359
+cfn=(170)
+calls=2453 -43 
+* 165748 63151 61842
++1 8170
+cfn=(170)
+calls=1634 -44 
+* 53922 22876 27778
+* 1634
+cfi=(16)
+cfn=(167)
+calls=1634 1333 
+* 24510 14706
+2390 2453 0 4906
++7 2453
+-7 19624 0 14718
++7 9159 0 3600
+fi=(13)
+430 7200
++1 7200 0 0 1 0 0 1
+cfi=(6)
+cfn=(174)
+calls=1800 20 
+* 42224 26340 4170 1 0 0 1
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=1800 189 
+* 25200 3616 3616
+* 23400 1800
+742 2612 0 1306
+fi=(17)
+2403 1959
+fi=(13)
+430 1306
++1 1959
+cfi=(6)
+cfn=(174)
+calls=653 20 
+* 19771 10954 2212
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=653 189 
+* 9142 1306 1306
+* 9795 653
+fi=(37)
+74 4110
+cob=(2)
+cfi=(3)
+cfn=(125)
+calls=1370 -74 
+* 1006686470 287871399 209118085 12330 2254589 2740 12330
+* 5480 1370
+fe=(16)
+-74 4332 1083
+fi=(2) ???
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=1083 189 
+0 15162 2166 2166
+fe=(16)
+
+fl=(8)
+fn=(20) rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)
+1904 3
+fi=(9)
+137 4 0 1 0 0 1
+cob=(2)
+cfi=(3)
+cfn=(27)
+calls=1 0 
+* 2842059 563173 398963 180 29839 15666 180 144 3784
+* 4 1 0 0 1
+fe=(8)
+
+fl=(18)
+fn=(66) std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> >::_M_default_append(unsigned long)
+629 1 0 0 1 0 0 1
+-3 1 0 2 0 0 1
++9 1
+-9 5 0 4
+fi=(8)
+988 1 2
+fe=(18)
+633 1 1
+fi=(8)
+988 1
+fe=(18)
+633 1
+fi=(8)
+988 1
+fe=(18)
+635 1
++3 2
+fi=(8)
+1891 2 0 3 1 0 1 1
++2 2
++3 1
+fi=(13)
+259 2
+fi=(8)
+1897 2 0 0 1 0 0 1
+fi=(9)
+137 2
+cfn=(70) std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> >::_M_default_append(unsigned long)
+calls=1 * 
+* 40379 20095 20052 2 18 2509 2 0 2502
+fi=(8)
+1011 1
+cfn=(20)
+calls=1 1904 
+* 2842070 563174 398964 180 29840 15667 180 144 3784
+fe=(18)
+
+fn=(112)
+439 1 0 2 1 0 1 1
+fi=(8)
+988 2
+fe=(18)
+439 7 2 8 0 0 1
+fi=(8)
+1893 1
+fe=(18)
+439 1 0 1
+fi=(8)
+1893 1 0 0 1 0 0 1
+988 3
+1893 2
+fi=(13)
+259 4
+fi=(16)
+1333 1
+fi=(8)
+1897 2
+378 1
+1897 2 0 0 1 0 0 1
+fi=(9)
+137 3
+cfn=(118) void std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> >::_M_realloc_insert<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region>(__gnu_cxx::__normal_iterator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region*, std::vector<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region, std::allocator<rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region> > >, rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)::Region&&)
+calls=1 * 
+* 400 113 59 18 20 5 18 6 1
+fi=(16)
+1073 2 1
+cfi=(6)
+cfn=(19)
+calls=1 118 
+* 1653626 462499 333641 94 5869 2568 94 63 2526
+fe=(18)
+
+fn=(113)
+439 11 0 22 0 0 1
+fi=(8)
+988 22
+fe=(18)
+439 77 22 88 0 0 1
+fi=(8)
+1893 11
+fe=(18)
+439 11 0 11
+fi=(8)
+1893 11
+988 33
+1893 22
+fi=(13)
+259 44
+fi=(16)
+1333 11
+fi=(8)
+1897 22
+378 11
+fe=(18)
+518 24 36 0 0 4
+-2 12 0 24 0 0 2
++1 12 0 12
++1 60 96
+fi=(8)
+1897 22
+fi=(9)
+137 33
+cfn=(118)
+calls=11 * 
+* 17519 7555 6898 34 1247 1570 34 18 1552
+fi=(16)
+1073 22 11
+cfi=(6)
+cfn=(19)
+calls=11 118 
+* 17900153 5020115 3624642 902 60844 23592 902 586 23163
+fe=(18)
+
+fl=(38) /usr/include/c++/12/bits/predefined_ops.h
+fn=(176) void std::__insertion_sort<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)
+fi=(17)
+1791 3 6
+fi=(16)
+1121 3
+fi=(17)
+1791 3 0 6
+fe=(38)
+240 9
+cfi=(6)
+cfn=(175) rnis_sorting::less(rnis_sorting::Record const&, rnis_sorting::Record const&)'2
+calls=3 20 
+* 15 6
+* 1761
+cfi=(6)
+cfn=(175)
+calls=13 20 
+* 65 26
+cfi=(6)
+cfn=(174)
+calls=574 20 
+* 2870 1148
+fi=(17)
+1789 1180 0 0 1 0 0 1
++6 1761 1174 1174
+cfn=(173) void std::__insertion_sort<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)'2
+calls=587 +12 
+* 5998 6039 88
+fe=(38)
+
+fn=(177) void std::__insertion_sort<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)'2
+fi=(17)
+1791 4 8
+fi=(16)
+1121 4
+fi=(17)
+1791 4 0 8
+fe=(38)
+240 12
+cfi=(6)
+cfn=(174)
+calls=4 20 
+* 20 8
+* 39
+cfi=(6)
+cfn=(174)
+calls=13 20 
+* 65 26
+fi=(17)
+1789 34
++6 39 26 26
+cfn=(173)
+calls=13 +12 
+* 117 130
+fe=(38)
+
+fn=(184) void std::__merge_adaptive<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, long, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)
+158 44
+fi=(16)
+1121 22
+fe=(38)
+158 22
+cfi=(6)
+cfn=(175)
+calls=22 20 
+* 110 44
+fi=(17)
+2328 44
++2 64 64 64
++1 64
+fi=(16)
+1121 24
+fe=(38)
+158 48
+fi=(16)
+1121 24
+fe=(38)
+158 24
+cfi=(6)
+cfn=(175)
+calls=24 20 
+* 120 48
+fi=(17)
+2328 48
++12 28 28 28
++1 28
+-8 8
+fi=(13)
+741 16
+fi=(17)
+2445 84 140
+fi=(13)
+740 8
++2 32 16
+cfi=(17)
+cfn=(179) void std::__merge_adaptive<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, long, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)'2
+calls=8 2445 
+* 40 64
+fe=(38)
+
+fl=(17)
+fn=(172) void std::__insertion_sort<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)
+2726 4100
+cfn=(171) void std::__merge_sort_with_buffer<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>) [clone .constprop.0]'2
+calls=820 -44 
+* 37698 15067 15112
+* 631
+cfi=(16)
+cfn=(167)
+calls=631 1333 
+* 9465 5679
+1805 8176 0 0 1 0 0 1
+-3 12264 0 16352
+fi=(16)
+1144 4088
+fe=(17)
+1802 16352 0 16352
++5 10636 0 1640
+fi=(13)
+742 820
+fi=(38)
+158 2460 0 0 1 0 0 1
+cfi=(6)
+cfn=(174)
+calls=820 20 
+* 4100 1640
+fe=(17)
+1809 1640
++3 357 714
+fi=(13)
+741 714
++1 1428
+cfi=(6)
+cfn=(174)
+calls=17 20 
+* 641 308 72
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=357 189 
+* 4998 714 714
+* 4947 3757 714
+fe=(17)
+1820 16340 26144
+-34 1389 926 926 1 0 0 1
+fi=(16)
+1122 463
+cfi=(38)
+cfn=(176)
+calls=463 240 
+* 10677 6597 986 1 0 0 1
+fe=(17)
+
+fn=(173)
+2726 189
+cfi=(16)
+cfn=(167)
+calls=189 1333 
+* 2835 1701
+1805 1640
+-3 2460 0 3280
+fi=(16)
+1144 820
+fe=(17)
+1802 3280 0 3280
++5 2207 0 378
+fi=(13)
+742 189
+fi=(38)
+158 567
+cfi=(6)
+cfn=(174)
+calls=189 20 
+* 945 378
+* 60
+cfi=(6)
+cfn=(174)
+calls=20 20 
+* 100 40
+fe=(17)
+1809 456
++3 91 182
+fi=(13)
+741 182
++1 364
+cfi=(6)
+cfn=(174)
+calls=2 20 
+* 79 40 10
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=91 189 
+* 1274 182 182
+* 1268 981 182
+fe=(17)
+1807 2380 1160
++13 6055 9688
+-34 411 274 274
+fi=(16)
+1122 137
+cfi=(38)
+cfn=(177)
+calls=13 240 
+* 338 198 34
+cfi=(38)
+cfn=(176)
+calls=124 240 
+* 2991 1802 282
+fe=(17)
+
+fn=(178) void std::__merge_adaptive<__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, rnis_sorting::Record*, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)> >(__gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, __gnu_cxx::__normal_iterator<rnis_sorting::Record*, std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > >, long, long, rnis_sorting::Record*, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(rnis_sorting::Record const&, rnis_sorting::Record const&)>)
+fi=(38)
+158 2028
+fe=(17)
+2287 2028
+fi=(38)
+158 285
+cfi=(6)
+cfn=(175)
+calls=285 20 
+* 1425 570
+fe=(17)
+2289 4170
++2 2028 2028 2028
+-4 2028 0 0 1 0 0 1
+2445 5502 9170
+2296 2142 2142 2142
+-9 2142
+fi=(38)
+158 308
+fe=(17)
+2287 308
++14 1766
+fi=(13)
+431 2649 1766
+fe=(17)
+2445 3532 7064
+fi=(13)
+742 883
+fe=(17)
+2328 1308 0 0 1 0 0 1
++2 1198 1198 1198
++1 1198
+fi=(16)
+1121 407
+fi=(38)
+158 814
+fi=(16)
+1121 407
+fi=(38)
+158 407
+cfi=(6)
+cfn=(175)
+calls=407 20 
+* 2035 814
+fe=(17)
+2328 814
++12 924 924 924
++1 924 0 0 1 0 0 1
++2 44
+cfi=(38)
+cfn=(184)
+calls=22 158 
+* 902 404 92
+-10 192
+fi=(13)
+741 384
+fe=(17)
+2445 2640 4400 0 2 0 0 2
+fi=(13)
+740 192
++2 768 384
+cfi=(17)
+cfn=(179)
+calls=192 2445 
+* 960 1536
+fe=(17)
+
+fn=(179)
+2445 800 1600
+fi=(13)
+742 200
+fe=(17)
+
+fn=(170)
+2682 4088 0 8176 1 0 0 1
+fi=(16)
+1333 4088
+fe=(17)
+2682 8176 0 8176
++8 4088
+-8 12264 0 16352
+fi=(16)
+1333 4088 0 4088
+fe=(17)
+2670 8176
++34 4088 8176 0 1 0 0 1
+-29 4088
++29 8176 16352
+-29 4088
+cfn=(172)
+calls=4088 1805 
+* 154384 61546 52868 4 0 0 4
+
+fn=(171)
+2682 820 0 1640
+fi=(16)
+1333 820
+fe=(17)
+2682 1640 0 1640
++8 820
+-8 2460 0 3280
+fi=(16)
+1333 820 0 820
+fe=(17)
+2670 1640
++34 820 1640
+-29 820
++29 1640 3280
+-29 820
+cfn=(173)
+calls=820 1805 
+* 24578 10147 7732
+
+fl=(6)
+fn=(14)
+165 8 0 6 1 0 1 1 0 1
+fi=(7)
+3601 2
+fe=(6)
+165 4 0 4
+fi=(7)
+3601 1
+cob=(2)
+cfi=(3)
+cfn=(5)
+calls=1 0 
+* 2973474 603512 429169 256 34899 20699 256 2665 8800
+* 4 1
+fe=(6)
+
+fn=(174)
+20 20465 8186
+cfi=(17)
+cfn=(173)
+calls=19 1809 
+* 625 310 82
+cfi=(17)
+cfn=(178)
+calls=1800 2289 
+* 33224 22740 4170 1 0 0 1
+cfi=(17)
+cfn=(178)
+calls=654 2328 
+* 16518 9660 2214 4 0 0 4
+
+fn=(175)
+20 3770 1508
+
+fn=(18)
+50 1 0 2 1 0 1 1 0 1
+-23 2
++23 1
+-23 1 1
++23 1 0 2
+fi=(43) /usr/include/c++/12/cmath
+567 1
+fe=(6)
+50 2 0 4 1 0 1 1 0 1
+-23 1
++23 3 0 6 0 0 1 0 0 1
+-23 9 1
++25 2
+fi=(8)
+988 1 2 0 1 0 0 1
+fe=(6)
+54 2 2
+fi=(8)
+988 2
+fe=(6)
+54 2
+fi=(8)
++46 3 1 3
+378 1
+fi=(9)
+120 3 0 0 1 0 0 1
++17 2
+cob=(2)
+cfi=(3)
+cfn=(26)
+calls=1 0 
+* 2973173 603444 429133 249 34895 20695 249 2663 8796
+* 4 1 0 1 1 0 1 1
+fe=(6)
++45 7 10 0 1 2 0 1
+
+fn=(19)
+64 8 4
+fi=(8)
+1320 4
+fe=(6)
+64 4 4
+fi=(8)
+1320 4 0 4
+fe=(6)
+64 12 4 4
++3 4
++2 8 0 4
++1 8
+fi=(16)
+1073 4 4
++71 12 0 8
+-71 4 4
++71 12 0 4
+fe=(6)
+20 4 4 0 0 2
+fi=(17)
+3319 12
+fi=(16)
+1107 4
+fi=(17)
+3319 8
+fe=(6)
+20 4 4 0 0 3
+fi=(16)
+1107 4
+fi=(17)
+3323 16
++14 8
+fe=(6)
+75 902
++4 645 645
+fi=(41)
+354 645 0 645
+fi=(7)
+204 645 645
++25 645 0 1290
+fe=(6)
+79 2580 1290 0 0 1
++2 4515 2580 0 0 1
++4 1
++2 2 2 0 0 1
+fi=(13)
+259 1
+fe=(6)
+87 1
+fi=(13)
+259 2
+fe=(6)
+87 2
++11 3 2 0 1 1 0 1
+-35 12 4
++27 4908 2454 0 1 0 0 1
++1 7362 4908 0 1 0 0 1
+fi=(16)
+1333 7362 4908
+fi=(17)
+4996 7362
+fi=(37)
+108 4908 0 0 1 0 0 1
++2 17178 2454 0 0 1 0 0 1
+cob=(2)
+cfi=(3)
+cfn=(163)
+calls=2453 0 
+* 1819109759 520194157 377922703 22080 4071422 4906 22080
+cob=(2)
+cfi=(3)
+cfn=(162)
+calls=1 0 
+* 1482228 423779 307986 37 3253 2 37 1
+* 9816 2454 0 1 1 0 1 1
+fe=(6)
+-90 635 635 0 1 158 0 1
+fi=(17)
+3342 1270
++2 1380
+cfi=(6)
+cfn=(19)
+calls=246 75 
+* 189238849 54114644 39313489 2262 423405 505 2262 45 1
+fe=(6)
+118 9997
++1 19994
+fi=(8)
+1124 9996
+fe=(6)
+119 19992 19992 0 0 1252
++1 29988
+-1 1 1
++1 3
+fi=(18)
+-6 2630 2630
+fe=(6)
++9 5260 0 7890
+fi=(18)
+-9 5260
+fi=(9)
++61 2619
+fi=(18)
+-56 2619
+fi=(9)
++56 10476 7857 7857 0 0 977 0 0 973
+fi=(18)
+-56 2619 0 2619
+fe=(6)
+-1 29995
+cfi=(9)
+cfn=(22) rnis_sorting::sort(std::vector<rnis_sorting::Record, std::allocator<rnis_sorting::Record> > const&, rnis_sorting::Config const&, rnis_sorting::Metrics*)
+calls=1 +40 
+* 1484251 424431 308256 60 3370 19 60 45 1
+fi=(8)
+378 382
+cfi=(6)
+cfn=(19)
+calls=191 75 
+* 134253335 38389932 27887895 1719 300675 382 1719
+988 2 3 0 0 1
++22 2 0 0 1 0 0 1
++1 3
+cfi=(18)
+cfn=(66)
+calls=1 629 
+* 2882477 583272 419025 185 29858 18178 185 144 6286
+fi=(18)
+123 44
+cfn=(113)
+calls=11 439 
+* 17918035 5027703 3631661 936 62091 25164 936 604 24715
+fi=(7)
+1647 4515 645 0 1 0 0 1
+cob=(2)
+cfi=(3)
+cfn=(151)
+calls=644 0 
+* 473424813 135377772 98349562 5796 1059833 1288 5796
+cob=(5)
+cfi=(20)
+cfn=(80)
+calls=1 38 
+* 1483974 424353 308216 55 3343 15 55 44 1
+* 2585 646 2 1 2 0 1 1
+fe=(6)
+
+fl=(1)
+fn=(0) main
+60 2 0 1 1 0 1 1 0 1
++1 2 0 0 1 0 0 1
+-1 1 1
++1 12 1 7 1 1 3 1 1 3
+fi=(7)
+3601 2
+fe=(1)
+63 1
+fi=(7)
+3601 1 1 0 0 1 0 0 1
+fe=(1)
+61 1 1
+fi=(7)
+3601 1
+cob=(2)
+cfi=(3)
+cfn=(4)
+calls=1 0 
+* 2973591 603535 429195 269 34906 20703 269 2672 8804
+* 4 1 0 1 1 0 1 1
+fe=(1)
+
+fl=(9)
+fn=(22)
+158 3 1 0 1 1 0 1
+cob=(2)
+cfi=(3)
+cfn=(124)
+calls=1 0 
+* 1484244 424429 308256 59 3368 19 59 45 1
+* 4 1 0 0 1
+
+fn=(118)
+137 24 0 0 1 0 0 1
+cob=(2)
+cfi=(3)
+cfn=(27)
+calls=12 0 
+* 17847 7656 6957 51 1265 1575 51 24 1553
+* 48 12 0 0 2
+
+fn=(119)
+175 12 0 0 1 0 0 1
+fi=(18)
+477 12
+fe=(9)
+175 12 24
+fi=(19)
+1104 12
+fe=(9)
+175 12 12
+fi=(18)
+477 12
+fe=(9)
+175 12 0 24 0 0 11 0 0 11
+fi=(19)
+1119 12
+fe=(9)
+175 12 0 12 0 0 2 0 0 2
+fi=(19)
+1105 24
++12 48 0 0 1 0 0 1
+cob=(2)
+cfi=(3)
+cfn=(124)
+calls=12 0 
+* 2085 751 378 25 58 10 25 8
+cob=(3)
+cfi=(14)
+cfn=(54)
+calls=12 189 
+* 12400 6153 6153 1 1155 1529 1 0 1528
+* 168 36 0 0 7
+fe=(9)
+
+fn=(70)
+137 2
+cob=(2)
+cfi=(3)
+cfn=(27)
+calls=1 0 
+* 40373 20094 20052 2 17 2509 2 0 2502
+* 4 1 0 0 1
+
+totals: 2973606 603540 429197 272 34909 20706 272 2675 8807

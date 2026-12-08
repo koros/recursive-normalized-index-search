@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "config": {
+    "n": 10000,
+    "distribution": "duplicates",
+    "seed": 43,
+    "trials": 5,
+    "warmup": 1
+  },
+  "sort_config": {
+    "alpha": 1.0,
+    "max_depth": 32,
+    "min_partition": 32,
+    "max_buckets": 65536,
+    "max_slots": 1000000,
+    "max_items": 1000000
+  },
+  "environment": {
+    "recorded_at_utc": "2026-12-08T12:51:46.879546+00:00",
+    "commit": "31c35f66a14d9c02ac55156c22b985c18fef6506",
+    "dirty": true,
+    "source_sha256": "8dadc7141962ca034fd281f852e9e6767dca544dd31fbc6bafd1dc7e2f82ec57",
+    "python": "3.13.9",
+    "implementation": "C++17",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "python_host_clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    },
+    "native_clock": "std::chrono::steady_clock"
+  },
+  "native_build": {
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "command": [
+      "clang++"
+    ],
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-isysroot",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-isystem",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+    ],
+    "native_source_sha256": "73bb9744323e733fde284de1a9adef635f325be49f0441dc0248ce65b276c11c",
+    "binaries": {
+      "sort_bench": {
+        "path": "/Users/koros/Desktop/SANDBOX/rnis/native/build/sort_bench",
+        "sha256": "3f126415ada20e9f6e08ed7db528a1e24307d56a2b8490cf21d6ab1f989e3d48",
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-DNDEBUG",
+          "-g",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fno-vectorize",
+          "-fno-slp-vectorize",
+          "-isysroot",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "-isystem",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+        ]
+      },
+      "sort_memory": {
+        "path": "/Users/koros/Desktop/SANDBOX/rnis/native/build/sort_memory",
+        "sha256": "007bbadd35eccc327e24eb2db8aecbd3721dc1561af5b64793ee5d7e248a3b84",
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-DNDEBUG",
+          "-g",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fno-vectorize",
+          "-fno-slp-vectorize",
+          "-isysroot",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "-isystem",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
+          "-DRNIS_TRACK_ALLOCATIONS"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "native/include/rnis_sort.hpp": "1d8e6c93a1e58da53802d63d43fd9760cd468ac7dee4c3294b45dae2d4fdb243",
+    "native/sort_bench.cpp": "d41a32a535cca28d1022a2f00edce5e573e178f164f749b343163ef10b60bf49",
+    "native/alloc.hpp": "bcde4a0d47f0dd7162210b35a682f5c133b44f76c6bc1f3cfbf8e7cf20fc26bb"
+  },
+  "dataset": {
+    "distribution": "duplicates",
+    "requested_n": 10000,
+    "n": 10000,
+    "distinct_n": 10,
+    "values_sha256": "3c94918c7728cfd19f80c3f93913032ea226cd9b3b41e185e2eec93b00cefb00"
+  },
+  "input_sha256": "dd66c82711fbcbc209168426bdd2053c86503fc1dfcc1daef33fff1c5115e0fd",
+  "expected_key_sha256": "6287fb5d5de5727541cb478b1c1992766080d3b93811de563aaa29072e13d248",
+  "trials": [
+    {
+      "name": "std_sort",
+      "trial": 0,
+      "position": 0,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 131166,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 137667,
+        "peak_bytes": 160000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "merge",
+      "trial": 0,
+      "position": 1,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 306209,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 320875,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "radix",
+      "trial": 0,
+      "position": 2,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 315042,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 315916,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_stable_sort",
+      "trial": 0,
+      "position": 3,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 262458,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 270250,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_baseline",
+      "trial": 0,
+      "position": 4,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 125875,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 134583,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_hybrid",
+      "trial": 0,
+      "position": 5,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 125708,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 125916,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "merge",
+      "trial": 1,
+      "position": 0,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 294709,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 301833,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_stable_sort",
+      "trial": 1,
+      "position": 1,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 266833,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 273417,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_sort",
+      "trial": 1,
+      "position": 2,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 139958,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 135542,
+        "peak_bytes": 160000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "radix",
+      "trial": 1,
+      "position": 3,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 325125,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 358417,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_baseline",
+      "trial": 1,
+      "position": 4,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 130208,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 131125,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_hybrid",
+      "trial": 1,
+      "position": 5,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 511083,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 137708,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "radix",
+      "trial": 2,
+      "position": 0,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 545959,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 320459,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_sort",
+      "trial": 2,
+      "position": 1,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 138625,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 131041,
+        "peak_bytes": 160000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "merge",
+      "trial": 2,
+      "position": 2,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 300792,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 328958,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_baseline",
+      "trial": 2,
+      "position": 3,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 128375,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 128084,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_hybrid",
+      "trial": 2,
+      "position": 4,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 126208,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 125916,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_stable_sort",
+      "trial": 2,
+      "position": 5,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 267542,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 269625,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_stable_sort",
+      "trial": 3,
+      "position": 0,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 261875,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 261208,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_hybrid",
+      "trial": 3,
+      "position": 1,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 125917,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 128334,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_sort",
+      "trial": 3,
+      "position": 2,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 131542,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 130834,
+        "peak_bytes": 160000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "merge",
+      "trial": 3,
+      "position": 3,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 301417,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 309833,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_baseline",
+      "trial": 3,
+      "position": 4,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 128334,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 125875,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "radix",
+      "trial": 3,
+      "position": 5,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 321750,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 318250,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_sort",
+      "trial": 4,
+      "position": 0,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 131167,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 138875,
+        "peak_bytes": 160000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_hybrid",
+      "trial": 4,
+      "position": 1,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 129583,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 125834,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "merge",
+      "trial": 4,
+      "position": 2,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 296708,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 302959,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "rnis_baseline",
+      "trial": 4,
+      "position": 3,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 133042,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 125833,
+        "peak_bytes": 400576,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "std_stable_sort",
+      "trial": 4,
+      "position": 4,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 261458,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 260916,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    },
+    {
+      "name": "radix",
+      "trial": 4,
+      "position": 5,
+      "timing": {
+        "status": "ok",
+        "execution_ns": 315042,
+        "peak_bytes": 0,
+        "retained_bytes": 0
+      },
+      "memory": {
+        "status": "ok",
+        "execution_ns": 326208,
+        "peak_bytes": 320000,
+        "retained_bytes": 160000
+      }
+    }
+  ]
+}

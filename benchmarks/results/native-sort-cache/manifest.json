@@ -1,0 +1,134 @@
+{
+  "environment": {
+    "recorded_at_utc": "2026-12-08T12:52:13.963995+00:00",
+    "commit": "31c35f66a14d9c02ac55156c22b985c18fef6506",
+    "dirty": true,
+    "source_sha256": "029f9c08203c3e5132ba68079f6edf205ba82d31f8f837b0a4584699c434670c",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-g",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fno-tree-vectorize",
+    "-DRNIS_CALLGRIND",
+    "-I",
+    "native/include",
+    "native/sort_bench.cpp",
+    "-o",
+    "native/build/sort-profile-linux"
+  ],
+  "cache_model": [
+    "--I1=32768,8,64",
+    "--D1=32768,8,64",
+    "--LL=8388608,16,64"
+  ],
+  "algorithms": [
+    "rnis_hybrid",
+    "merge",
+    "radix",
+    "std_stable_sort"
+  ],
+  "dataset": {
+    "distribution": "uniform",
+    "requested_n": 10000,
+    "n": 10000,
+    "distinct_n": 9503,
+    "values_sha256": "23f6b1f96be3f4c62b214a16c42895173fd7ae94e03adeae01eb75e7aeb2f9c3"
+  },
+  "sources": {
+    "native/include/rnis_sort.hpp": "1d8e6c93a1e58da53802d63d43fd9760cd468ac7dee4c3294b45dae2d4fdb243",
+    "native/sort_bench.cpp": "d41a32a535cca28d1022a2f00edce5e573e178f164f749b343163ef10b60bf49",
+    "native/alloc.hpp": "bcde4a0d47f0dd7162210b35a682f5c133b44f76c6bc1f3cfbf8e7cf20fc26bb"
+  },
+  "profiles": {
+    "rnis_hybrid": {
+      "sha256": "3cb03561178990f2d291591eccf04367827a28827e2affeae0127bcd842d83e6",
+      "events": {
+        "Ir": 2973606,
+        "Dr": 603540,
+        "Dw": 429197,
+        "I1mr": 272,
+        "D1mr": 34909,
+        "D1mw": 20706,
+        "ILmr": 272,
+        "DLmr": 2675,
+        "DLmw": 8807
+      }
+    },
+    "merge": {
+      "sha256": "1fbda37826d04d3f6c10e11f38cbd7590d9b48edf71254e8410aba75f3b61f6f",
+      "events": {
+        "Ir": 3187660,
+        "Dr": 547586,
+        "Dw": 300175,
+        "I1mr": 85,
+        "D1mr": 40084,
+        "D1mw": 40043,
+        "ILmr": 85,
+        "DLmr": 2533,
+        "DLmw": 5016
+      }
+    },
+    "radix": {
+      "sha256": "291e736828e6c51443ef919ce4375deea13c17bcfec934f54fd45154fae54ce3",
+      "events": {
+        "Ir": 1754009,
+        "Dr": 512629,
+        "Dw": 353404,
+        "I1mr": 138,
+        "D1mr": 42778,
+        "D1mw": 27470,
+        "ILmr": 138,
+        "DLmr": 2592,
+        "DLmw": 5057
+      }
+    },
+    "std_stable_sort": {
+      "sha256": "3b3d3629f27bb7e7cee17a7ac537a64e0ecb27c8eeb61625d098eba7a47c79b6",
+      "events": {
+        "Ir": 1631208,
+        "Dr": 558959,
+        "Dw": 299547,
+        "I1mr": 129,
+        "D1mr": 33898,
+        "D1mw": 31019,
+        "ILmr": 129,
+        "DLmr": 2539,
+        "DLmw": 3765
+      }
+    }
+  },
+  "image_id": "sha256:c889c15e659eaa7bf963dc3887c987558b51c2c083b54e28b6d353434fedb2c6",
+  "versions": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nvalgrind-3.19.0\nLinux 0128116a3637 5.10.104-linuxkit #1 SMP PREEMPT Thu Mar 17 17:05:54 UTC 2022 aarch64 GNU/Linux\n",
+  "artifacts": {
+    "merge.callgrind": "1fbda37826d04d3f6c10e11f38cbd7590d9b48edf71254e8410aba75f3b61f6f",
+    "merge.stderr.txt": "7951b81d9390bb6d02d0efcd80e8a1fce8fb2ec731e1f65727cb07311c50ce7d",
+    "radix.callgrind": "291e736828e6c51443ef919ce4375deea13c17bcfec934f54fd45154fae54ce3",
+    "radix.stderr.txt": "637a38e24013c29f169300c51b3e600a449c9d51767414896f502db3146161cd",
+    "rnis_hybrid.callgrind": "3cb03561178990f2d291591eccf04367827a28827e2affeae0127bcd842d83e6",
+    "rnis_hybrid.stderr.txt": "ff39f1b5f2b8eef2af1ef7129941f1c94af0280d3f5fec976594b07e7c97cbcb",
+    "sort.input": "7a466d47ae91d81d30d5961365719301db9c174384633eb8f3bfb3c9027b5116",
+    "std_stable_sort.callgrind": "3b3d3629f27bb7e7cee17a7ac537a64e0ecb27c8eeb61625d098eba7a47c79b6",
+    "std_stable_sort.stderr.txt": "1e2049af9feacb6488ef60ebd70144d97d4e27133ab2fe77e03a39de824d0d0a"
+  }
+}

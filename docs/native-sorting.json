@@ -1,0 +1,1047 @@
+{
+  "environment": {
+    "commit": "31c35f66a14d9c02ac55156c22b985c18fef6506",
+    "dirty": true,
+    "implementation": "C++17",
+    "logical_cpus": 8,
+    "machine": "arm64",
+    "native_clock": "std::chrono::steady_clock",
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "physical_memory_bytes": 8589934592,
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M1",
+    "python": "3.13.9",
+    "python_host_clock": {
+      "adjustable": false,
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "resolution": 4.166666666666666e-08
+    },
+    "recorded_at_utc": "2026-12-08T12:51:46.148206+00:00",
+    "source_sha256": "8dadc7141962ca034fd281f852e9e6767dca544dd31fbc6bafd1dc7e2f82ec57"
+  },
+  "native_build": {
+    "binaries": {
+      "sort_bench": {
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-DNDEBUG",
+          "-g",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fno-vectorize",
+          "-fno-slp-vectorize",
+          "-isysroot",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "-isystem",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+        ],
+        "path": "/Users/koros/Desktop/SANDBOX/rnis/native/build/sort_bench",
+        "sha256": "3f126415ada20e9f6e08ed7db528a1e24307d56a2b8490cf21d6ab1f989e3d48"
+      },
+      "sort_memory": {
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-DNDEBUG",
+          "-g",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-fno-vectorize",
+          "-fno-slp-vectorize",
+          "-isysroot",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "-isystem",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
+          "-DRNIS_TRACK_ALLOCATIONS"
+        ],
+        "path": "/Users/koros/Desktop/SANDBOX/rnis/native/build/sort_memory",
+        "sha256": "007bbadd35eccc327e24eb2db8aecbd3721dc1561af5b64793ee5d7e248a3b84"
+      }
+    },
+    "command": [
+      "clang++"
+    ],
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-isysroot",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-isystem",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+    ],
+    "native_source_sha256": "73bb9744323e733fde284de1a9adef635f325be49f0441dc0248ce65b276c11c"
+  },
+  "rows": [
+    {
+      "distribution": "uniform",
+      "maximum_ns": 376708,
+      "minimum_ns": 350792,
+      "n": 10000,
+      "name": "rnis_baseline",
+      "ns": 361541,
+      "peak": 547456,
+      "seeds": [
+        {
+          "ns": 361541,
+          "peak": 547456,
+          "seed": 19
+        },
+        {
+          "ns": 376708,
+          "peak": 547456,
+          "seed": 43
+        },
+        {
+          "ns": 350792,
+          "peak": 547456,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 196042,
+      "minimum_ns": 192042,
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "ns": 192209,
+      "peak": 547456,
+      "seeds": [
+        {
+          "ns": 196042,
+          "peak": 547456,
+          "seed": 19
+        },
+        {
+          "ns": 192209,
+          "peak": 547456,
+          "seed": 43
+        },
+        {
+          "ns": 192042,
+          "peak": 547456,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 526000,
+      "minimum_ns": 520833,
+      "n": 10000,
+      "name": "merge",
+      "ns": 521875,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 520833,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 521875,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 526000,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 288167,
+      "minimum_ns": 278584,
+      "n": 10000,
+      "name": "radix",
+      "ns": 279584,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 279584,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 278584,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 288167,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 476458,
+      "minimum_ns": 473334,
+      "n": 10000,
+      "name": "std_stable_sort",
+      "ns": 475959,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 473334,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 475959,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 476458,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 476583,
+      "minimum_ns": 459708,
+      "n": 10000,
+      "name": "std_sort",
+      "ns": 470750,
+      "peak": 160000,
+      "seeds": [
+        {
+          "ns": 470750,
+          "peak": 160000,
+          "seed": 19
+        },
+        {
+          "ns": 459708,
+          "peak": 160000,
+          "seed": 43
+        },
+        {
+          "ns": 476583,
+          "peak": 160000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 4385584,
+      "minimum_ns": 4273208,
+      "n": 100000,
+      "name": "rnis_baseline",
+      "ns": 4376458,
+      "peak": 4903936,
+      "seeds": [
+        {
+          "ns": 4273208,
+          "peak": 4903936,
+          "seed": 19
+        },
+        {
+          "ns": 4385584,
+          "peak": 4903936,
+          "seed": 43
+        },
+        {
+          "ns": 4376458,
+          "peak": 4903936,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 2121583,
+      "minimum_ns": 2095000,
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "ns": 2109167,
+      "peak": 4903936,
+      "seeds": [
+        {
+          "ns": 2121583,
+          "peak": 4903936,
+          "seed": 19
+        },
+        {
+          "ns": 2095000,
+          "peak": 4903936,
+          "seed": 43
+        },
+        {
+          "ns": 2109167,
+          "peak": 4903936,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 6829250,
+      "minimum_ns": 6603416,
+      "n": 100000,
+      "name": "merge",
+      "ns": 6658875,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 6658875,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 6829250,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 6603416,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 2539334,
+      "minimum_ns": 2525750,
+      "n": 100000,
+      "name": "radix",
+      "ns": 2527292,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 2527292,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 2539334,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 2525750,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 7114167,
+      "minimum_ns": 7051667,
+      "n": 100000,
+      "name": "std_stable_sort",
+      "ns": 7063167,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 7063167,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 7114167,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 7051667,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "uniform",
+      "maximum_ns": 5864125,
+      "minimum_ns": 5790166,
+      "n": 100000,
+      "name": "std_sort",
+      "ns": 5830167,
+      "peak": 1600000,
+      "seeds": [
+        {
+          "ns": 5864125,
+          "peak": 1600000,
+          "seed": 19
+        },
+        {
+          "ns": 5790166,
+          "peak": 1600000,
+          "seed": 43
+        },
+        {
+          "ns": 5830167,
+          "peak": 1600000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 128375,
+      "minimum_ns": 125792,
+      "n": 10000,
+      "name": "rnis_baseline",
+      "ns": 126375,
+      "peak": 400576,
+      "seeds": [
+        {
+          "ns": 125792,
+          "peak": 400576,
+          "seed": 19
+        },
+        {
+          "ns": 128375,
+          "peak": 400576,
+          "seed": 43
+        },
+        {
+          "ns": 126375,
+          "peak": 400576,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 134667,
+      "minimum_ns": 126208,
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "ns": 130208,
+      "peak": 400576,
+      "seeds": [
+        {
+          "ns": 130208,
+          "peak": 400576,
+          "seed": 19
+        },
+        {
+          "ns": 126208,
+          "peak": 400576,
+          "seed": 43
+        },
+        {
+          "ns": 134667,
+          "peak": 400576,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 317750,
+      "minimum_ns": 297833,
+      "n": 10000,
+      "name": "merge",
+      "ns": 300792,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 317750,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 300792,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 297833,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 325792,
+      "minimum_ns": 315250,
+      "n": 10000,
+      "name": "radix",
+      "ns": 321750,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 315250,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 321750,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 325792,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 281167,
+      "minimum_ns": 262458,
+      "n": 10000,
+      "name": "std_stable_sort",
+      "ns": 263292,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 281167,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 262458,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 263292,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 147541,
+      "minimum_ns": 131542,
+      "n": 10000,
+      "name": "std_sort",
+      "ns": 135542,
+      "peak": 160000,
+      "seeds": [
+        {
+          "ns": 147541,
+          "peak": 160000,
+          "seed": 19
+        },
+        {
+          "ns": 131542,
+          "peak": 160000,
+          "seed": 43
+        },
+        {
+          "ns": 135542,
+          "peak": 160000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 1216084,
+      "minimum_ns": 1197875,
+      "n": 100000,
+      "name": "rnis_baseline",
+      "ns": 1200917,
+      "peak": 3724864,
+      "seeds": [
+        {
+          "ns": 1197875,
+          "peak": 3724864,
+          "seed": 19
+        },
+        {
+          "ns": 1200917,
+          "peak": 3724864,
+          "seed": 43
+        },
+        {
+          "ns": 1216084,
+          "peak": 3724864,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 1257291,
+      "minimum_ns": 1199375,
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "ns": 1215625,
+      "peak": 3724864,
+      "seeds": [
+        {
+          "ns": 1215625,
+          "peak": 3724864,
+          "seed": 19
+        },
+        {
+          "ns": 1199375,
+          "peak": 3724864,
+          "seed": 43
+        },
+        {
+          "ns": 1257291,
+          "peak": 3724864,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 3273625,
+      "minimum_ns": 3219208,
+      "n": 100000,
+      "name": "merge",
+      "ns": 3272208,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 3273625,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 3272208,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 3219208,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 3300167,
+      "minimum_ns": 3132750,
+      "n": 100000,
+      "name": "radix",
+      "ns": 3182292,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 3132750,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 3182292,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 3300167,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 4253375,
+      "minimum_ns": 3899042,
+      "n": 100000,
+      "name": "std_stable_sort",
+      "ns": 4018875,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 4253375,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 3899042,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 4018875,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "duplicates",
+      "maximum_ns": 1604291,
+      "minimum_ns": 1307125,
+      "n": 100000,
+      "name": "std_sort",
+      "ns": 1362167,
+      "peak": 1600000,
+      "seeds": [
+        {
+          "ns": 1307125,
+          "peak": 1600000,
+          "seed": 19
+        },
+        {
+          "ns": 1604291,
+          "peak": 1600000,
+          "seed": 43
+        },
+        {
+          "ns": 1362167,
+          "peak": 1600000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 171542,
+      "minimum_ns": 168125,
+      "n": 10000,
+      "name": "rnis_baseline",
+      "ns": 169083,
+      "peak": 400024,
+      "seeds": [
+        {
+          "ns": 171542,
+          "peak": 400024,
+          "seed": 19
+        },
+        {
+          "ns": 168125,
+          "peak": 400024,
+          "seed": 43
+        },
+        {
+          "ns": 169083,
+          "peak": 400024,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 171000,
+      "minimum_ns": 168209,
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "ns": 168375,
+      "peak": 400024,
+      "seeds": [
+        {
+          "ns": 171000,
+          "peak": 400024,
+          "seed": 19
+        },
+        {
+          "ns": 168375,
+          "peak": 400024,
+          "seed": 43
+        },
+        {
+          "ns": 168209,
+          "peak": 400024,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 524208,
+      "minimum_ns": 521750,
+      "n": 10000,
+      "name": "merge",
+      "ns": 521792,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 521750,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 521792,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 524208,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 290959,
+      "minimum_ns": 286625,
+      "n": 10000,
+      "name": "radix",
+      "ns": 286791,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 290959,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 286625,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 286791,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 482666,
+      "minimum_ns": 474708,
+      "n": 10000,
+      "name": "std_stable_sort",
+      "ns": 477625,
+      "peak": 320000,
+      "seeds": [
+        {
+          "ns": 482666,
+          "peak": 320000,
+          "seed": 19
+        },
+        {
+          "ns": 474708,
+          "peak": 320000,
+          "seed": 43
+        },
+        {
+          "ns": 477625,
+          "peak": 320000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 456334,
+      "minimum_ns": 451500,
+      "n": 10000,
+      "name": "std_sort",
+      "ns": 455750,
+      "peak": 160000,
+      "seeds": [
+        {
+          "ns": 451500,
+          "peak": 160000,
+          "seed": 19
+        },
+        {
+          "ns": 456334,
+          "peak": 160000,
+          "seed": 43
+        },
+        {
+          "ns": 455750,
+          "peak": 160000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 4060916,
+      "minimum_ns": 3937125,
+      "n": 100000,
+      "name": "rnis_baseline",
+      "ns": 4034125,
+      "peak": 6083584,
+      "seeds": [
+        {
+          "ns": 4034125,
+          "peak": 6083584,
+          "seed": 19
+        },
+        {
+          "ns": 3937125,
+          "peak": 6083584,
+          "seed": 43
+        },
+        {
+          "ns": 4060916,
+          "peak": 6083584,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 2382500,
+      "minimum_ns": 2277834,
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "ns": 2359625,
+      "peak": 6083584,
+      "seeds": [
+        {
+          "ns": 2277834,
+          "peak": 6083584,
+          "seed": 19
+        },
+        {
+          "ns": 2382500,
+          "peak": 6083584,
+          "seed": 43
+        },
+        {
+          "ns": 2359625,
+          "peak": 6083584,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 6707125,
+      "minimum_ns": 6560958,
+      "n": 100000,
+      "name": "merge",
+      "ns": 6701417,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 6701417,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 6560958,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 6707125,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 3038958,
+      "minimum_ns": 2993667,
+      "n": 100000,
+      "name": "radix",
+      "ns": 2997042,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 2997042,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 2993667,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 3038958,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 7156833,
+      "minimum_ns": 7026500,
+      "n": 100000,
+      "name": "std_stable_sort",
+      "ns": 7106542,
+      "peak": 3200000,
+      "seeds": [
+        {
+          "ns": 7106542,
+          "peak": 3200000,
+          "seed": 19
+        },
+        {
+          "ns": 7026500,
+          "peak": 3200000,
+          "seed": 43
+        },
+        {
+          "ns": 7156833,
+          "peak": 3200000,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "distribution": "adversarial64",
+      "maximum_ns": 5874167,
+      "minimum_ns": 5791084,
+      "n": 100000,
+      "name": "std_sort",
+      "ns": 5835250,
+      "peak": 1600000,
+      "seeds": [
+        {
+          "ns": 5874167,
+          "peak": 1600000,
+          "seed": 19
+        },
+        {
+          "ns": 5791084,
+          "peak": 1600000,
+          "seed": 43
+        },
+        {
+          "ns": 5835250,
+          "peak": 1600000,
+          "seed": 7
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "adversarial64-10000-seed19.json": "4a20668131cac4c629176072a31e518ed36405ea0af15a09b01a9aaf27a5a76b",
+    "adversarial64-10000-seed43.json": "f82b17157fd0cbe7b045fa52ca2d1e5be7bf41913386070073c2525744f375d3",
+    "adversarial64-10000-seed7.json": "47198a0b28e6a24a68be4a5a8f2c38df4711524d31614ca45af7032db23b34c2",
+    "adversarial64-100000-seed19.json": "1561f5f39805a2644c8201989f03486ec7ce62d8971d2fe21c5c20d937bb34f6",
+    "adversarial64-100000-seed43.json": "ba61c8a16d9cd6fed637266291c4af329cb85aac6f821261953b545e73ca94a8",
+    "adversarial64-100000-seed7.json": "f7523390fca5509aadb4afb3e6c8145e8b4746849ae1b9f595df6fecf0b3d14b",
+    "duplicates-10000-seed19.json": "852fd25e9481795ff3411aa6945722e86c19d0965a5533b5b4efdf5f1a505078",
+    "duplicates-10000-seed43.json": "0f4f3d00602b12a0d96baf7917f39bf8df8954919917111d9ef9aecf31f99af2",
+    "duplicates-10000-seed7.json": "a114a551a59cc73ca0d6fd04fdb0b5c2e3aa65d8c8733b781beadd3c53d547cd",
+    "duplicates-100000-seed19.json": "cf320a202e392f48f280eb1c142bdcc07cdd4f561eaabb01d74918bb53a5aef1",
+    "duplicates-100000-seed43.json": "eddfce846af61512ea0184abcad26ed57ad0427cab13f71d573af28cce12eb79",
+    "duplicates-100000-seed7.json": "e8ee49079b748edb25d5ee1c293a77ede3139acd7449bbd36c5c0cee12003955",
+    "uniform-10000-seed19.json": "bda59c1d31a998de5651ef46484b5d7147aceb4ebf50f8c29969c5ef0cbe70df",
+    "uniform-10000-seed43.json": "e151f20d6fe402c1446ab93cf95390a7ffd4273f2fff1c70d7d8f2f721f62b07",
+    "uniform-10000-seed7.json": "2e3a6e36dbca8b15fb68706fd9e4efdf19377078814d01a257365873b508f131",
+    "uniform-100000-seed19.json": "dfa8f9ce4ce7e76428654a66eb3d0bc236d9c9fa73244aa8a687b7e3bf3873c7",
+    "uniform-100000-seed43.json": "b7c25e32b52835531284589ab421988f9ec5fb8bc90cf716cfe3b441bdf6086e",
+    "uniform-100000-seed7.json": "98bddfe3cc771d7ec64d1af97932792943fd8c8d3643733a2b0b3bcdcc9f1aed"
+  },
+  "trials": 540
+}

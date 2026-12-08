@@ -1,0 +1,12 @@
+{
+  "generator_sha256": "e3a4c36974b2ad70094c287668f2353890938d1780b89ac6ceaf92c6cd1fb492",
+  "data_sha256": "4ad7506f2ecef7bfc54683ada3c3376845d41660fd53296fcd4be0de13e87d09",
+  "figures": {
+    "memory.pdf": "5a63e533e17a69f4867b8d239dd51594ff272757bd25e14fda66b7d103909214",
+    "memory.png": "ee04d633c056c23be21753577d1822276374352fed69aa94dbfd5318b2f6eeda",
+    "memory.svg": "b6950df7e58db3eed470a353e83a347a3996fe1ed217c476f9ca00c577a8bbfd",
+    "time.pdf": "62c3bae7ffd61504c152d9817967b9a8b44ec94bc54a0cd76642915f0fc26b33",
+    "time.png": "ecdd5b5b16ca9a8eb3738cd74b294f4634c6007563ee18fac3f00377c9feec4c",
+    "time.svg": "2a2c06b325f488fe657fa6a99e44fc8c694d6f123eaa31deff12b6cb0314d22d"
+  }
+}
