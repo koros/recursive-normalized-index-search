@@ -1,0 +1,1560 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "recorded_at_utc": "2026-12-08T12:32:00.570961+00:00",
+    "commit": "6d6fee9deeedf001988a2a3f319106b4fb7fbcc4",
+    "dirty": true,
+    "source_sha256": "a1966e67fe432b0cfb21c5d6748c50dbd05af40a47601122c6d055e4c07bfcd7",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "sources": [
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-10000-seed19.json",
+      "sha256": "2818889e53ee3c77bdcbffa4c2557bd3b6a24156e613ab7f6b54d6b98638da59"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-10000-seed43.json",
+      "sha256": "3009e41c2329144115e6e2c3227a69e6c227df8557ffc8071683e2939e0d2759"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-10000-seed7.json",
+      "sha256": "90d4a6cee19525b370e4cb97d3797693b4e58bc9a87b0f7f7f6d5098c3cfafbe"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-100000-seed19.json",
+      "sha256": "f61fbd27e098a48215f6037a383e2ba742e3a203e2adfe05d6b6e18501bdbae9"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-100000-seed43.json",
+      "sha256": "dd871318b1346da2446e5bdc44eeaf31f84cdfe7a1a5feabd8a11141d661509b"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/adversarial-100000-seed7.json",
+      "sha256": "9cf86c4627e6639c1ed3082b2c9a6e58e1fe48179aa4b29566115b306d2c1498"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-10000-seed19.json",
+      "sha256": "1b2ac1310913955ca2c7eeb09267e3da23fb471a7eae6e10fa99c946cb9c9c3a"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-10000-seed43.json",
+      "sha256": "0dc5dd0257d23b0687fe855087b744d0325d6ab9b920aaeae34c2d23b24debb3"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-10000-seed7.json",
+      "sha256": "2b7c75887eea6a41962d1bb98dfd313eb9b346969e97dd7b189e69839591209a"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-100000-seed19.json",
+      "sha256": "1846ca85bf7aafc3c837fb807b98c3dc097e4c4b2434dd6737c42a57464e1c54"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-100000-seed43.json",
+      "sha256": "9cb1692ef7dc9c918feffe88bcb55a9deab5329b63c0a963b4136c413bd06a4f"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/duplicates-100000-seed7.json",
+      "sha256": "fab48651903d903dcc6c67b9d70898a069e6dafe310f257d8b56846657f5f9e1"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-10000-seed19.json",
+      "sha256": "ba8287f9d26c9a3787589b1fc0f340aa4b53f2389a5064b05f3f7b9938217e2f"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-10000-seed43.json",
+      "sha256": "17183cb07421b85d16eaa1d69d5cd98f25042efa9591f6888fb9c6efb60b51e1"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-10000-seed7.json",
+      "sha256": "4ad20aac548f220473db3ce9719dded3dec717dbe4241e056ad4b3796f124ac0"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-100000-seed19.json",
+      "sha256": "369cb9be34e83c90ff248171f8adbc93b15c58ce6654c24c111d9f07b2805d9c"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-100000-seed43.json",
+      "sha256": "783457e62dd066f7dc1b178838e800e67a713e1760b308aa6d492d1dd0f5b606"
+    },
+    {
+      "path": "benchmarks/results/rnis-sort-layout/uniform-100000-seed7.json",
+      "sha256": "dd94f71064c96db6d1cf01693950d9aeae607d68357eee0a582182112cc89e7d"
+    }
+  ],
+  "profiling_source": {
+    "path": "benchmarks/results/rnis-sort-profile/profile.json",
+    "sha256": "ea9dfcee4cf6c56178a784ff0bcc930454c1fb68e5ed4be34088bf2646e30bb8"
+  },
+  "profile_revision": "a9ddeba8bec28109d32c0b6f4bcc51c4ddc6aed8",
+  "baseline_sha256": "ee0efecf9d3430efad96cec8d6b5cb6612a177947573368a3957bc511ea069ab",
+  "rows": [
+    {
+      "distribution": "adversarial",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 11558125,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 19,
+          "execution_ns": 11840750,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 43,
+          "execution_ns": 12230584,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "execution_ns": {
+          "median": 11840750,
+          "minimum": 11558125,
+          "maximum": 12230584
+        },
+        "peak_bytes": {
+          "median": 2256436,
+          "minimum": 2256436,
+          "maximum": 2256436
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 10000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 7241958,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.5959944810505666,
+          "peak_memory_ratio": 2.7995761744533443
+        },
+        {
+          "seed": 19,
+          "execution_ns": 7353583,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.6085799355585801,
+          "peak_memory_ratio": 2.7995761744533443
+        },
+        {
+          "seed": 43,
+          "execution_ns": 7201833,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.6982598735627443,
+          "peak_memory_ratio": 2.7995761744533443
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 7241958,
+          "minimum": 7201833,
+          "maximum": 7353583
+        },
+        "speedup": {
+          "median": 1.6085799355585801,
+          "minimum": 1.5959944810505666,
+          "maximum": 1.6982598735627443
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 2.7995761744533443,
+          "minimum": 2.7995761744533443,
+          "maximum": 2.7995761744533443
+        },
+        "peak_bytes": {
+          "median": 805992,
+          "minimum": 805992,
+          "maximum": 805992
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 10000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 7145000,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.6826043386983904,
+          "peak_memory_ratio": 2.7995761744533443
+        },
+        {
+          "seed": 19,
+          "execution_ns": 7229042,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.6545676874192534,
+          "peak_memory_ratio": 2.7995761744533443
+        },
+        {
+          "seed": 43,
+          "execution_ns": 7257833,
+          "peak_bytes": 805992,
+          "retained_bytes": 85176,
+          "speedup": 1.6583818062385711,
+          "peak_memory_ratio": 2.7995761744533443
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 7229042,
+          "minimum": 7145000,
+          "maximum": 7257833
+        },
+        "speedup": {
+          "median": 1.6583818062385711,
+          "minimum": 1.6545676874192534,
+          "maximum": 1.6826043386983904
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 2.7995761744533443,
+          "minimum": 2.7995761744533443,
+          "maximum": 2.7995761744533443
+        },
+        "peak_bytes": {
+          "median": 805992,
+          "minimum": 805992,
+          "maximum": 805992
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 12022208,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 19,
+          "execution_ns": 11846291,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 43,
+          "execution_ns": 11793166,
+          "peak_bytes": 2256436,
+          "retained_bytes": 85176
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "execution_ns": {
+          "median": 11846291,
+          "minimum": 11793166,
+          "maximum": 12022208
+        },
+        "peak_bytes": {
+          "median": 2256436,
+          "minimum": 2256436,
+          "maximum": 2256436
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 1217375,
+          "peak_bytes": 120112,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 1247291,
+          "peak_bytes": 120128,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 1231791,
+          "peak_bytes": 120120,
+          "retained_bytes": 80056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 80056,
+          "minimum": 80056,
+          "maximum": 80056
+        },
+        "execution_ns": {
+          "median": 1231791,
+          "minimum": 1217375,
+          "maximum": 1247291
+        },
+        "peak_bytes": {
+          "median": 120120,
+          "minimum": 120112,
+          "maximum": 120128
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 191691125,
+          "peak_bytes": 16964972,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 19,
+          "execution_ns": 190224791,
+          "peak_bytes": 16964972,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 43,
+          "execution_ns": 202444667,
+          "peak_bytes": 16964972,
+          "retained_bytes": 800984
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "execution_ns": {
+          "median": 191691125,
+          "minimum": 190224791,
+          "maximum": 202444667
+        },
+        "peak_bytes": {
+          "median": 16964972,
+          "minimum": 16964972,
+          "maximum": 16964972
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 117897666,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.645267909737711,
+          "peak_memory_ratio": 2.2617731050536345
+        },
+        {
+          "seed": 19,
+          "execution_ns": 116145250,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.637818085543748,
+          "peak_memory_ratio": 2.2617731050536345
+        },
+        {
+          "seed": 43,
+          "execution_ns": 121082000,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.587796704739035,
+          "peak_memory_ratio": 2.2617731050536345
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 117897666,
+          "minimum": 116145250,
+          "maximum": 121082000
+        },
+        "speedup": {
+          "median": 1.637818085543748,
+          "minimum": 1.587796704739035,
+          "maximum": 1.645267909737711
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 2.2617731050536345,
+          "minimum": 2.2617731050536345,
+          "maximum": 2.2617731050536345
+        },
+        "peak_bytes": {
+          "median": 7500740,
+          "minimum": 7500740,
+          "maximum": 7500740
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 97849583,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.3011927398811705,
+          "peak_memory_ratio": 2.2617731050536345
+        },
+        {
+          "seed": 19,
+          "execution_ns": 96361292,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.3983113931796598,
+          "peak_memory_ratio": 2.2617731050536345
+        },
+        {
+          "seed": 43,
+          "execution_ns": 97766584,
+          "peak_bytes": 7500740,
+          "retained_bytes": 800984,
+          "speedup": 1.2830440408964274,
+          "peak_memory_ratio": 2.2617731050536345
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 97766584,
+          "minimum": 96361292,
+          "maximum": 97849583
+        },
+        "speedup": {
+          "median": 1.3011927398811705,
+          "minimum": 1.2830440408964274,
+          "maximum": 1.3983113931796598
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 2.2617731050536345,
+          "minimum": 2.2617731050536345,
+          "maximum": 2.2617731050536345
+        },
+        "peak_bytes": {
+          "median": 7500740,
+          "minimum": 7500740,
+          "maximum": 7500740
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 127321167,
+          "peak_bytes": 16964972,
+          "retained_bytes": 807768
+        },
+        {
+          "seed": 19,
+          "execution_ns": 131899334,
+          "peak_bytes": 16964972,
+          "retained_bytes": 807768
+        },
+        {
+          "seed": 43,
+          "execution_ns": 127391708,
+          "peak_bytes": 16964972,
+          "retained_bytes": 807768
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 807768,
+          "minimum": 807768,
+          "maximum": 807768
+        },
+        "execution_ns": {
+          "median": 127391708,
+          "minimum": 127321167,
+          "maximum": 131899334
+        },
+        "peak_bytes": {
+          "median": 16964972,
+          "minimum": 16964972,
+          "maximum": 16964972
+        }
+      }
+    },
+    {
+      "distribution": "adversarial",
+      "n": 100000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 16310500,
+          "peak_bytes": 1199960,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 16190209,
+          "peak_bytes": 1199968,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 16323583,
+          "peak_bytes": 1199968,
+          "retained_bytes": 800056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800056,
+          "minimum": 800056,
+          "maximum": 800056
+        },
+        "execution_ns": {
+          "median": 16310500,
+          "minimum": 16190209,
+          "maximum": 16323583
+        },
+        "peak_bytes": {
+          "median": 1199968,
+          "minimum": 1199960,
+          "maximum": 1199968
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 3383917,
+          "peak_bytes": 1377764,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 19,
+          "execution_ns": 3433416,
+          "peak_bytes": 1377732,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 43,
+          "execution_ns": 3429792,
+          "peak_bytes": 1376740,
+          "retained_bytes": 85368
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85368
+        },
+        "execution_ns": {
+          "median": 3429792,
+          "minimum": 3383917,
+          "maximum": 3433416
+        },
+        "peak_bytes": {
+          "median": 1377732,
+          "minimum": 1376740,
+          "maximum": 1377764
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 10000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 4096875,
+          "peak_bytes": 805984,
+          "retained_bytes": 85176,
+          "speedup": 0.8304963569852163,
+          "peak_memory_ratio": 1.709418549251598
+        },
+        {
+          "seed": 19,
+          "execution_ns": 4329125,
+          "peak_bytes": 805952,
+          "retained_bytes": 85176,
+          "speedup": 0.7973031501746889,
+          "peak_memory_ratio": 1.7094467164297626
+        },
+        {
+          "seed": 43,
+          "execution_ns": 4458708,
+          "peak_bytes": 805984,
+          "retained_bytes": 85176,
+          "speedup": 0.775701167243964,
+          "peak_memory_ratio": 1.7081480525668002
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 4329125,
+          "minimum": 4096875,
+          "maximum": 4458708
+        },
+        "speedup": {
+          "median": 0.7973031501746889,
+          "minimum": 0.775701167243964,
+          "maximum": 0.8304963569852163
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 1.709418549251598,
+          "minimum": 1.7081480525668002,
+          "maximum": 1.7094467164297626
+        },
+        "peak_bytes": {
+          "median": 805984,
+          "minimum": 805952,
+          "maximum": 805984
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 10000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 4205291,
+          "peak_bytes": 805984,
+          "retained_bytes": 85176,
+          "speedup": 0.7981222884458294,
+          "peak_memory_ratio": 1.709418549251598
+        },
+        {
+          "seed": 19,
+          "execution_ns": 4165792,
+          "peak_bytes": 805952,
+          "retained_bytes": 85176,
+          "speedup": 0.8376235281640182,
+          "peak_memory_ratio": 1.7094467164297626
+        },
+        {
+          "seed": 43,
+          "execution_ns": 4240583,
+          "peak_bytes": 805984,
+          "retained_bytes": 85176,
+          "speedup": 0.799477336017241,
+          "peak_memory_ratio": 1.7081480525668002
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 4205291,
+          "minimum": 4165792,
+          "maximum": 4240583
+        },
+        "speedup": {
+          "median": 0.799477336017241,
+          "minimum": 0.7981222884458294,
+          "maximum": 0.8376235281640182
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 1.709418549251598,
+          "minimum": 1.7081480525668002,
+          "maximum": 1.7094467164297626
+        },
+        "peak_bytes": {
+          "median": 805984,
+          "minimum": 805952,
+          "maximum": 805984
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 3360417,
+          "peak_bytes": 1377764,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 19,
+          "execution_ns": 3427625,
+          "peak_bytes": 1377732,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 43,
+          "execution_ns": 3390250,
+          "peak_bytes": 1376740,
+          "retained_bytes": 85368
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85368
+        },
+        "execution_ns": {
+          "median": 3390250,
+          "minimum": 3360417,
+          "maximum": 3427625
+        },
+        "peak_bytes": {
+          "median": 1377732,
+          "minimum": 1376740,
+          "maximum": 1377764
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 483334,
+          "peak_bytes": 115856,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 496959,
+          "peak_bytes": 115928,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 504375,
+          "peak_bytes": 116016,
+          "retained_bytes": 80056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 80056,
+          "minimum": 80056,
+          "maximum": 80056
+        },
+        "execution_ns": {
+          "median": 496959,
+          "minimum": 483334,
+          "maximum": 504375
+        },
+        "peak_bytes": {
+          "median": 115928,
+          "minimum": 115856,
+          "maximum": 116016
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 34160083,
+          "peak_bytes": 11486084,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 19,
+          "execution_ns": 35395500,
+          "peak_bytes": 11486116,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 43,
+          "execution_ns": 33829458,
+          "peak_bytes": 11486116,
+          "retained_bytes": 800984
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "execution_ns": {
+          "median": 34160083,
+          "minimum": 33829458,
+          "maximum": 35395500
+        },
+        "peak_bytes": {
+          "median": 11486116,
+          "minimum": 11486084,
+          "maximum": 11486116
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 37841625,
+          "peak_bytes": 6623168,
+          "retained_bytes": 800984,
+          "speedup": 0.9175623779065484,
+          "peak_memory_ratio": 1.7342280914511001
+        },
+        {
+          "seed": 19,
+          "execution_ns": 39594959,
+          "peak_bytes": 6623200,
+          "retained_bytes": 800984,
+          "speedup": 0.8939395542750783,
+          "peak_memory_ratio": 1.7342245440270565
+        },
+        {
+          "seed": 43,
+          "execution_ns": 38390542,
+          "peak_bytes": 6623200,
+          "retained_bytes": 800984,
+          "speedup": 0.8811925083006121,
+          "peak_memory_ratio": 1.7342245440270565
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 38390542,
+          "minimum": 37841625,
+          "maximum": 39594959
+        },
+        "speedup": {
+          "median": 0.8939395542750783,
+          "minimum": 0.8811925083006121,
+          "maximum": 0.9175623779065484
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 1.7342245440270565,
+          "minimum": 1.7342245440270565,
+          "maximum": 1.7342280914511001
+        },
+        "peak_bytes": {
+          "median": 6623200,
+          "minimum": 6623168,
+          "maximum": 6623200
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 39149000,
+          "peak_bytes": 6623168,
+          "retained_bytes": 800984,
+          "speedup": 0.8594451199264349,
+          "peak_memory_ratio": 1.7342280914511001
+        },
+        {
+          "seed": 19,
+          "execution_ns": 38829166,
+          "peak_bytes": 6623200,
+          "retained_bytes": 800984,
+          "speedup": 0.889520731159418,
+          "peak_memory_ratio": 1.7342245440270565
+        },
+        {
+          "seed": 43,
+          "execution_ns": 39118541,
+          "peak_bytes": 6623200,
+          "retained_bytes": 800984,
+          "speedup": 0.8615916426944451,
+          "peak_memory_ratio": 1.7342245440270565
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 39118541,
+          "minimum": 38829166,
+          "maximum": 39149000
+        },
+        "speedup": {
+          "median": 0.8615916426944451,
+          "minimum": 0.8594451199264349,
+          "maximum": 0.889520731159418
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 1.7342245440270565,
+          "minimum": 1.7342245440270565,
+          "maximum": 1.7342280914511001
+        },
+        "peak_bytes": {
+          "median": 6623200,
+          "minimum": 6623168,
+          "maximum": 6623200
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 33646417,
+          "peak_bytes": 11486084,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 19,
+          "execution_ns": 35390583,
+          "peak_bytes": 11486116,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 43,
+          "execution_ns": 33704208,
+          "peak_bytes": 11486116,
+          "retained_bytes": 800984
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "execution_ns": {
+          "median": 33704208,
+          "minimum": 33646417,
+          "maximum": 35390583
+        },
+        "peak_bytes": {
+          "median": 11486116,
+          "minimum": 11486084,
+          "maximum": 11486116
+        }
+      }
+    },
+    {
+      "distribution": "duplicates",
+      "n": 100000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 5078833,
+          "peak_bytes": 1160192,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 5213667,
+          "peak_bytes": 1160056,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 5299000,
+          "peak_bytes": 1160480,
+          "retained_bytes": 800056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800056,
+          "minimum": 800056,
+          "maximum": 800056
+        },
+        "execution_ns": {
+          "median": 5213667,
+          "minimum": 5078833,
+          "maximum": 5299000
+        },
+        "peak_bytes": {
+          "median": 1160192,
+          "minimum": 1160056,
+          "maximum": 1160480
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 13717500,
+          "peak_bytes": 1904796,
+          "retained_bytes": 85176
+        },
+        {
+          "seed": 19,
+          "execution_ns": 13816250,
+          "peak_bytes": 1900084,
+          "retained_bytes": 85272
+        },
+        {
+          "seed": 43,
+          "execution_ns": 13663000,
+          "peak_bytes": 1898892,
+          "retained_bytes": 85176
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85272
+        },
+        "execution_ns": {
+          "median": 13717500,
+          "minimum": 13663000,
+          "maximum": 13816250
+        },
+        "peak_bytes": {
+          "median": 1900084,
+          "minimum": 1898892,
+          "maximum": 1904796
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 9131917,
+          "peak_bytes": 829064,
+          "retained_bytes": 85176,
+          "speedup": 1.470748146309258,
+          "peak_memory_ratio": 2.2975258846120443
+        },
+        {
+          "seed": 19,
+          "execution_ns": 8554292,
+          "peak_bytes": 828904,
+          "retained_bytes": 85176,
+          "speedup": 1.569153823601065,
+          "peak_memory_ratio": 2.29228475191337
+        },
+        {
+          "seed": 43,
+          "execution_ns": 8419084,
+          "peak_bytes": 827912,
+          "retained_bytes": 85176,
+          "speedup": 1.6228606342447707,
+          "peak_memory_ratio": 2.2935915894442886
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 8554292,
+          "minimum": 8419084,
+          "maximum": 9131917
+        },
+        "speedup": {
+          "median": 1.569153823601065,
+          "minimum": 1.470748146309258,
+          "maximum": 1.6228606342447707
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 2.2935915894442886,
+          "minimum": 2.29228475191337,
+          "maximum": 2.2975258846120443
+        },
+        "peak_bytes": {
+          "median": 828904,
+          "minimum": 827912,
+          "maximum": 829064
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 6226125,
+          "peak_bytes": 829064,
+          "retained_bytes": 85176,
+          "speedup": 1.4731551172678912,
+          "peak_memory_ratio": 2.2975258846120443
+        },
+        {
+          "seed": 19,
+          "execution_ns": 5783542,
+          "peak_bytes": 828904,
+          "retained_bytes": 85176,
+          "speedup": 1.5646480997285055,
+          "peak_memory_ratio": 2.29228475191337
+        },
+        {
+          "seed": 43,
+          "execution_ns": 5965834,
+          "peak_bytes": 827912,
+          "retained_bytes": 85176,
+          "speedup": 1.451606095643962,
+          "peak_memory_ratio": 2.2935915894442886
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 5965834,
+          "minimum": 5783542,
+          "maximum": 6226125
+        },
+        "speedup": {
+          "median": 1.4731551172678912,
+          "minimum": 1.451606095643962,
+          "maximum": 1.5646480997285055
+        },
+        "retained_bytes": {
+          "median": 85176,
+          "minimum": 85176,
+          "maximum": 85176
+        },
+        "peak_memory_ratio": {
+          "median": 2.2935915894442886,
+          "minimum": 2.29228475191337,
+          "maximum": 2.2975258846120443
+        },
+        "peak_bytes": {
+          "median": 828904,
+          "minimum": 827912,
+          "maximum": 829064
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 9069333,
+          "peak_bytes": 1904796,
+          "retained_bytes": 81784
+        },
+        {
+          "seed": 19,
+          "execution_ns": 9049208,
+          "peak_bytes": 1900084,
+          "retained_bytes": 87256
+        },
+        {
+          "seed": 43,
+          "execution_ns": 8905042,
+          "peak_bytes": 1898892,
+          "retained_bytes": 87224
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 87224,
+          "minimum": 81784,
+          "maximum": 87256
+        },
+        "execution_ns": {
+          "median": 9049208,
+          "minimum": 8905042,
+          "maximum": 9069333
+        },
+        "peak_bytes": {
+          "median": 1900084,
+          "minimum": 1898892,
+          "maximum": 1904796
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 823875,
+          "peak_bytes": 120120,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 840791,
+          "peak_bytes": 120080,
+          "retained_bytes": 80056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 833042,
+          "peak_bytes": 120120,
+          "retained_bytes": 80056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 80056,
+          "minimum": 80056,
+          "maximum": 80056
+        },
+        "execution_ns": {
+          "median": 833042,
+          "minimum": 823875,
+          "maximum": 840791
+        },
+        "peak_bytes": {
+          "median": 120120,
+          "minimum": 120080,
+          "maximum": 120120
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "name": "rnis_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 164076291,
+          "peak_bytes": 15630780,
+          "retained_bytes": 800984
+        },
+        {
+          "seed": 19,
+          "execution_ns": 168669125,
+          "peak_bytes": 15633036,
+          "retained_bytes": 802456
+        },
+        {
+          "seed": 43,
+          "execution_ns": 167100500,
+          "peak_bytes": 15636772,
+          "retained_bytes": 801112
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 801112,
+          "minimum": 800984,
+          "maximum": 802456
+        },
+        "execution_ns": {
+          "median": 167100500,
+          "minimum": 164076291,
+          "maximum": 168669125
+        },
+        "peak_bytes": {
+          "median": 15633036,
+          "minimum": 15630780,
+          "maximum": 15636772
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "name": "rnis_flat_baseline",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 105779125,
+          "peak_bytes": 7158600,
+          "retained_bytes": 800984,
+          "speedup": 1.5507020100172908,
+          "peak_memory_ratio": 2.183496773112061
+        },
+        {
+          "seed": 19,
+          "execution_ns": 104633333,
+          "peak_bytes": 7161448,
+          "retained_bytes": 800984,
+          "speedup": 1.6013417370902605,
+          "peak_memory_ratio": 2.182943449425312
+        },
+        {
+          "seed": 43,
+          "execution_ns": 103867458,
+          "peak_bytes": 7153512,
+          "retained_bytes": 800984,
+          "speedup": 1.5574600564500192,
+          "peak_memory_ratio": 2.1858874354303173
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 104633333,
+          "minimum": 103867458,
+          "maximum": 105779125
+        },
+        "speedup": {
+          "median": 1.5574600564500192,
+          "minimum": 1.5507020100172908,
+          "maximum": 1.6013417370902605
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 2.183496773112061,
+          "minimum": 2.182943449425312,
+          "maximum": 2.1858874354303173
+        },
+        "peak_bytes": {
+          "median": 7158600,
+          "minimum": 7153512,
+          "maximum": 7161448
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "name": "rnis_flat_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 62551083,
+          "peak_bytes": 7158600,
+          "retained_bytes": 800984,
+          "speedup": 1.4735193745290707,
+          "peak_memory_ratio": 2.183496773112061
+        },
+        {
+          "seed": 19,
+          "execution_ns": 71703583,
+          "peak_bytes": 7161448,
+          "retained_bytes": 800984,
+          "speedup": 1.484965501474959,
+          "peak_memory_ratio": 2.182943449425312
+        },
+        {
+          "seed": 43,
+          "execution_ns": 63124291,
+          "peak_bytes": 7153512,
+          "retained_bytes": 800984,
+          "speedup": 1.6090464604188583,
+          "peak_memory_ratio": 2.1858874354303173
+        }
+      ],
+      "metrics": {
+        "execution_ns": {
+          "median": 63124291,
+          "minimum": 62551083,
+          "maximum": 71703583
+        },
+        "speedup": {
+          "median": 1.484965501474959,
+          "minimum": 1.4735193745290707,
+          "maximum": 1.6090464604188583
+        },
+        "retained_bytes": {
+          "median": 800984,
+          "minimum": 800984,
+          "maximum": 800984
+        },
+        "peak_memory_ratio": {
+          "median": 2.183496773112061,
+          "minimum": 2.182943449425312,
+          "maximum": 2.1858874354303173
+        },
+        "peak_bytes": {
+          "median": 7158600,
+          "minimum": 7153512,
+          "maximum": 7161448
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "name": "rnis_hybrid",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 93468958,
+          "peak_bytes": 15630780,
+          "retained_bytes": 898904
+        },
+        {
+          "seed": 19,
+          "execution_ns": 99459709,
+          "peak_bytes": 15633036,
+          "retained_bytes": 825528
+        },
+        {
+          "seed": 43,
+          "execution_ns": 101569917,
+          "peak_bytes": 15636772,
+          "retained_bytes": 839800
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 839800,
+          "minimum": 825528,
+          "maximum": 898904
+        },
+        "execution_ns": {
+          "median": 99459709,
+          "minimum": 93468958,
+          "maximum": 101569917
+        },
+        "peak_bytes": {
+          "median": 15633036,
+          "minimum": 15630780,
+          "maximum": 15636772
+        }
+      }
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "name": "sorted_builtin",
+      "seeds": [
+        {
+          "seed": 7,
+          "execution_ns": 10827708,
+          "peak_bytes": 1199960,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 19,
+          "execution_ns": 10647584,
+          "peak_bytes": 1199968,
+          "retained_bytes": 800056
+        },
+        {
+          "seed": 43,
+          "execution_ns": 10610875,
+          "peak_bytes": 1199944,
+          "retained_bytes": 800056
+        }
+      ],
+      "metrics": {
+        "retained_bytes": {
+          "median": 800056,
+          "minimum": 800056,
+          "maximum": 800056
+        },
+        "execution_ns": {
+          "median": 10647584,
+          "minimum": 10610875,
+          "maximum": 10827708
+        },
+        "peak_bytes": {
+          "median": 1199960,
+          "minimum": 1199944,
+          "maximum": 1199968
+        }
+      }
+    }
+  ],
+  "trials": 270
+}

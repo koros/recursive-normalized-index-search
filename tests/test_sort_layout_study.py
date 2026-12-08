@@ -73,3 +73,21 @@ def test_corrupt_phase_allocation_totals_rejected(monkeypatch, tmp_path):
     monkeypatch.setattr(module, "PROFILE", path)
     with pytest.raises(ValueError, match="allocation totals"):
         profile_evidence()
+
+
+@pytest.mark.parametrize("corruption", ["routing", "nonfinite", "checksum", "memory"])
+def test_record_audit_rejects_corrupt_evidence(corruption):
+    from benchmarks.rnis_sort_layout import DIRECTORY, audit
+
+    record = json.loads((DIRECTORY / "uniform-10000-seed7.json").read_text())
+    row = next(r for r in record["trials"] if r["name"] == "rnis_flat_hybrid")
+    if corruption == "routing":
+        row["metrics"]["index_calculations"] += 1
+    elif corruption == "nonfinite":
+        row["execution_ns"] = float("nan")
+    elif corruption == "checksum":
+        row["output_sha256"] = "0" * 64
+    else:
+        row["retained_bytes"] = row["peak_bytes"] + 1
+    with pytest.raises(ValueError):
+        audit(record)
