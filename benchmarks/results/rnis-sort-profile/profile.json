@@ -1,0 +1,3353 @@
+{
+  "schema_version": 1,
+  "environment": {
+    "recorded_at_utc": "2026-12-08T12:09:36.752446+00:00",
+    "commit": "a9ddeba8bec28109d32c0b6f4bcc51c4ddc6aed8",
+    "dirty": true,
+    "source_sha256": "d98cd1fdf67b2610142cb3267ebd8ccbf25559b266e23894016db0635c8090a5",
+    "python": "3.13.9",
+    "implementation": "CPython",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "Apple M1",
+    "logical_cpus": 8,
+    "physical_memory_bytes": 8589934592,
+    "package_versions": {
+      "rnis-experiment": "0.1.0"
+    },
+    "clock": {
+      "implementation": "mach_absolute_time()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 4.166666666666666e-08
+    }
+  },
+  "baseline_file": "src/rnis/sorting.py",
+  "baseline_sha256": "ee0efecf9d3430efad96cec8d6b5cb6612a177947573368a3957bc511ea069ab",
+  "protocol": "Separate plain time (three samples), cProfile, ordinary tracemalloc, metrics and line-traced allocation snapshots. Phase bytes filter to baseline source; not whole-process memory. Instrumented times are not benchmark speedups.",
+  "cases": [
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "uniform",
+        "seed": 42,
+        "variant": "baseline"
+      },
+      "dataset": {
+        "distribution": "uniform",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 9503,
+        "values_sha256": "23f6b1f96be3f4c62b214a16c42895173fd7ae94e03adeae01eb75e7aeb2f9c3",
+        "distribution_parameters": {
+          "low": 0,
+          "high_exclusive": 100000
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 12,
+        "maximum": 99997,
+        "duplicate_ratio": 0.049699999999999966,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "baseline",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        17652667,
+        15545625,
+        17772875
+      ],
+      "retained_bytes": 85176,
+      "peak_bytes": 1900772,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 2802,
+        "index_calculations": 16680,
+        "allocated_bucket_slots": 16680,
+        "occupied_buckets": 12304,
+        "empty_buckets": 4376,
+        "collision_items": 4376,
+        "max_depth": 3,
+        "terminal_partitions": 9503,
+        "weighted_terminal_depth": 16680,
+        "fallback_partitions": 0,
+        "fallback_items": 0,
+        "fallback_reasons": {},
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 235873,
+        "primitive_calls": 235873,
+        "total_ns": 66616124,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 29571215,
+            "cumulative_ns": 66590708,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 31787,
+            "calls": 31787,
+            "own_ns": 7529703,
+            "cumulative_ns": 12120249,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  31787,
+                  31787,
+                  0.0075297030000000004,
+                  0.012120249000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 12305,
+            "calls": 12305,
+            "own_ns": 7044329,
+            "cumulative_ns": 10146820,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  12305,
+                  12305,
+                  0.007044329,
+                  0.01014682
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 15107,
+            "calls": 15107,
+            "own_ns": 6132835,
+            "cumulative_ns": 8798017,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  15107,
+                  15107,
+                  0.0061328350000000005,
+                  0.008798017
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 38985,
+            "calls": 38985,
+            "own_ns": 4590546,
+            "cumulative_ns": 4590546,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  38985,
+                  38985,
+                  0.004590546,
+                  0.004590546
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 38985,
+            "calls": 38985,
+            "own_ns": 2665182,
+            "cumulative_ns": 2665182,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  38985,
+                  38985,
+                  0.0026651820000000003,
+                  0.0026651820000000003
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 26680,
+            "calls": 26680,
+            "own_ns": 2467946,
+            "cumulative_ns": 2467946,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  26680,
+                  26680,
+                  0.002467946,
+                  0.002467946
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 22305,
+            "calls": 22305,
+            "own_ns": 1752368,
+            "cumulative_ns": 1752368,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  22305,
+                  22305,
+                  0.001752368,
+                  0.001752368
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 15106,
+            "calls": 15106,
+            "own_ns": 1564760,
+            "cumulative_ns": 1564760,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  15106,
+                  15106,
+                  0.0015647600000000001,
+                  0.0015647600000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 19503,
+            "calls": 19503,
+            "own_ns": 1537731,
+            "cumulative_ns": 1537731,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  19503,
+                  19503,
+                  0.001537731,
+                  0.001537731
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 12305,
+            "calls": 12305,
+            "own_ns": 1474244,
+            "cumulative_ns": 1474244,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  12305,
+                  12305,
+                  0.001474244,
+                  0.001474244
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 2802,
+            "calls": 2802,
+            "own_ns": 259516,
+            "cumulative_ns": 259516,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  2802,
+                  2802,
+                  0.000259516,
+                  0.000259516
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 25416,
+            "cumulative_ns": 25416,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 333,
+            "cumulative_ns": 333,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  3.3300000000000003e-07,
+                  3.3300000000000003e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 647875,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 2699,
+              "blocks": 2
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1293333,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 2699,
+              "blocks": 2
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 134,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 133,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1496405,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 203040,
+              "blocks": 6314
+            },
+            {
+              "line": 86,
+              "bytes": 2699,
+              "blocks": 2
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 134,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 133,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 204471,
+          "sites": [
+            {
+              "line": 160,
+              "bytes": 85163,
+              "blocks": 2
+            },
+            {
+              "line": 179,
+              "bytes": 77515,
+              "blocks": 1384
+            },
+            {
+              "line": 121,
+              "bytes": 34608,
+              "blocks": 618
+            },
+            {
+              "line": 165,
+              "bytes": 4144,
+              "blocks": 74
+            },
+            {
+              "line": 86,
+              "bytes": 2699,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 134,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 133,
+              "bytes": 43,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 168,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "uniform",
+        "seed": 42,
+        "variant": "hybrid"
+      },
+      "dataset": {
+        "distribution": "uniform",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 9503,
+        "values_sha256": "23f6b1f96be3f4c62b214a16c42895173fd7ae94e03adeae01eb75e7aeb2f9c3",
+        "distribution_parameters": {
+          "low": 0,
+          "high_exclusive": 100000
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 12,
+        "maximum": 99997,
+        "duplicate_ratio": 0.049699999999999966,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "hybrid",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        15177750,
+        13909250,
+        10889375
+      ],
+      "retained_bytes": 87256,
+      "peak_bytes": 1900772,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 1,
+        "index_calculations": 10000,
+        "allocated_bucket_slots": 10000,
+        "occupied_buckets": 6314,
+        "empty_buckets": 3686,
+        "collision_items": 3686,
+        "max_depth": 1,
+        "terminal_partitions": 6314,
+        "weighted_terminal_depth": 10000,
+        "fallback_partitions": 2454,
+        "fallback_items": 5956,
+        "fallback_reasons": {
+          "small_partition": 2454
+        },
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 151748,
+        "primitive_calls": 151748,
+        "total_ns": 34811875,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 14845936,
+            "cumulative_ns": 34790667,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 16316,
+            "calls": 16316,
+            "own_ns": 3810706,
+            "cumulative_ns": 5954636,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  16316,
+                  16316,
+                  0.003810706,
+                  0.005954636
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 6315,
+            "calls": 6315,
+            "own_ns": 3505810,
+            "cumulative_ns": 5011787,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  6315,
+                  6315,
+                  0.0035058100000000003,
+                  0.005011787
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 6316,
+            "calls": 6316,
+            "own_ns": 3053283,
+            "cumulative_ns": 4564503,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  6316,
+                  6316,
+                  0.0030532830000000004,
+                  0.004564503
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 26315,
+            "calls": 26315,
+            "own_ns": 2143930,
+            "cumulative_ns": 2143930,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  26315,
+                  26315,
+                  0.00214393,
+                  0.00214393
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 20000,
+            "calls": 20000,
+            "own_ns": 1685300,
+            "cumulative_ns": 1685300,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  20000,
+                  20000,
+                  0.0016853,
+                  0.0016853
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 26315,
+            "calls": 26315,
+            "own_ns": 1511220,
+            "cumulative_ns": 1511220,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  26315,
+                  26315,
+                  0.0015112200000000002,
+                  0.0015112200000000002
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 16315,
+            "calls": 16315,
+            "own_ns": 1122880,
+            "cumulative_ns": 1122880,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  16315,
+                  16315,
+                  0.0011228800000000001,
+                  0.0011228800000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 16314,
+            "calls": 16314,
+            "own_ns": 1034125,
+            "cumulative_ns": 1034125,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  16314,
+                  16314,
+                  0.001034125,
+                  0.001034125
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 6315,
+            "calls": 6315,
+            "own_ns": 610254,
+            "cumulative_ns": 610254,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  6315,
+                  6315,
+                  0.0006102540000000001,
+                  0.0006102540000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 73,
+            "function": "_fallback",
+            "primitive_calls": 2454,
+            "calls": 2454,
+            "own_ns": 560151,
+            "cumulative_ns": 994246,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  2454,
+                  2454,
+                  0.000560151,
+                  0.000994246
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 6315,
+            "calls": 6315,
+            "own_ns": 471852,
+            "cumulative_ns": 471852,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  6315,
+                  6315,
+                  0.00047185200000000004,
+                  0.00047185200000000004
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.sorted>",
+            "primitive_calls": 2454,
+            "calls": 2454,
+            "own_ns": 434095,
+            "cumulative_ns": 434095,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 73,
+                "function": "_fallback",
+                "stats": [
+                  2454,
+                  2454,
+                  0.000434095,
+                  0.000434095
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 21208,
+            "cumulative_ns": 21208,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 625,
+            "cumulative_ns": 625,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  6.25e-07,
+                  6.25e-07
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 500,
+            "cumulative_ns": 500,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  5.000000000000001e-07,
+                  5.000000000000001e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 645592,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1290964,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1494036,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 203040,
+              "blocks": 6314
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 204459,
+          "sites": [
+            {
+              "line": 160,
+              "bytes": 87200,
+              "blocks": 1
+            },
+            {
+              "line": 121,
+              "bytes": 68600,
+              "blocks": 1225
+            },
+            {
+              "line": 179,
+              "bytes": 43568,
+              "blocks": 778
+            },
+            {
+              "line": 165,
+              "bytes": 4088,
+              "blocks": 73
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 73,
+              "bytes": 259,
+              "blocks": 1
+            },
+            {
+              "line": 75,
+              "bytes": 72,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "duplicates",
+        "seed": 42,
+        "variant": "baseline"
+      },
+      "dataset": {
+        "distribution": "duplicates",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 10,
+        "values_sha256": "6bd5141879459ee41ba9b0b4913bed1f6fcfa8b3b7d478f9fec6ee16896d60ef",
+        "distribution_parameters": {
+          "integer_support": [
+            0,
+            9
+          ]
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 0,
+        "maximum": 9,
+        "duplicate_ratio": 0.999,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "baseline",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        3398208,
+        3458292,
+        3732209
+      ],
+      "retained_bytes": 85176,
+      "peak_bytes": 1377764,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 1,
+        "index_calculations": 10000,
+        "allocated_bucket_slots": 10000,
+        "occupied_buckets": 10,
+        "empty_buckets": 9990,
+        "collision_items": 9990,
+        "max_depth": 1,
+        "terminal_partitions": 10,
+        "weighted_terminal_depth": 10000,
+        "fallback_partitions": 0,
+        "fallback_items": 0,
+        "fallback_reasons": {},
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 90104,
+        "primitive_calls": 90104,
+        "total_ns": 15170542,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 5970300,
+            "cumulative_ns": 15157875,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 10012,
+            "calls": 10012,
+            "own_ns": 2266197,
+            "cumulative_ns": 3223638,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10012,
+                  10012,
+                  0.002266197,
+                  0.003223638
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 12,
+            "calls": 12,
+            "own_ns": 1641165,
+            "cumulative_ns": 2537295,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  12,
+                  12,
+                  0.0016411650000000002,
+                  0.002537295
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 20000,
+            "calls": 20000,
+            "own_ns": 1460309,
+            "cumulative_ns": 1460309,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  20000,
+                  20000,
+                  0.0014603090000000001,
+                  0.0014603090000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 20011,
+            "calls": 20011,
+            "own_ns": 957441,
+            "cumulative_ns": 957441,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  20011,
+                  20011,
+                  0.0009574410000000001,
+                  0.0009574410000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 20011,
+            "calls": 20011,
+            "own_ns": 896130,
+            "cumulative_ns": 896130,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  20011,
+                  20011,
+                  0.0008961300000000001,
+                  0.0008961300000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 766622,
+            "cumulative_ns": 1399165,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  11,
+                  11,
+                  0.000766622,
+                  0.0013991650000000002
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 10011,
+            "calls": 10011,
+            "own_ns": 564877,
+            "cumulative_ns": 564877,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10011,
+                  10011,
+                  0.0005648770000000001,
+                  0.0005648770000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 10010,
+            "calls": 10010,
+            "own_ns": 491795,
+            "cumulative_ns": 491795,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  10010,
+                  10010,
+                  0.0004917950000000001,
+                  0.0004917950000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 140748,
+            "cumulative_ns": 140748,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  11,
+                  11,
+                  0.000140748,
+                  0.000140748
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 12667,
+            "cumulative_ns": 12667,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 1708,
+            "cumulative_ns": 1708,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  11,
+                  11,
+                  1.7080000000000002e-06,
+                  1.7080000000000002e-06
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 375,
+            "cumulative_ns": 375,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  3.75e-07,
+                  3.75e-07
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 208,
+            "cumulative_ns": 208,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  2.08e-07,
+                  2.08e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 645592,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1290964,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1376948,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 85952,
+              "blocks": 10
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 266148,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 167384,
+              "blocks": 2989
+            },
+            {
+              "line": 160,
+              "bytes": 85120,
+              "blocks": 1
+            },
+            {
+              "line": 168,
+              "bytes": 8800,
+              "blocks": 1
+            },
+            {
+              "line": 165,
+              "bytes": 4144,
+              "blocks": 74
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "duplicates",
+        "seed": 42,
+        "variant": "hybrid"
+      },
+      "dataset": {
+        "distribution": "duplicates",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 10,
+        "values_sha256": "6bd5141879459ee41ba9b0b4913bed1f6fcfa8b3b7d478f9fec6ee16896d60ef",
+        "distribution_parameters": {
+          "integer_support": [
+            0,
+            9
+          ]
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 0,
+        "maximum": 9,
+        "duplicate_ratio": 0.999,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "hybrid",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        3360333,
+        3369958,
+        3432833
+      ],
+      "retained_bytes": 85176,
+      "peak_bytes": 1377764,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 1,
+        "index_calculations": 10000,
+        "allocated_bucket_slots": 10000,
+        "occupied_buckets": 10,
+        "empty_buckets": 9990,
+        "collision_items": 9990,
+        "max_depth": 1,
+        "terminal_partitions": 10,
+        "weighted_terminal_depth": 10000,
+        "fallback_partitions": 0,
+        "fallback_items": 0,
+        "fallback_reasons": {},
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 90104,
+        "primitive_calls": 90104,
+        "total_ns": 15203042,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 5983584,
+            "cumulative_ns": 15187917,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 10012,
+            "calls": 10012,
+            "own_ns": 2260170,
+            "cumulative_ns": 3230686,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10012,
+                  10012,
+                  0.00226017,
+                  0.0032306860000000004
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 12,
+            "calls": 12,
+            "own_ns": 1638868,
+            "cumulative_ns": 2528004,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  12,
+                  12,
+                  0.0016388680000000001,
+                  0.0025280040000000004
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 20000,
+            "calls": 20000,
+            "own_ns": 1473932,
+            "cumulative_ns": 1473932,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  20000,
+                  20000,
+                  0.001473932,
+                  0.001473932
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 20011,
+            "calls": 20011,
+            "own_ns": 970516,
+            "cumulative_ns": 970516,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  20011,
+                  20011,
+                  0.000970516,
+                  0.000970516
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 20011,
+            "calls": 20011,
+            "own_ns": 889136,
+            "cumulative_ns": 889136,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  20011,
+                  20011,
+                  0.000889136,
+                  0.000889136
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 767472,
+            "cumulative_ns": 1391289,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  11,
+                  11,
+                  0.0007674720000000001,
+                  0.001391289
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 10011,
+            "calls": 10011,
+            "own_ns": 577921,
+            "cumulative_ns": 577921,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10011,
+                  10011,
+                  0.000577921,
+                  0.000577921
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 10010,
+            "calls": 10010,
+            "own_ns": 484151,
+            "cumulative_ns": 484151,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  10010,
+                  10010,
+                  0.00048415100000000005,
+                  0.00048415100000000005
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 139666,
+            "cumulative_ns": 139666,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  11,
+                  11,
+                  0.00013966600000000001,
+                  0.00013966600000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 15125,
+            "cumulative_ns": 15125,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 11,
+            "calls": 11,
+            "own_ns": 1918,
+            "cumulative_ns": 1918,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  11,
+                  11,
+                  1.918e-06,
+                  1.918e-06
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 292,
+            "cumulative_ns": 292,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  2.92e-07,
+                  2.92e-07
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 291,
+            "cumulative_ns": 291,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  2.91e-07,
+                  2.91e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 645592,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1290964,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1376948,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 85952,
+              "blocks": 10
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 266204,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 167384,
+              "blocks": 2989
+            },
+            {
+              "line": 160,
+              "bytes": 85120,
+              "blocks": 1
+            },
+            {
+              "line": 168,
+              "bytes": 8800,
+              "blocks": 1
+            },
+            {
+              "line": 165,
+              "bytes": 4144,
+              "blocks": 74
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 179,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "adversarial",
+        "seed": 42,
+        "variant": "baseline"
+      },
+      "dataset": {
+        "distribution": "adversarial",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 10000,
+        "values_sha256": "b9364f583a3eae908fecc2d48f87077496c8e7d7641ae6f30520690893ddd615",
+        "distribution_parameters": {
+          "dense_keys": 9999,
+          "outlier": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 0,
+        "maximum": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "duplicate_ratio": 0.0,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "baseline",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        11683709,
+        11445792,
+        11773750
+      ],
+      "retained_bytes": 85176,
+      "peak_bytes": 2256436,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 2,
+        "index_calculations": 19999,
+        "allocated_bucket_slots": 19999,
+        "occupied_buckets": 10001,
+        "empty_buckets": 9998,
+        "collision_items": 9998,
+        "max_depth": 2,
+        "terminal_partitions": 10000,
+        "weighted_terminal_depth": 19999,
+        "fallback_partitions": 0,
+        "fallback_items": 0,
+        "fallback_reasons": {},
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 220022,
+        "primitive_calls": 220022,
+        "total_ns": 43157875,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 18721740,
+            "cumulative_ns": 43141375,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 30003,
+            "calls": 30003,
+            "own_ns": 5557057,
+            "cumulative_ns": 7987693,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  30003,
+                  30003,
+                  0.005557057000000001,
+                  0.007987693
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 10004,
+            "calls": 10004,
+            "own_ns": 4268400,
+            "cumulative_ns": 6537105,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10004,
+                  10004,
+                  0.0042684,
+                  0.0065371050000000005
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 10002,
+            "calls": 10002,
+            "own_ns": 3739940,
+            "cumulative_ns": 5684444,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10002,
+                  10002,
+                  0.00373994,
+                  0.005684444
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 40001,
+            "calls": 40001,
+            "own_ns": 2430636,
+            "cumulative_ns": 2430636,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  40001,
+                  40001,
+                  0.0024306360000000003,
+                  0.0024306360000000003
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 40001,
+            "calls": 40001,
+            "own_ns": 2268705,
+            "cumulative_ns": 2268705,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  40001,
+                  40001,
+                  0.002268705,
+                  0.002268705
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 29999,
+            "calls": 29999,
+            "own_ns": 2158161,
+            "cumulative_ns": 2158161,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  29999,
+                  29999,
+                  0.002158161,
+                  0.002158161
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 20000,
+            "calls": 20000,
+            "own_ns": 1284614,
+            "cumulative_ns": 1284614,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  20000,
+                  20000,
+                  0.0012846140000000001,
+                  0.0012846140000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 20002,
+            "calls": 20002,
+            "own_ns": 1183078,
+            "cumulative_ns": 1183078,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  20002,
+                  20002,
+                  0.0011830780000000002,
+                  0.0011830780000000002
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 10002,
+            "calls": 10002,
+            "own_ns": 868071,
+            "cumulative_ns": 868071,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10002,
+                  10002,
+                  0.0008680710000000001,
+                  0.0008680710000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 10003,
+            "calls": 10003,
+            "own_ns": 659890,
+            "cumulative_ns": 659890,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  10003,
+                  10003,
+                  0.00065989,
+                  0.00065989
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 16500,
+            "cumulative_ns": 16500,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 2,
+            "calls": 2,
+            "own_ns": 791,
+            "cumulative_ns": 791,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  2,
+                  2,
+                  7.91e-07,
+                  7.91e-07
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 292,
+            "cumulative_ns": 292,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  2.92e-07,
+                  2.92e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 645592,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1290964,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1376116,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 85152,
+              "blocks": 2
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 202360,
+          "sites": [
+            {
+              "line": 160,
+              "bytes": 85120,
+              "blocks": 1
+            },
+            {
+              "line": 179,
+              "bytes": 56056,
+              "blocks": 1001
+            },
+            {
+              "line": 121,
+              "bytes": 56056,
+              "blocks": 1001
+            },
+            {
+              "line": 165,
+              "bytes": 4480,
+              "blocks": 80
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 168,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "config": {
+        "n": 10000,
+        "distribution": "adversarial",
+        "seed": 42,
+        "variant": "hybrid"
+      },
+      "dataset": {
+        "distribution": "adversarial",
+        "requested_n": 10000,
+        "n": 10000,
+        "distinct_n": 10000,
+        "values_sha256": "b9364f583a3eae908fecc2d48f87077496c8e7d7641ae6f30520690893ddd615",
+        "distribution_parameters": {
+          "dense_keys": 9999,
+          "outlier": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+        },
+        "input_order": "random",
+        "seed": 42,
+        "key_type": "arbitrary-precision Python int",
+        "minimum": 0,
+        "maximum": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "duplicate_ratio": 0.0,
+        "generator": "benchmarks.datasets.dataset + sorting_dataset ordering"
+      },
+      "sort_config": {
+        "variant": "hybrid",
+        "alpha": 1.0,
+        "max_depth": 32,
+        "min_partition_size": 32,
+        "max_buckets": 65536,
+        "max_bucket_slots": 1000000,
+        "max_items": 1000000,
+        "fallback": "timsort"
+      },
+      "execution_samples_ns": [
+        11396667,
+        11712916,
+        11983959
+      ],
+      "retained_bytes": 85176,
+      "peak_bytes": 2256436,
+      "metrics": {
+        "input_items": 10000,
+        "key_evaluations": 0,
+        "partition_count": 2,
+        "index_calculations": 19999,
+        "allocated_bucket_slots": 19999,
+        "occupied_buckets": 10001,
+        "empty_buckets": 9998,
+        "collision_items": 9998,
+        "max_depth": 2,
+        "terminal_partitions": 10000,
+        "weighted_terminal_depth": 19999,
+        "fallback_partitions": 0,
+        "fallback_items": 0,
+        "fallback_reasons": {},
+        "completed": true,
+        "limit_reason": null
+      },
+      "profile": {
+        "total_calls": 220022,
+        "primitive_calls": 220022,
+        "total_ns": 43814083,
+        "functions": [
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 86,
+            "function": "rnis_sort",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 18920689,
+            "cumulative_ns": 43793208,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.min>",
+            "primitive_calls": 30003,
+            "calls": 30003,
+            "own_ns": 5791292,
+            "cumulative_ns": 8365164,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  30003,
+                  30003,
+                  0.005791292,
+                  0.008365164000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.max>",
+            "primitive_calls": 10004,
+            "calls": 10004,
+            "own_ns": 4310968,
+            "cumulative_ns": 6576969,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10004,
+                  10004,
+                  0.004310968,
+                  0.006576969
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'extend' of 'list' objects>",
+            "primitive_calls": 10002,
+            "calls": 10002,
+            "own_ns": 3759283,
+            "cumulative_ns": 5696211,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10002,
+                  10002,
+                  0.0037592830000000004,
+                  0.0056962110000000005
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 133,
+            "function": "<genexpr>",
+            "primitive_calls": 40001,
+            "calls": 40001,
+            "own_ns": 2573872,
+            "cumulative_ns": 2573872,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.min>",
+                "stats": [
+                  40001,
+                  40001,
+                  0.002573872,
+                  0.002573872
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 134,
+            "function": "<genexpr>",
+            "primitive_calls": 40001,
+            "calls": 40001,
+            "own_ns": 2266001,
+            "cumulative_ns": 2266001,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<built-in method builtins.max>",
+                "stats": [
+                  40001,
+                  40001,
+                  0.002266001,
+                  0.002266001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'append' of 'list' objects>",
+            "primitive_calls": 29999,
+            "calls": 29999,
+            "own_ns": 2171811,
+            "cumulative_ns": 2171811,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  29999,
+                  29999,
+                  0.002171811,
+                  0.002171811
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 160,
+            "function": "<genexpr>",
+            "primitive_calls": 20000,
+            "calls": 20000,
+            "own_ns": 1260026,
+            "cumulative_ns": 1260026,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  20000,
+                  20000,
+                  0.001260026,
+                  0.001260026
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.len>",
+            "primitive_calls": 20002,
+            "calls": 20002,
+            "own_ns": 1186572,
+            "cumulative_ns": 1186572,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  20002,
+                  20002,
+                  0.001186572,
+                  0.001186572
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'pop' of 'list' objects>",
+            "primitive_calls": 10002,
+            "calls": 10002,
+            "own_ns": 874751,
+            "cumulative_ns": 874751,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  10002,
+                  10002,
+                  0.000874751,
+                  0.000874751
+                ]
+              }
+            ]
+          },
+          {
+            "file": "src/rnis/sorting.py",
+            "line": 179,
+            "function": "<genexpr>",
+            "primitive_calls": 10003,
+            "calls": 10003,
+            "own_ns": 676902,
+            "cumulative_ns": 676902,
+            "callers": [
+              {
+                "file": "~",
+                "line": 0,
+                "function": "<method 'extend' of 'list' objects>",
+                "stats": [
+                  10003,
+                  10003,
+                  0.0006769020000000001,
+                  0.0006769020000000001
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 20875,
+            "cumulative_ns": 20875,
+            "callers": []
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method math.ceil>",
+            "primitive_calls": 2,
+            "calls": 2,
+            "own_ns": 791,
+            "cumulative_ns": 791,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  2,
+                  2,
+                  7.91e-07,
+                  7.91e-07
+                ]
+              }
+            ]
+          },
+          {
+            "file": "~",
+            "line": 0,
+            "function": "<built-in method builtins.isinstance>",
+            "primitive_calls": 1,
+            "calls": 1,
+            "own_ns": 250,
+            "cumulative_ns": 250,
+            "callers": [
+              {
+                "file": "src/rnis/sorting.py",
+                "line": 86,
+                "function": "rnis_sort",
+                "stats": [
+                  1,
+                  1,
+                  2.5000000000000004e-07,
+                  2.5000000000000004e-07
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "phases": [
+        {
+          "phase": "decorated",
+          "filtered_bytes": 645592,
+          "sites": [
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "bucket_headers",
+          "filtered_bytes": 1290964,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "scattered",
+          "filtered_bytes": 1376116,
+          "sites": [
+            {
+              "line": 165,
+              "bytes": 645176,
+              "blocks": 10002
+            },
+            {
+              "line": 121,
+              "bytes": 645120,
+              "blocks": 10001
+            },
+            {
+              "line": 168,
+              "bytes": 85152,
+              "blocks": 2
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 56,
+              "blocks": 2
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 110,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 132,
+              "bytes": 28,
+              "blocks": 1
+            }
+          ]
+        },
+        {
+          "phase": "finished",
+          "filtered_bytes": 202360,
+          "sites": [
+            {
+              "line": 160,
+              "bytes": 85120,
+              "blocks": 1
+            },
+            {
+              "line": 179,
+              "bytes": 56056,
+              "blocks": 1001
+            },
+            {
+              "line": 121,
+              "bytes": 56056,
+              "blocks": 1001
+            },
+            {
+              "line": 165,
+              "bytes": 4480,
+              "blocks": 80
+            },
+            {
+              "line": 86,
+              "bytes": 416,
+              "blocks": 1
+            },
+            {
+              "line": 126,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 124,
+              "bytes": 56,
+              "blocks": 1
+            },
+            {
+              "line": 169,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 168,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 167,
+              "bytes": 32,
+              "blocks": 1
+            },
+            {
+              "line": 144,
+              "bytes": 24,
+              "blocks": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
