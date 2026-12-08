@@ -126,11 +126,24 @@ def run(c, build):
                     memory=dict(status="unavailable"),
                 )
             rows.append(row)
+    env = environment()
+    env["implementation"] = "C++17"
+    env["python_host_clock"] = env.pop("clock")
+    env["native_clock"] = "std::chrono::steady_clock"
+    env["source_sha256"] = sha(
+        (
+            env["source_sha256"]
+            + build["native_source_sha256"]
+            + json.dumps(build["flags"])
+            + build["compiler"]
+            + json.dumps(build["command"])
+        ).encode()
+    )
     return dict(
         schema_version=1,
         config=c,
         sort_config=CONFIG,
-        environment=environment(),
+        environment=env,
         native_build=build,
         sources={name: sha((ROOT / name).read_bytes()) for name in SOURCES},
         dataset=metadata,
